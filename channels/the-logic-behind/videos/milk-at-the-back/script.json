@@ -1,0 +1,108 @@
+{
+  "title": "Why is milk always at the back of the supermarket?",
+  "strictness": "friendly",
+  "tone": "Friendly neighbour explaining something over the fence. Curious, never preachy. Say what the evidence supports and no more.",
+  "claims": [
+    {
+      "id": "layout-staples-rear",
+      "claim": "A common store-layout principle places necessity items such as milk and bread toward the rear of the store so shoppers travel through more of it.",
+      "sources": [
+        {
+          "publisher": "Wikipedia",
+          "title": "Supermarket (Store layout section)",
+          "url": "https://en.wikipedia.org/wiki/Supermarket",
+          "type": "reference",
+          "accessed": "2026-12-01",
+          "finding": "States that necessity items such as bread and milk are found at the rear of the store to increase circulation."
+        }
+      ],
+      "notes": "Only a tertiary source so far. Needs a trade/academic source (e.g. a retail design textbook or journal article) before it can be stated as fact."
+    },
+    {
+      "id": "unplanned-purchase-46",
+      "claim": "In a study of in-store decision making, the baseline probability of an unplanned purchase was 46%.",
+      "sources": [
+        {
+          "publisher": "Journal of Marketing",
+          "title": "The Interplay among Category Characteristics, Customer Characteristics, and Customer Activities on In-Store Decision Making (Inman, Winer & Ferraro, 2009)",
+          "url": "https://doi.org/10.1509/jmkg.73.5.19",
+          "type": "primary-study",
+          "accessed": "2026-12-01",
+          "finding": "Abstract (via Crossref): in-store interviews with 2,300 consumers across 28 locations; baseline probability of an unplanned purchase 46%, rising as high as 93% with contextual factors."
+        }
+      ],
+      "notes": "Read the abstract only (publisher page returned 403). The 46% is a category-level baseline, not 'half of all shopping'. Keep wording narrow."
+    },
+    {
+      "id": "logistics-main-reason",
+      "claim": "Refrigeration and back-of-store deliveries are the main reason milk is at the back.",
+      "sources": [],
+      "notes": "UNVERIFIED. I asserted this earlier from memory. No source found. Do not state it. Open question for a follow-up video."
+    },
+    {
+      "id": "everyone-comes-for-milk",
+      "claim": "Almost everyone comes into a supermarket for milk.",
+      "sources": [],
+      "notes": "UNVERIFIED and probably false as stated. Removed from the script."
+    }
+  ],
+  "lines": [
+    {
+      "id": "hook",
+      "scene": "hook",
+      "kind": "question",
+      "delivery": "curious and inviting",
+      "text": "Ever notice the milk is usually way at the back of the store?"
+    },
+    {
+      "id": "milk",
+      "scene": "milk",
+      "kind": "framing",
+      "delivery": "warm, a little amused",
+      "text": "You walk past all those shelves just to grab one carton."
+    },
+    {
+      "id": "store",
+      "scene": "store",
+      "kind": "claim",
+      "claims": [
+        "layout-staples-rear"
+      ],
+      "hedge": "one idea in store design",
+      "delivery": "explaining, matter-of-fact",
+      "text": "One idea in store design says that's on purpose: put the staples at the back, and shoppers have to walk the whole store."
+    },
+    {
+      "id": "walk",
+      "scene": "walk",
+      "kind": "framing",
+      "delivery": "playful",
+      "text": "Past the bread, the snacks, the special offers."
+    },
+    {
+      "id": "fact",
+      "scene": "fact",
+      "kind": "claim",
+      "claims": [
+        "unplanned-purchase-46"
+      ],
+      "hedge": "researchers who interviewed",
+      "delivery": "dry and matter-of-fact",
+      "text": "Researchers who interviewed over two thousand shoppers found the baseline chance of an unplanned purchase is about forty-six percent."
+    },
+    {
+      "id": "truck",
+      "scene": "story",
+      "kind": "question",
+      "delivery": "thoughtful, genuinely curious",
+      "text": "But is that the whole story? There may be practical reasons too."
+    },
+    {
+      "id": "logic",
+      "scene": "logic",
+      "kind": "framing",
+      "delivery": "warm and reassuring",
+      "text": "So next time you grab milk, notice everything you walk past. In part two, we'll dig into the practical side. Follow along so you don't miss it."
+    }
+  ]
+}

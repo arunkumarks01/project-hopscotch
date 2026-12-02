@@ -1,0 +1,984 @@
+{
+  "lines": {
+    "l1": {
+      "duration": 6.4,
+      "text": "Okay, Bougainville... we promised a vote back in 2019, and now parliament is finally deciding.",
+      "words": [
+        {
+          "word": "Okay",
+          "start": 0.0,
+          "end": 0.7
+        },
+        {
+          "word": "Bougainville",
+          "start": 1.06,
+          "end": 1.36
+        },
+        {
+          "word": "we",
+          "start": 1.72,
+          "end": 1.98
+        },
+        {
+          "word": "promised",
+          "start": 1.98,
+          "end": 2.28
+        },
+        {
+          "word": "a",
+          "start": 2.28,
+          "end": 2.48
+        },
+        {
+          "word": "vote",
+          "start": 2.48,
+          "end": 2.64
+        },
+        {
+          "word": "back",
+          "start": 2.64,
+          "end": 2.88
+        },
+        {
+          "word": "in",
+          "start": 2.88,
+          "end": 3.06
+        },
+        {
+          "word": "2019",
+          "start": 3.06,
+          "end": 3.46
+        },
+        {
+          "word": "and",
+          "start": 4.06,
+          "end": 4.22
+        },
+        {
+          "word": "now",
+          "start": 4.22,
+          "end": 4.4
+        },
+        {
+          "word": "parliament",
+          "start": 4.4,
+          "end": 4.72
+        },
+        {
+          "word": "is",
+          "start": 4.72,
+          "end": 5.02
+        },
+        {
+          "word": "finally",
+          "start": 5.02,
+          "end": 5.36
+        },
+        {
+          "word": "deciding",
+          "start": 5.36,
+          "end": 5.96
+        }
+      ]
+    },
+    "l2": {
+      "duration": 9.2,
+      "text": "98% of us already voted yes! Come on, stamp the paper! I want my own UN seat! My own emoji! My own border!",
+      "words": [
+        {
+          "word": "98",
+          "start": 0.0,
+          "end": 0.78
+        },
+        {
+          "word": "of",
+          "start": 1.18,
+          "end": 1.34
+        },
+        {
+          "word": "us",
+          "start": 1.34,
+          "end": 1.52
+        },
+        {
+          "word": "already",
+          "start": 1.52,
+          "end": 1.8
+        },
+        {
+          "word": "voted",
+          "start": 1.8,
+          "end": 2.14
+        },
+        {
+          "word": "yes",
+          "start": 2.14,
+          "end": 2.52
+        },
+        {
+          "word": "Come",
+          "start": 3.04,
+          "end": 3.14
+        },
+        {
+          "word": "on",
+          "start": 3.14,
+          "end": 3.44
+        },
+        {
+          "word": "stamp",
+          "start": 3.62,
+          "end": 3.9
+        },
+        {
+          "word": "the",
+          "start": 3.9,
+          "end": 4.1
+        },
+        {
+          "word": "paper",
+          "start": 4.1,
+          "end": 4.4
+        },
+        {
+          "word": "I",
+          "start": 4.96,
+          "end": 5.04
+        },
+        {
+          "word": "want",
+          "start": 5.04,
+          "end": 5.18
+        },
+        {
+          "word": "my",
+          "start": 5.18,
+          "end": 5.38
+        },
+        {
+          "word": "own",
+          "start": 5.38,
+          "end": 5.56
+        },
+        {
+          "word": "UN",
+          "start": 5.56,
+          "end": 5.8
+        },
+        {
+          "word": "seat",
+          "start": 5.8,
+          "end": 6.16
+        },
+        {
+          "word": "My",
+          "start": 6.7,
+          "end": 6.82
+        },
+        {
+          "word": "own",
+          "start": 6.82,
+          "end": 7.02
+        },
+        {
+          "word": "emoji",
+          "start": 7.02,
+          "end": 7.4
+        },
+        {
+          "word": "My",
+          "start": 8.02,
+          "end": 8.14
+        },
+        {
+          "word": "own",
+          "start": 8.14,
+          "end": 8.38
+        },
+        {
+          "word": "border",
+          "start": 8.38,
+          "end": 8.72
+        }
+      ]
+    },
+    "l3": {
+      "duration": 5.44,
+      "text": "Just hold on, if I let you go, everyone else is gonna ask for independence too...",
+      "words": [
+        {
+          "word": "Just",
+          "start": 0.0,
+          "end": 0.74
+        },
+        {
+          "word": "hold",
+          "start": 0.74,
+          "end": 0.96
+        },
+        {
+          "word": "on",
+          "start": 0.96,
+          "end": 1.26
+        },
+        {
+          "word": "if",
+          "start": 1.44,
+          "end": 1.68
+        },
+        {
+          "word": "I",
+          "start": 1.68,
+          "end": 1.82
+        },
+        {
+          "word": "let",
+          "start": 1.82,
+          "end": 1.96
+        },
+        {
+          "word": "you",
+          "start": 1.96,
+          "end": 2.12
+        },
+        {
+          "word": "go",
+          "start": 2.12,
+          "end": 2.48
+        },
+        {
+          "word": "everyone",
+          "start": 3.06,
+          "end": 3.32
+        },
+        {
+          "word": "else",
+          "start": 3.32,
+          "end": 3.54
+        },
+        {
+          "word": "is",
+          "start": 3.54,
+          "end": 3.7
+        },
+        {
+          "word": "gonna",
+          "start": 3.7,
+          "end": 3.82
+        },
+        {
+          "word": "ask",
+          "start": 3.82,
+          "end": 4.06
+        },
+        {
+          "word": "for",
+          "start": 4.06,
+          "end": 4.24
+        },
+        {
+          "word": "independence",
+          "start": 4.24,
+          "end": 4.66
+        },
+        {
+          "word": "too",
+          "start": 4.66,
+          "end": 5.08
+        }
+      ]
+    },
+    "l4": {
+      "duration": 1.76,
+      "text": "Uh... who are you guys?",
+      "words": [
+        {
+          "word": "Uh",
+          "start": 0.0,
+          "end": 0.42
+        },
+        {
+          "word": "who",
+          "start": 0.74,
+          "end": 0.96
+        },
+        {
+          "word": "are",
+          "start": 0.96,
+          "end": 1.08
+        },
+        {
+          "word": "you",
+          "start": 1.08,
+          "end": 1.24
+        },
+        {
+          "word": "guys",
+          "start": 1.24,
+          "end": 1.52
+        }
+      ]
+    },
+    "l5": {
+      "duration": 11.36,
+      "text": "Ni hao, brand-new Pacific friend! Need a deep-water port? A shiny new stadium? How about 500 bridges? All yours, just sign here saying I am the only China.",
+      "words": [
+        {
+          "word": "Ni",
+          "start": 0.0,
+          "end": 0.36
+        },
+        {
+          "word": "hao",
+          "start": 0.36,
+          "end": 0.78
+        },
+        {
+          "word": "brand",
+          "start": 0.78,
+          "end": 1.36
+        },
+        {
+          "word": "new",
+          "start": 1.36,
+          "end": 1.7
+        },
+        {
+          "word": "Pacific",
+          "start": 1.7,
+          "end": 2.1
+        },
+        {
+          "word": "friend",
+          "start": 2.1,
+          "end": 2.68
+        },
+        {
+          "word": "Need",
+          "start": 3.2,
+          "end": 3.28
+        },
+        {
+          "word": "a",
+          "start": 3.28,
+          "end": 3.44
+        },
+        {
+          "word": "deep",
+          "start": 3.44,
+          "end": 3.64
+        },
+        {
+          "word": "water",
+          "start": 3.64,
+          "end": 3.92
+        },
+        {
+          "word": "port",
+          "start": 3.92,
+          "end": 4.34
+        },
+        {
+          "word": "A",
+          "start": 4.8,
+          "end": 4.98
+        },
+        {
+          "word": "shiny",
+          "start": 4.98,
+          "end": 5.24
+        },
+        {
+          "word": "new",
+          "start": 5.24,
+          "end": 5.48
+        },
+        {
+          "word": "stadium",
+          "start": 5.48,
+          "end": 5.82
+        },
+        {
+          "word": "How",
+          "start": 6.48,
+          "end": 6.68
+        },
+        {
+          "word": "about",
+          "start": 6.68,
+          "end": 6.96
+        },
+        {
+          "word": "500",
+          "start": 6.96,
+          "end": 7.44
+        },
+        {
+          "word": "bridges",
+          "start": 7.44,
+          "end": 7.92
+        },
+        {
+          "word": "All",
+          "start": 8.46,
+          "end": 8.64
+        },
+        {
+          "word": "yours",
+          "start": 8.64,
+          "end": 8.94
+        },
+        {
+          "word": "just",
+          "start": 8.94,
+          "end": 9.24
+        },
+        {
+          "word": "sign",
+          "start": 9.24,
+          "end": 9.54
+        },
+        {
+          "word": "here",
+          "start": 9.54,
+          "end": 9.78
+        },
+        {
+          "word": "saying",
+          "start": 9.78,
+          "end": 10.08
+        },
+        {
+          "word": "I",
+          "start": 10.08,
+          "end": 10.36
+        },
+        {
+          "word": "am",
+          "start": 10.36,
+          "end": 10.46
+        },
+        {
+          "word": "the",
+          "start": 10.46,
+          "end": 10.58
+        },
+        {
+          "word": "only",
+          "start": 10.58,
+          "end": 10.78
+        },
+        {
+          "word": "China",
+          "start": 10.78,
+          "end": 11.12
+        }
+      ]
+    },
+    "l6": {
+      "duration": 9.52,
+      "text": "Don't listen to him! Recognize me! I'll give you agricultural tech, scholarships, and zero debt traps! Plus, we island nations gotta stick together!",
+      "words": [
+        {
+          "word": "Don't",
+          "start": 0.0,
+          "end": 0.56
+        },
+        {
+          "word": "listen",
+          "start": 0.56,
+          "end": 0.78
+        },
+        {
+          "word": "to",
+          "start": 0.78,
+          "end": 0.92
+        },
+        {
+          "word": "him",
+          "start": 0.92,
+          "end": 1.18
+        },
+        {
+          "word": "Recognize",
+          "start": 1.58,
+          "end": 2.04
+        },
+        {
+          "word": "me",
+          "start": 2.04,
+          "end": 2.3
+        },
+        {
+          "word": "I'll",
+          "start": 2.6,
+          "end": 2.78
+        },
+        {
+          "word": "give",
+          "start": 2.78,
+          "end": 2.9
+        },
+        {
+          "word": "you",
+          "start": 2.9,
+          "end": 3.08
+        },
+        {
+          "word": "agricultural",
+          "start": 3.08,
+          "end": 3.56
+        },
+        {
+          "word": "tech",
+          "start": 3.56,
+          "end": 4.14
+        },
+        {
+          "word": "scholarships",
+          "start": 4.54,
+          "end": 4.94
+        },
+        {
+          "word": "and",
+          "start": 5.5,
+          "end": 5.6
+        },
+        {
+          "word": "zero",
+          "start": 5.6,
+          "end": 6.0
+        },
+        {
+          "word": "debt",
+          "start": 6.0,
+          "end": 6.34
+        },
+        {
+          "word": "traps",
+          "start": 6.34,
+          "end": 6.8
+        },
+        {
+          "word": "Plus",
+          "start": 7.28,
+          "end": 7.54
+        },
+        {
+          "word": "we",
+          "start": 7.84,
+          "end": 7.96
+        },
+        {
+          "word": "island",
+          "start": 7.96,
+          "end": 8.24
+        },
+        {
+          "word": "nations",
+          "start": 8.24,
+          "end": 8.66
+        },
+        {
+          "word": "gotta",
+          "start": 8.66,
+          "end": 8.96
+        },
+        {
+          "word": "stick",
+          "start": 8.96,
+          "end": 9.28
+        },
+        {
+          "word": "together",
+          "start": 9.28,
+          "end": 9.46
+        }
+      ]
+    },
+    "l7": {
+      "duration": 1.52,
+      "text": "I'll build you a spaceport!",
+      "words": [
+        {
+          "word": "I'll",
+          "start": 0.0,
+          "end": 0.36
+        },
+        {
+          "word": "build",
+          "start": 0.36,
+          "end": 0.5
+        },
+        {
+          "word": "you",
+          "start": 0.5,
+          "end": 0.74
+        },
+        {
+          "word": "a",
+          "start": 0.74,
+          "end": 0.88
+        },
+        {
+          "word": "spaceport",
+          "start": 0.88,
+          "end": 1.4
+        }
+      ]
+    },
+    "l8": {
+      "duration": 2.64,
+      "text": "I'll give you free semiconductors!",
+      "words": [
+        {
+          "word": "I'll",
+          "start": 0.0,
+          "end": 0.52
+        },
+        {
+          "word": "give",
+          "start": 0.52,
+          "end": 0.64
+        },
+        {
+          "word": "you",
+          "start": 0.64,
+          "end": 0.86
+        },
+        {
+          "word": "free",
+          "start": 0.86,
+          "end": 1.24
+        },
+        {
+          "word": "semiconductors",
+          "start": 1.24,
+          "end": 2.38
+        }
+      ]
+    },
+    "l9": {
+      "duration": 5.36,
+      "text": "Guys... I haven't even finished counting the votes yet! He's not even a country yet!",
+      "words": [
+        {
+          "word": "Guys",
+          "start": 0.0,
+          "end": 0.76
+        },
+        {
+          "word": "I",
+          "start": 1.26,
+          "end": 1.6
+        },
+        {
+          "word": "haven't",
+          "start": 1.6,
+          "end": 1.82
+        },
+        {
+          "word": "even",
+          "start": 1.82,
+          "end": 1.98
+        },
+        {
+          "word": "finished",
+          "start": 1.98,
+          "end": 2.34
+        },
+        {
+          "word": "counting",
+          "start": 2.34,
+          "end": 2.64
+        },
+        {
+          "word": "the",
+          "start": 2.64,
+          "end": 2.82
+        },
+        {
+          "word": "votes",
+          "start": 2.82,
+          "end": 2.98
+        },
+        {
+          "word": "yet",
+          "start": 2.98,
+          "end": 3.28
+        },
+        {
+          "word": "He's",
+          "start": 3.9,
+          "end": 4.1
+        },
+        {
+          "word": "not",
+          "start": 4.1,
+          "end": 4.24
+        },
+        {
+          "word": "even",
+          "start": 4.24,
+          "end": 4.42
+        },
+        {
+          "word": "a",
+          "start": 4.42,
+          "end": 4.6
+        },
+        {
+          "word": "country",
+          "start": 4.6,
+          "end": 4.84
+        },
+        {
+          "word": "yet",
+          "start": 4.84,
+          "end": 5.12
+        }
+      ]
+    },
+    "l10": {
+      "duration": 4.48,
+      "text": "Take your time, PNG. Actually, let them keep bidding for another week.",
+      "words": [
+        {
+          "word": "Take",
+          "start": 0.0,
+          "end": 0.42
+        },
+        {
+          "word": "your",
+          "start": 0.42,
+          "end": 0.62
+        },
+        {
+          "word": "time",
+          "start": 0.62,
+          "end": 0.98
+        },
+        {
+          "word": "PNG",
+          "start": 0.98,
+          "end": 2.0
+        },
+        {
+          "word": "Actually",
+          "start": 2.0,
+          "end": 2.28
+        },
+        {
+          "word": "let",
+          "start": 2.66,
+          "end": 2.76
+        },
+        {
+          "word": "them",
+          "start": 2.76,
+          "end": 2.96
+        },
+        {
+          "word": "keep",
+          "start": 2.96,
+          "end": 3.14
+        },
+        {
+          "word": "bidding",
+          "start": 3.14,
+          "end": 3.36
+        },
+        {
+          "word": "for",
+          "start": 3.36,
+          "end": 3.62
+        },
+        {
+          "word": "another",
+          "start": 3.62,
+          "end": 3.84
+        },
+        {
+          "word": "week",
+          "start": 3.84,
+          "end": 4.2
+        }
+      ]
+    },
+    "l11": {
+      "duration": 3.36,
+      "text": "Mate... should we offer them a submarine or something?",
+      "words": [
+        {
+          "word": "Mate",
+          "start": 0.0,
+          "end": 0.36
+        },
+        {
+          "word": "should",
+          "start": 1.08,
+          "end": 1.16
+        },
+        {
+          "word": "we",
+          "start": 1.16,
+          "end": 1.34
+        },
+        {
+          "word": "offer",
+          "start": 1.34,
+          "end": 1.54
+        },
+        {
+          "word": "them",
+          "start": 1.54,
+          "end": 1.72
+        },
+        {
+          "word": "a",
+          "start": 1.72,
+          "end": 1.84
+        },
+        {
+          "word": "submarine",
+          "start": 1.84,
+          "end": 2.34
+        },
+        {
+          "word": "or",
+          "start": 2.34,
+          "end": 2.6
+        },
+        {
+          "word": "something",
+          "start": 2.6,
+          "end": 2.92
+        }
+      ]
+    },
+    "l12": {
+      "duration": 1.44,
+      "text": "Way ahead of you.",
+      "words": [
+        {
+          "word": "Way",
+          "start": 0.0,
+          "end": 0.44
+        },
+        {
+          "word": "ahead",
+          "start": 0.44,
+          "end": 0.82
+        },
+        {
+          "word": "of",
+          "start": 0.82,
+          "end": 0.98
+        },
+        {
+          "word": "you",
+          "start": 0.98,
+          "end": 1.28
+        }
+      ]
+    }
+  },
+  "report": [
+    {
+      "id": "l1",
+      "scores": [
+        0.996,
+        0.996
+      ],
+      "picked": 1
+    },
+    {
+      "id": "l2",
+      "scores": [
+        0.996,
+        0.996
+      ],
+      "picked": 1
+    },
+    {
+      "id": "l3",
+      "scores": [
+        0.993,
+        0.993
+      ],
+      "picked": 1
+    },
+    {
+      "id": "l4",
+      "scores": [
+        0.983,
+        0.978
+      ],
+      "picked": 0
+    },
+    {
+      "id": "l5",
+      "scores": [
+        0.997,
+        0.996
+      ],
+      "picked": 0
+    },
+    {
+      "id": "l6",
+      "scores": [
+        0.995,
+        0.995
+      ],
+      "picked": 1
+    },
+    {
+      "id": "l7",
+      "scores": [
+        0.98,
+        0.984
+      ],
+      "picked": 1
+    },
+    {
+      "id": "l8",
+      "scores": [
+        0.99,
+        0.991
+      ],
+      "picked": 1
+    },
+    {
+      "id": "l9",
+      "scores": [
+        0.989,
+        0.99
+      ],
+      "picked": 1
+    },
+    {
+      "id": "l10",
+      "scores": [
+        0.99,
+        0.985
+      ],
+      "picked": 0
+    },
+    {
+      "id": "l11",
+      "scores": [
+        0.995,
+        0.994
+      ],
+      "picked": 0
+    },
+    {
+      "id": "l12",
+      "scores": [
+        0.991,
+        0.988
+      ],
+      "picked": 0
+    }
+  ]
+}

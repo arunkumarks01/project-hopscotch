@@ -1,0 +1,50 @@
+{
+  "id": "flex-wars",
+  "name": "Flex Wars",
+  "tagline": "Country balls argue about who's the best. Nobody wins.",
+  "language": "en",
+  "platforms": {
+    "youtube": "",
+    "instagram": "",
+    "facebook": ""
+  },
+  "theme": {
+    "palette": {
+      "inkNavy": "#141B4D",
+      "paperCream": "#FFF3D6",
+      "logicAmber": "#FFC933",
+      "signalCoral": "#FF4D4D",
+      "insightTeal": "#2EC4B6",
+      "slate": "#6B7AA1",
+      "deepInk": "#0A0E27",
+      "snow": "#FFFFFF"
+    },
+    "font": "\"Arial Black\", \"Avenir Next\", \"Helvetica Neue\", Arial, sans-serif"
+  },
+  "cast": {},
+  "voice": {
+    "config": "voice/voices.json"
+  },
+  "audio": {
+    "library": "audio-lib/library.json"
+  },
+  "content": {
+    "strictness": "comedy",
+    "tone": "Silly, fast, absurd escalation. Jokes about achievements and everyday things only: never about people, tragedies, wars or politics. Nobody is a villain."
+  },
+  "publish": {
+    "aiDisclosure": true,
+    "defaultVisibility": "unlisted",
+    "madeForKids": false,
+    "category": "Comedy",
+    "language": "en",
+    "defaultHashtags": [
+      "#FlexWars",
+      "#CountryBalls",
+      "#Comedy"
+    ],
+    "descriptionFooter": "Flex Wars: country balls argue about who's the best. Nobody wins.",
+    "disclaimer": "This is comedy. None of it is historically accurate. It's a joke.",
+    "syntheticVoiceNote": "Voices are AI-generated. Characters and scenes are original animation."
+  }
+}

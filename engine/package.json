@@ -1,0 +1,31 @@
+{
+  "name": "logic-behind-engine",
+  "version": "0.1.0",
+  "private": true,
+  "description": "The Logic Behind - video engine (Remotion)",
+  "scripts": {
+    "studio": "node scripts/use-channel.mjs the-logic-behind && node scripts/build-spec.mjs the-logic-behind/milk-at-the-back && remotion studio src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "render:spec": "node scripts/render-spec.mjs",
+    "assets": "node scripts/recolor.mjs",
+    "check:script": "node scripts/check-script.mjs",
+    "voice": "node scripts/voice.mjs",
+    "publish:pack": "node scripts/publish.mjs",
+    "check:publish": "node scripts/check-publish.mjs",
+    "site": "node site/server.mjs"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.548",
+    "@remotion/transitions": "4.0.548",
+    "d3-geo": "3.1.1",
+    "react": "19.1.1",
+    "react-dom": "19.1.1",
+    "remotion": "4.0.548",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/d3-geo": "3.1.0",
+    "@types/react": "19.1.12",
+    "typescript": "5.9.3"
+  }
+}

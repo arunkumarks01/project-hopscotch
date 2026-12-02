@@ -1,0 +1,76 @@
+{
+  "id": "the-logic-behind/milk-at-the-back",
+  "status": "reviewed",
+  "owner": "Arun",
+  "created": "2026-12-01T10:59:25.739Z",
+  "history": [
+    {
+      "at": "2026-12-01T10:59:25.740Z",
+      "status": "draft",
+      "note": "scaffolded"
+    },
+    {
+      "at": "2026-12-01T11:00:03.927Z",
+      "status": "reviewed",
+      "note": "Owner watched the render and said it looks good"
+    }
+  ],
+  "youtube": {
+    "titleOptions": [
+      "Why Is Milk Usually at the Back of the Store? (Part 1)",
+      "The Supermarket Milk Mystery (Part 1)",
+      "Why Is the Milk Always So Far Away?"
+    ],
+    "title": "Why Is Milk Usually at the Back of the Store? (Part 1)",
+    "descriptionIntro": "Ever notice the milk is usually way at the back of the store? One idea in store design says that's on purpose: put the staples at the back, and shoppers walk past everything else on the way. In one study of in-store decisions, researchers found the baseline chance of an unplanned purchase was about 46%.\n\nBut is that the whole story? There may be practical reasons too. Part 2 digs into the practical side. Follow along so you don't miss it.",
+    "tags": [
+      "milk at the back of the store",
+      "why is milk at the back",
+      "supermarket layout",
+      "store layout",
+      "grocery store design",
+      "impulse buying",
+      "retail design",
+      "everyday things explained",
+      "explainer",
+      "shorts"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#Supermarket"
+    ],
+    "kind": "short",
+    "playlist": "",
+    "scheduledAt": ""
+  },
+  "instagram": {
+    "caption": "Ever notice the milk is usually way at the back of the store? 🥛 One idea in store design says it's on purpose — but there may be more to the story. Part 2 is coming. Follow so you don't miss it!",
+    "hashtags": [
+      "#supermarket",
+      "#storedesign",
+      "#didyouknow",
+      "#explained"
+    ]
+  },
+  "facebook": {
+    "caption": "Ever notice the milk is usually way at the back of the store? One idea in store design says it's on purpose. But is that the whole story? Part 2 is coming — follow so you don't miss it."
+  },
+  "thumbnail": {
+    "headline": "Why is milk at the back?",
+    "highlight": "back",
+    "set": "supermarket",
+    "prop": "milk",
+    "pose": "point",
+    "expression": "curious",
+    "hostSide": "left"
+  },
+  "coverTime": 1.6,
+  "checklist": {},
+  "links": {
+    "youtube": "",
+    "instagram": "",
+    "facebook": ""
+  },
+  "notes": "Part 2 (practical/logistics side) needs a sourced claim before scripting. Logistics 'main reason' was retracted as unverified.",
+  "updated": "2026-12-01T11:00:03.926Z"
+}

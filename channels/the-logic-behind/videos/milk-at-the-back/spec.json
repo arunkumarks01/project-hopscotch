@@ -1,0 +1,352 @@
+{
+  "version": 1,
+  "title": "Why is milk always at the back of the supermarket?",
+  "scenes": [
+    {
+      "id": "hook",
+      "template": "titleCard",
+      "background": "navy",
+      "set": {
+        "name": "supermarket",
+        "dim": 0.25
+      },
+      "minDuration": 3.0,
+      "kicker": "The Logic Behind",
+      "title": "Why is milk usually at the back?",
+      "host": {
+        "who": "host",
+        "position": "left",
+        "cues": [
+          {
+            "at": 0,
+            "pose": "idle"
+          },
+          {
+            "at": "@milk",
+            "pose": "think",
+            "expression": "curious"
+          }
+        ]
+      },
+      "duration": 4
+    },
+    {
+      "id": "milk",
+      "template": "stage",
+      "background": "cream",
+      "set": {
+        "name": "supermarket"
+      },
+      "transition": {
+        "type": "drop",
+        "duration": 0.8,
+        "color": "amber"
+      },
+      "camera": [
+        {
+          "at": 0,
+          "target": "hostFace",
+          "zoom": 1.6,
+          "speed": "cut"
+        },
+        {
+          "at": "@shelves",
+          "target": "prop:milk",
+          "zoom": 1.18,
+          "speed": "fast"
+        },
+        {
+          "at": "@end-1.0",
+          "target": "content",
+          "zoom": 1.0,
+          "speed": "slow"
+        }
+      ],
+      "props": [
+        {
+          "prop": "cart",
+          "x": 0.78,
+          "y": 1.02,
+          "size": 0.42,
+          "at": 0.2,
+          "enter": "slideRight",
+          "idle": "none",
+          "flip": true,
+          "v": {
+            "x": 0.8,
+            "y": 0.79,
+            "size": 0.36
+          }
+        },
+        {
+          "prop": "milk",
+          "x": 0.155,
+          "y": 0.44,
+          "size": 0.1,
+          "at": "@carton-0.3",
+          "enter": "pop",
+          "label": "MILK",
+          "v": {
+            "x": 0.36,
+            "y": 0.43,
+            "size": 0.12
+          }
+        }
+      ],
+      "host": {
+        "who": "host",
+        "position": "left",
+        "cues": [
+          {
+            "at": 0,
+            "pose": "explain",
+            "expression": "happy",
+            "talk": true
+          },
+          {
+            "at": "@carton",
+            "pose": "point",
+            "expression": "curious"
+          }
+        ]
+      },
+      "duration": 4
+    },
+    {
+      "id": "store",
+      "template": "stage",
+      "background": "cream",
+      "set": {
+        "name": "street"
+      },
+      "transition": {
+        "type": "wave",
+        "duration": 0.8,
+        "color": "teal"
+      },
+      "props": [
+        {
+          "prop": "pin",
+          "x": 0.25,
+          "y": 0.42,
+          "size": 0.16,
+          "at": "@purpose",
+          "enter": "drop",
+          "idle": "bounce",
+          "label": "MILK HERE",
+          "v": {
+            "x": 0.5,
+            "y": 0.42,
+            "size": 0.2
+          }
+        },
+        {
+          "prop": "footprints",
+          "x": 0.62,
+          "y": 0.98,
+          "size": 0.16,
+          "at": "@walk",
+          "enter": "rise",
+          "idle": "none",
+          "v": {
+            "x": 0.22,
+            "y": 0.8,
+            "size": 0.17
+          }
+        }
+      ],
+      "host": {
+        "who": "host",
+        "position": "left",
+        "cues": [
+          {
+            "at": 0,
+            "pose": "present",
+            "expression": "happy",
+            "talk": true
+          }
+        ]
+      },
+      "duration": 4
+    },
+    {
+      "id": "walk",
+      "template": "checklist",
+      "background": "cream",
+      "set": {
+        "name": "supermarket",
+        "dim": 0.1
+      },
+      "transition": {
+        "type": "swoosh",
+        "duration": 0.6,
+        "color": "amber"
+      },
+      "title": "On the way, you pass\u2026",
+      "items": [
+        "The bread",
+        "The snacks",
+        "The special offers"
+      ],
+      "revealAt": [
+        "@bread",
+        "@snacks",
+        "@offers"
+      ],
+      "host": {
+        "who": "host",
+        "position": "left",
+        "cues": [
+          {
+            "at": 0,
+            "pose": "point",
+            "expression": "curious"
+          },
+          {
+            "at": "@offers+0.5",
+            "pose": "shrug",
+            "expression": "concerned"
+          }
+        ]
+      },
+      "duration": 4
+    },
+    {
+      "id": "fact",
+      "template": "factCard",
+      "background": "amber",
+      "transition": {
+        "type": "wave",
+        "duration": 0.8,
+        "color": "navy"
+      },
+      "text": "Baseline chance of an unplanned purchase: about 46%.",
+      "highlight": "46%",
+      "source": "Inman, Winer & Ferraro, Journal of Marketing, 2009",
+      "duration": 4,
+      "backdrop": "shapes"
+    },
+    {
+      "id": "story",
+      "template": "stage",
+      "background": "cream",
+      "set": {
+        "name": "street"
+      },
+      "transition": {
+        "type": "blob",
+        "duration": 0.8,
+        "color": "teal"
+      },
+      "props": [
+        {
+          "prop": "magnifier",
+          "x": 0.28,
+          "y": 0.85,
+          "size": 0.34,
+          "at": "@whole-0.2",
+          "enter": "pop",
+          "idle": "wobble",
+          "moveTo": {
+            "at": "@practical",
+            "x": 0.7,
+            "y": 0.85,
+            "duration": 1.2
+          },
+          "v": {
+            "x": 0.3,
+            "y": 0.42,
+            "size": 0.3,
+            "moveTo": {
+              "at": "@practical",
+              "x": 0.7,
+              "y": 0.42,
+              "duration": 1.2
+            }
+          }
+        },
+        {
+          "prop": "question",
+          "x": 0.72,
+          "y": 0.55,
+          "size": 0.3,
+          "at": "@practical",
+          "enter": "pop",
+          "idle": "bounce",
+          "v": {
+            "x": 0.5,
+            "y": 0.3,
+            "size": 0.32
+          }
+        }
+      ],
+      "host": {
+        "who": "host",
+        "position": "left",
+        "cues": [
+          {
+            "at": 0,
+            "pose": "explain",
+            "expression": "neutral",
+            "talk": true
+          },
+          {
+            "at": "@practical",
+            "pose": "think",
+            "expression": "curious"
+          }
+        ],
+        "look": {
+          "outfit": "labcoat"
+        }
+      },
+      "duration": 4
+    },
+    {
+      "id": "logic",
+      "template": "titleCard",
+      "background": "navy",
+      "set": {
+        "name": "supermarket",
+        "dim": 0.35
+      },
+      "transition": {
+        "type": "drop",
+        "duration": 0.8,
+        "color": "teal"
+      },
+      "kicker": "Next time",
+      "title": "Part 2: The practical side",
+      "subtitle": "Follow so you don't miss it.",
+      "host": {
+        "who": "host",
+        "position": "left",
+        "cues": [
+          {
+            "at": 0,
+            "pose": "idle"
+          },
+          {
+            "at": "@dig",
+            "pose": "present",
+            "expression": "happy",
+            "talk": true
+          },
+          {
+            "at": "@follow",
+            "pose": "wave",
+            "expression": "happy",
+            "talk": true
+          }
+        ]
+      },
+      "duration": 4
+    }
+  ],
+  "music": {
+    "track": "main",
+    "volume": 0.18,
+    "duckTo": 0.07
+  },
+  "captions": true
+}

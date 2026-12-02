@@ -1,0 +1,74 @@
+{
+  "png_a": {
+    "speaker": "png",
+    "text": "Okay, Bougainville... we promised a vote back in 2019, and now parliament is finally deciding.",
+    "description": "A nervous, anxious adult male voice, polite and a little breathy, mid pitch, speaking carefully and worried.",
+    "seconds": 6.4
+  },
+  "png_b": {
+    "speaker": "png",
+    "text": "Okay, Bougainville... we promised a vote back in 2019, and now parliament is finally deciding.",
+    "description": "A flustered, slightly higher adult male voice, polite and sweating with stress, speaking quickly and trailing off.",
+    "seconds": 8.3
+  },
+  "bou_a": {
+    "speaker": "bou",
+    "text": "98% of us already voted yes! Come on, stamp the paper! I want my own UN seat! My own emoji! My own border!",
+    "description": "A very small, high-pitched, bouncy and excitable voice, like a tiny cheerful character, fast and squeaky.",
+    "seconds": 8.7
+  },
+  "bou_b": {
+    "speaker": "bou",
+    "text": "98% of us already voted yes! Come on, stamp the paper! I want my own UN seat! My own emoji! My own border!",
+    "description": "A young, bright, high and energetic voice that gets louder with excitement, fast and playful.",
+    "seconds": 9.6
+  },
+  "cn_a": {
+    "speaker": "cn",
+    "text": "Ni hao, brand-new Pacific friend! Need a deep-water port? A shiny new stadium? How about 500 bridges? All yours, just sign here saying I am the only China.",
+    "description": "A smooth, warm, confident salesman-style adult male voice, persuasive and relaxed, medium-low pitch.",
+    "seconds": 13.0
+  },
+  "cn_b": {
+    "speaker": "cn",
+    "text": "Ni hao, brand-new Pacific friend! Need a deep-water port? A shiny new stadium? How about 500 bridges? All yours, just sign here saying I am the only China.",
+    "description": "A silky, charming adult male voice, slightly amused, unhurried and very sure of himself.",
+    "seconds": 12.8
+  },
+  "tw_a": {
+    "speaker": "tw",
+    "text": "Don't listen to him! Recognize me! I'll give you agricultural tech, scholarships, and zero debt traps! Plus, we island nations gotta stick together!",
+    "description": "An earnest, enthusiastic adult male voice, friendly and a little defensive, quick and sincere, medium pitch.",
+    "seconds": 10.6
+  },
+  "tw_b": {
+    "speaker": "tw",
+    "text": "Don't listen to him! Recognize me! I'll give you agricultural tech, scholarships, and zero debt traps! Plus, we island nations gotta stick together!",
+    "description": "A bright, upbeat adult male voice, eager and warm, a bit indignant when pushing back.",
+    "seconds": 9.0
+  },
+  "au_a": {
+    "speaker": "au",
+    "text": "Mate... should we offer them a submarine or something?",
+    "description": "A relaxed, laid-back adult male voice speaking in a low whisper, casual and mildly worried.",
+    "seconds": 3.5
+  },
+  "au_b": {
+    "speaker": "au",
+    "text": "Mate... should we offer them a submarine or something?",
+    "description": "A low, easygoing adult male voice, hushed and conspiratorial, slow and calm.",
+    "seconds": 4.2
+  },
+  "usa_a": {
+    "speaker": "usa",
+    "text": "Way ahead of you.",
+    "description": "A loud, brash, confident adult male voice, cheerful and over-the-top, slow and sure of himself.",
+    "seconds": 1.5
+  },
+  "usa_b": {
+    "speaker": "usa",
+    "text": "Way ahead of you.",
+    "description": "A big, booming, friendly adult male voice, proud and relaxed, delivering lines with swagger.",
+    "seconds": 1.1
+  }
+}

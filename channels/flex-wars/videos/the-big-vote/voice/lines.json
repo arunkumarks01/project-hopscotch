@@ -1,0 +1,76 @@
+{
+  "lines": [
+    {
+      "id": "l1",
+      "speaker": "png",
+      "delivery": "nervous, sweating",
+      "text": "Okay, Bougainville... we promised a vote back in 2019, and now parliament is finally deciding."
+    },
+    {
+      "id": "l2",
+      "speaker": "bou",
+      "delivery": "excited squeak",
+      "text": "98% of us already voted yes! Come on, stamp the paper! I want my own UN seat! My own emoji! My own border!"
+    },
+    {
+      "id": "l3",
+      "speaker": "png",
+      "delivery": "sighs",
+      "text": "Just hold on, if I let you go, everyone else is gonna ask for independence too..."
+    },
+    {
+      "id": "l4",
+      "speaker": "bou",
+      "delivery": "blinks, confused",
+      "text": "Uh... who are you guys?"
+    },
+    {
+      "id": "l5",
+      "speaker": "cn",
+      "delivery": "smooth, salesman",
+      "text": "Ni hao, brand-new Pacific friend! Need a deep-water port? A shiny new stadium? How about 500 bridges? All yours, just sign here saying I am the only China."
+    },
+    {
+      "id": "l6",
+      "speaker": "tw",
+      "delivery": "pushing back, earnest",
+      "text": "Don't listen to him! Recognize me! I'll give you agricultural tech, scholarships, and zero debt traps! Plus, we island nations gotta stick together!"
+    },
+    {
+      "id": "l7",
+      "speaker": "cn",
+      "delivery": "escalating",
+      "text": "I'll build you a spaceport!"
+    },
+    {
+      "id": "l8",
+      "speaker": "tw",
+      "delivery": "escalating",
+      "text": "I'll give you free semiconductors!"
+    },
+    {
+      "id": "l9",
+      "speaker": "png",
+      "delivery": "stamp frozen mid-air, forgotten",
+      "text": "Guys... I haven't even finished counting the votes yet! He's not even a country yet!"
+    },
+    {
+      "id": "l10",
+      "speaker": "bou",
+      "delivery": "sunglasses on, on top of the pile",
+      "text": "Take your time, PNG. Actually, let them keep bidding for another week."
+    },
+    {
+      "id": "l11",
+      "speaker": "au",
+      "delivery": "whispering",
+      "text": "Mate... should we offer them a submarine or something?"
+    },
+    {
+      "id": "l12",
+      "speaker": "usa",
+      "delivery": "pulls out a giant eagle checkbook",
+      "text": "Way ahead of you."
+    }
+  ]
+}

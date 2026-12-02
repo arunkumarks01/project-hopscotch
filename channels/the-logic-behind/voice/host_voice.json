@@ -1,0 +1,13 @@
+{
+  "_note": "Host voice is LOCKED to host_ref.wav (a designed voice, approved by the user): every line is generated from that reference so all scenes are the same person. Voice-design mode regenerated a slightly different person per scene, which was clearly audible.",
+  "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-VoiceDesign-8bit",
+  "embed_model": "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-8bit",
+  "language": "English",
+  "description": "A friendly American male voice in his mid-thirties, warm and conversational, like a helpful neighbour explaining something over the fence. Clear midrange, relaxed pace.",
+  "candidates": 2,
+  "mode": "locked",
+  "lock": {
+    "audio": "host_ref.wav",
+    "text": "Ever notice that the milk is always at the very back of the store?"
+  }
+}

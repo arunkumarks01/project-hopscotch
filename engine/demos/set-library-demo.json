@@ -1,0 +1,265 @@
+{
+  "version": 1,
+  "title": "Set library demo",
+  "cast": {
+    "host": {
+      "body": "regular",
+      "head": "round",
+      "skin": "tan",
+      "hair": "short",
+      "hairColor": "brown",
+      "facialHair": "none",
+      "glasses": "round",
+      "outfit": "sweater"
+    }
+  },
+  "scenes": [
+    {
+      "id": "supermarket",
+      "template": "stage",
+      "duration": 3.6,
+      "background": "cream",
+      "set": {
+        "name": "supermarket"
+      },
+      "caption": "SUPERMARKET",
+      "camera": [
+        {
+          "at": 0,
+          "target": "center",
+          "zoom": 1.0,
+          "speed": "cut"
+        },
+        {
+          "at": 0.2,
+          "target": "host",
+          "zoom": 1.25,
+          "speed": "slow"
+        },
+        {
+          "at": 1.8,
+          "target": "content",
+          "zoom": 1.12,
+          "speed": "slow"
+        }
+      ],
+      "props": [
+        {
+          "prop": "bags",
+          "x": 0.5,
+          "y": 0.95,
+          "size": 0.2,
+          "at": 0.3
+        }
+      ],
+      "host": {
+        "who": "host",
+        "position": "left",
+        "cues": [
+          {
+            "at": 0,
+            "pose": "idle"
+          },
+          {
+            "at": 0.5,
+            "pose": "present",
+            "expression": "happy",
+            "talk": true
+          }
+        ],
+        "look": {
+          "outfit": "sweater"
+        }
+      }
+    },
+    {
+      "id": "street",
+      "template": "stage",
+      "duration": 3.6,
+      "background": "cream",
+      "set": {
+        "name": "street"
+      },
+      "caption": "STREET",
+      "camera": [
+        {
+          "at": 0,
+          "target": "center",
+          "zoom": 1.0,
+          "speed": "cut"
+        },
+        {
+          "at": 0.2,
+          "target": "host",
+          "zoom": 1.25,
+          "speed": "slow"
+        },
+        {
+          "at": 1.8,
+          "target": "content",
+          "zoom": 1.12,
+          "speed": "slow"
+        }
+      ],
+      "props": [
+        {
+          "prop": "package",
+          "x": 0.5,
+          "y": 0.95,
+          "size": 0.2,
+          "at": 0.3
+        }
+      ],
+      "host": {
+        "who": "host",
+        "position": "left",
+        "cues": [
+          {
+            "at": 0,
+            "pose": "idle"
+          },
+          {
+            "at": 0.5,
+            "pose": "present",
+            "expression": "happy",
+            "talk": true
+          }
+        ],
+        "look": {
+          "outfit": "hoodie"
+        }
+      },
+      "transition": {
+        "type": "wave",
+        "duration": 0.7,
+        "color": "teal"
+      }
+    },
+    {
+      "id": "kitchen",
+      "template": "stage",
+      "duration": 3.6,
+      "background": "cream",
+      "set": {
+        "name": "kitchen"
+      },
+      "caption": "KITCHEN",
+      "camera": [
+        {
+          "at": 0,
+          "target": "center",
+          "zoom": 1.0,
+          "speed": "cut"
+        },
+        {
+          "at": 0.2,
+          "target": "host",
+          "zoom": 1.25,
+          "speed": "slow"
+        },
+        {
+          "at": 1.8,
+          "target": "content",
+          "zoom": 1.12,
+          "speed": "slow"
+        }
+      ],
+      "props": [
+        {
+          "prop": "egg",
+          "x": 0.5,
+          "y": 0.95,
+          "size": 0.2,
+          "at": 0.3
+        }
+      ],
+      "host": {
+        "who": "host",
+        "position": "left",
+        "cues": [
+          {
+            "at": 0,
+            "pose": "idle"
+          },
+          {
+            "at": 0.5,
+            "pose": "present",
+            "expression": "happy",
+            "talk": true
+          }
+        ],
+        "look": {
+          "outfit": "tshirt"
+        }
+      },
+      "transition": {
+        "type": "swoosh",
+        "duration": 0.7,
+        "color": "amber"
+      }
+    },
+    {
+      "id": "office",
+      "template": "stage",
+      "duration": 3.6,
+      "background": "cream",
+      "set": {
+        "name": "office"
+      },
+      "caption": "OFFICE",
+      "camera": [
+        {
+          "at": 0,
+          "target": "center",
+          "zoom": 1.0,
+          "speed": "cut"
+        },
+        {
+          "at": 0.2,
+          "target": "host",
+          "zoom": 1.25,
+          "speed": "slow"
+        },
+        {
+          "at": 1.8,
+          "target": "content",
+          "zoom": 1.12,
+          "speed": "slow"
+        }
+      ],
+      "props": [
+        {
+          "prop": "chart",
+          "x": 0.5,
+          "y": 0.95,
+          "size": 0.2,
+          "at": 0.3
+        }
+      ],
+      "host": {
+        "who": "host",
+        "position": "left",
+        "cues": [
+          {
+            "at": 0,
+            "pose": "idle"
+          },
+          {
+            "at": 0.5,
+            "pose": "present",
+            "expression": "happy",
+            "talk": true
+          }
+        ],
+        "look": {
+          "outfit": "suit"
+        }
+      },
+      "transition": {
+        "type": "blob",
+        "duration": 0.7,
+        "color": "navy"
+      }
+    }
+  ]
+}

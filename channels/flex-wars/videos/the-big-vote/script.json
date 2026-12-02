@@ -1,0 +1,142 @@
+{
+  "title": "The Big Vote",
+  "strictness": "comedy",
+  "tone": "Silly geopolitics, fast escalation. Jokes about situations and gifts, never about people.",
+  "cast": {
+    "png": {
+      "flag": "pg",
+      "name": "Papua New Guinea",
+      "voice": "nervous, anxious, polite",
+      "color": "#2EC4B6"
+    },
+    "bou": {
+      "flag": "bougainville",
+      "name": "Bougainville",
+      "voice": "tiny, high, squeaky, excitable",
+      "color": "#FFC933"
+    },
+    "cn": {
+      "flag": "cn",
+      "name": "China",
+      "voice": "smooth, confident salesman",
+      "color": "#FF4D4D"
+    },
+    "tw": {
+      "flag": "tw",
+      "name": "Taiwan",
+      "voice": "earnest, enthusiastic, a little defensive",
+      "color": "#7DB8FF"
+    },
+    "au": {
+      "flag": "au",
+      "name": "Australia",
+      "voice": "relaxed, laid-back, mildly worried whisper",
+      "color": "#FFB25C"
+    },
+    "usa": {
+      "flag": "us",
+      "name": "USA",
+      "voice": "loud, brash, cheerful",
+      "color": "#B8A6FF"
+    }
+  },
+  "endCard": "Geopolitics: Where you don't even have to exist yet to get courted",
+  "lines": [
+    {
+      "id": "l1",
+      "scene": "vote",
+      "speaker": "png",
+      "kind": "joke",
+      "delivery": "nervous, sweating",
+      "text": "Okay, Bougainville... we promised a vote back in 2019, and now parliament is finally deciding."
+    },
+    {
+      "id": "l2",
+      "scene": "vote",
+      "speaker": "bou",
+      "kind": "joke",
+      "delivery": "excited squeak",
+      "text": "98% of us already voted yes! Come on, stamp the paper! I want my own UN seat! My own emoji! My own border!"
+    },
+    {
+      "id": "l3",
+      "scene": "vote",
+      "speaker": "png",
+      "kind": "joke",
+      "delivery": "sighs",
+      "text": "Just hold on, if I let you go, everyone else is gonna ask for independence too..."
+    },
+    {
+      "id": "l4",
+      "scene": "arrivals",
+      "speaker": "bou",
+      "kind": "joke",
+      "delivery": "blinks, confused",
+      "text": "Uh... who are you guys?"
+    },
+    {
+      "id": "l5",
+      "scene": "arrivals",
+      "speaker": "cn",
+      "kind": "joke",
+      "delivery": "smooth, salesman",
+      "text": "Ni hao, brand-new Pacific friend! Need a deep-water port? A shiny new stadium? How about 500 bridges? All yours, just sign here saying I am the only China."
+    },
+    {
+      "id": "l6",
+      "scene": "arrivals",
+      "speaker": "tw",
+      "kind": "joke",
+      "delivery": "pushing back, earnest",
+      "text": "Don't listen to him! Recognize me! I'll give you agricultural tech, scholarships, and zero debt traps! Plus, we island nations gotta stick together!"
+    },
+    {
+      "id": "l7",
+      "scene": "bidding",
+      "speaker": "cn",
+      "kind": "joke",
+      "delivery": "escalating",
+      "text": "I'll build you a spaceport!"
+    },
+    {
+      "id": "l8",
+      "scene": "bidding",
+      "speaker": "tw",
+      "kind": "joke",
+      "delivery": "escalating",
+      "text": "I'll give you free semiconductors!"
+    },
+    {
+      "id": "l9",
+      "scene": "bidding",
+      "speaker": "png",
+      "kind": "joke",
+      "delivery": "stamp frozen mid-air, forgotten",
+      "text": "Guys... I haven't even finished counting the votes yet! He's not even a country yet!"
+    },
+    {
+      "id": "l10",
+      "scene": "bidding",
+      "speaker": "bou",
+      "kind": "joke",
+      "delivery": "sunglasses on, on top of the pile",
+      "text": "Take your time, PNG. Actually, let them keep bidding for another week."
+    },
+    {
+      "id": "l11",
+      "scene": "outro",
+      "speaker": "au",
+      "kind": "joke",
+      "delivery": "whispering",
+      "text": "Mate... should we offer them a submarine or something?"
+    },
+    {
+      "id": "l12",
+      "scene": "outro",
+      "speaker": "usa",
+      "kind": "joke",
+      "delivery": "pulls out a giant eagle checkbook",
+      "text": "Way ahead of you."
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "new-channel",
+  "name": "New Channel",
+  "tagline": "",
+  "language": "en-US",
+  "platforms": {
+    "youtube": "",
+    "instagram": "",
+    "facebook": ""
+  },
+  "theme": {
+    "palette": {
+      "inkNavy": "#14213D",
+      "paperCream": "#F4EFE6",
+      "logicAmber": "#F2A541",
+      "signalCoral": "#E4572E",
+      "insightTeal": "#2A9D8F",
+      "slate": "#5C6B7A",
+      "deepInk": "#0B1324",
+      "snow": "#FBF8F2"
+    },
+    "font": "\"Avenir Next\", \"Helvetica Neue\", Arial, sans-serif"
+  },
+  "cast": {},
+  "voice": {
+    "config": "voice/host_voice.json"
+  },
+  "audio": {
+    "library": "audio-lib/library.json",
+    "defaultMusic": "main"
+  },
+  "content": {
+    "strictness": "friendly",
+    "tone": "Friendly neighbour explaining something over the fence. Curious, never preachy. Say what the evidence supports and no more."
+  },
+  "publish": {
+    "aiDisclosure": true,
+    "defaultVisibility": "unlisted",
+    "madeForKids": false,
+    "category": "Education",
+    "language": "en",
+    "defaultHashtags": [],
+    "descriptionFooter": "",
+    "syntheticVoiceNote": "Narrated with an AI-generated voice. Characters and scenes are original animation."
+  }
+}

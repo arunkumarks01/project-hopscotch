@@ -1,0 +1,21 @@
+# dependencies, builds, caches
+node_modules/
+.venv/
+out/
+.remotion/
+*.log
+.DS_Store
+
+# generated per run (rebuilt by the pipeline)
+**/.resolved/
+engine/public/audio/
+engine/src/brand/studio-spec.json
+engine/src/brand/theme.json
+
+# licensed / third-party material that must not be redistributed
+engine/public/audio-lib/epidemic/
+reference-images/
+voice/research/
+
+# local tooling
+.claude/

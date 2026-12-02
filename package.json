@@ -1,0 +1,14 @@
+{
+  "name": "project-hopscotch",
+  "private": true,
+  "description": "Video engine for our YouTube / Instagram / Facebook channels. Commands forward to engine/ so they work from here.",
+  "scripts": {
+    "studio": "npm --prefix engine run studio",
+    "voice": "npm --prefix engine run voice --",
+    "render": "npm --prefix engine run render:spec --",
+    "publish:pack": "npm --prefix engine run publish:pack --",
+    "check:publish": "npm --prefix engine run check:publish --",
+    "check:script": "npm --prefix engine run check:script --",
+    "site": "npm --prefix engine run site"
+  }
+}

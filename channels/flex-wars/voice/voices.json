@@ -1,0 +1,33 @@
+{
+  "_note": "PROVISIONAL: candidate A for every character until the owner picks. Each character is locked to its reference clip.",
+  "mode": "speakers",
+  "embed_model": "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-8bit",
+  "language": "English",
+  "candidates": 2,
+  "speakers": {
+    "png": {
+      "audio": "refs/png.wav",
+      "text": "Okay, Bougainville... we promised a vote back in 2019, and now parliament is finally deciding."
+    },
+    "bou": {
+      "audio": "refs/bou.wav",
+      "text": "98% of us already voted yes! Come on, stamp the paper! I want my own UN seat! My own emoji! My own border!"
+    },
+    "cn": {
+      "audio": "refs/cn.wav",
+      "text": "Ni hao, brand-new Pacific friend! Need a deep-water port? A shiny new stadium? How about 500 bridges? All yours, just sign here saying I am the only China."
+    },
+    "tw": {
+      "audio": "refs/tw.wav",
+      "text": "Don't listen to him! Recognize me! I'll give you agricultural tech, scholarships, and zero debt traps! Plus, we island nations gotta stick together!"
+    },
+    "au": {
+      "audio": "refs/au.wav",
+      "text": "Mate... should we offer them a submarine or something?"
+    },
+    "usa": {
+      "audio": "refs/usa.wav",
+      "text": "Way ahead of you."
+    }
+  }
+}

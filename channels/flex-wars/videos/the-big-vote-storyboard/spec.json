@@ -1,0 +1,928 @@
+{
+  "version": 1,
+  "title": "The Big Vote \u2014 storyboard",
+  "captions": false,
+  "sfx": false,
+  "scenes": [
+    {
+      "id": "p1",
+      "template": "dialogue",
+      "background": "cream",
+      "set": {
+        "name": "tropics",
+        "mood": "dawn"
+      },
+      "duration": 1.0,
+      "camera": [
+        {
+          "at": 0,
+          "target": "at:0.5,0.42",
+          "zoom": 0.5,
+          "speed": "cut",
+          "roll": 0
+        }
+      ],
+      "actors": [
+        {
+          "id": "png",
+          "flag": "pg",
+          "x": 0.42,
+          "y": 0.58,
+          "size": 0.16,
+          "cues": [
+            {
+              "at": 0,
+              "do": "expression",
+              "id": "sad"
+            },
+            {
+              "at": 0,
+              "do": "turn",
+              "to": 0.6
+            },
+            {
+              "at": 0,
+              "do": "look",
+              "x": 0.48,
+              "y": 0.05
+            }
+          ]
+        },
+        {
+          "id": "bou",
+          "flag": "bougainville",
+          "x": 0.6,
+          "y": 0.58,
+          "size": 0.09,
+          "cues": [
+            {
+              "at": 0,
+              "do": "expression",
+              "id": "happy"
+            },
+            {
+              "at": 0,
+              "do": "turn",
+              "to": -0.6
+            },
+            {
+              "at": 0,
+              "do": "look",
+              "x": -0.48,
+              "y": 0.05
+            }
+          ]
+        }
+      ],
+      "objects": [],
+      "texts": [
+        {
+          "text": "THE BIG VOTE",
+          "at": 0,
+          "y": 0.13,
+          "style": "title"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "template": "dialogue",
+      "background": "cream",
+      "set": {
+        "name": "tropics",
+        "mood": "dawn"
+      },
+      "duration": 1.0,
+      "camera": [
+        {
+          "at": 0,
+          "target": "actors",
+          "zoom": 1.12,
+          "speed": "cut",
+          "roll": 0
+        }
+      ],
+      "actors": [
+        {
+          "id": "png",
+          "flag": "pg",
+          "x": 0.3,
+          "y": 0.58,
+          "size": 0.34,
+          "cues": [
+            {
+              "at": 0,
+              "do": "expression",
+              "id": "sad"
+            },
+            {
+              "at": 0,
+              "do": "emote",
+              "kind": "sweat",
+              "dur": 3
+            },
+            {
+              "at": 0,
+              "do": "turn",
+              "to": 0.7
+            },
+            {
+              "at": 0,
+              "do": "look",
+              "x": 0.5599999999999999,
+              "y": 0.05
+            }
+          ],
+          "held": {
+            "item": "stamp",
+            "side": "right"
+          }
+        },
+        {
+          "id": "bou",
+          "flag": "bougainville",
+          "x": 0.75,
+          "y": 0.58,
+          "size": 0.2,
+          "cues": [
+            {
+              "at": 0,
+              "do": "expression",
+              "id": "happy"
+            },
+            {
+              "at": 0,
+              "do": "turn",
+              "to": -0.7
+            },
+            {
+              "at": 0,
+              "do": "look",
+              "x": -0.5599999999999999,
+              "y": 0.05
+            }
+          ]
+        }
+      ],
+      "objects": [
+        {
+          "kind": "ballotBox",
+          "x": 0.53,
+          "y": 0.58,
+          "size": 0.14,
+          "enter": "none"
+        }
+      ],
+      "texts": []
+    },
+    {
+      "id": "p3",
+      "template": "dialogue",
+      "background": "cream",
+      "set": {
+        "name": "tropics",
+        "mood": "dawn"
+      },
+      "duration": 1.0,
+      "camera": [
+        {
+          "at": 0,
+          "target": "at:0.5,0.5",
+          "zoom": 1.0,
+          "speed": "cut",
+          "roll": 0
+        }
+      ],
+      "actors": [
+        {
+          "id": "png",
+          "flag": "pg",
+          "x": 0.06,
+          "y": 0.62,
+          "size": 0.62,
+          "cues": [
+            {
+              "at": 0,
+              "do": "expression",
+              "id": "sad"
+            },
+            {
+              "at": 0,
+              "do": "turn",
+              "to": 0.95
+            },
+            {
+              "at": 0,
+              "do": "look",
+              "x": 0.76,
+              "y": 0.05
+            }
+          ],
+          "blur": 9,
+          "z": 5
+        },
+        {
+          "id": "bou",
+          "flag": "bougainville",
+          "x": 0.64,
+          "y": 0.58,
+          "size": 0.3,
+          "cues": [
+            {
+              "at": 0,
+              "do": "expression",
+              "id": "excited"
+            },
+            {
+              "at": 0,
+              "do": "emote",
+              "kind": "sparkle",
+              "dur": 3
+            },
+            {
+              "at": 0,
+              "do": "turn",
+              "to": -0.7
+            },
+            {
+              "at": 0,
+              "do": "look",
+              "x": -0.5599999999999999,
+              "y": 0.05
+            }
+          ]
+        }
+      ],
+      "objects": [],
+      "texts": []
+    },
+    {
+      "id": "p4",
+      "template": "dialogue",
+      "background": "cream",
+      "set": {
+        "name": "tropics",
+        "mood": "day",
+        "offsetX": 0.95,
+        "offsetY": -0.07
+      },
+      "duration": 1.0,
+      "camera": [
+        {
+          "at": 0,
+          "target": "at:0.5,0.5",
+          "zoom": 1.1,
+          "speed": "cut",
+          "roll": 0
+        }
+      ],
+      "actors": [
+        {
+          "id": "bou",
+          "flag": "bougainville",
+          "x": 0.3,
+          "y": 0.58,
+          "size": 0.24,
+          "cues": [
+            {
+              "at": 0,
+              "do": "expression",
+              "id": "confused"
+            },
+            {
+              "at": 0,
+              "do": "emote",
+              "kind": "question",
+              "dur": 3
+            },
+            {
+              "at": 0,
+              "do": "turn",
+              "to": 0.8
+            },
+            {
+              "at": 0,
+              "do": "look",
+              "x": 0.6400000000000001,
+              "y": 0.05
+            }
+          ]
+        }
+      ],
+      "objects": [
+        {
+          "kind": "bushEyes",
+          "x": 0.72,
+          "y": 0.58,
+          "size": 0.26,
+          "enter": "none",
+          "rustle": true
+        }
+      ],
+      "texts": []
+    },
+    {
+      "id": "p5",
+      "template": "dialogue",
+      "background": "cream",
+      "set": {
+        "name": "tropics",
+        "mood": "day",
+        "offsetX": 0.95,
+        "offsetY": -0.07
+      },
+      "duration": 1.0,
+      "camera": [
+        {
+          "at": 0,
+          "target": "at:0.5,0.5",
+          "zoom": 1.0,
+          "speed": "cut",
+          "roll": 0
+        }
+      ],
+      "actors": [
+        {
+          "id": "bou",
+          "flag": "bougainville",
+          "x": 0.92,
+          "y": 0.62,
+          "size": 0.55,
+          "cues": [
+            {
+              "at": 0,
+              "do": "expression",
+              "id": "happy"
+            },
+            {
+              "at": 0,
+              "do": "turn",
+              "to": -0.95
+            },
+            {
+              "at": 0,
+              "do": "look",
+              "x": -0.76,
+              "y": 0.05
+            }
+          ],
+          "blur": 9,
+          "z": 5
+        },
+        {
+          "id": "cn",
+          "flag": "cn",
+          "x": 0.4,
+          "y": 0.58,
+          "size": 0.36,
+          "cues": [
+            {
+              "at": 0,
+              "do": "expression",
+              "id": "smug"
+            },
+            {
+              "at": 0,
+              "do": "turn",
+              "to": 0.7
+            },
+            {
+              "at": 0,
+              "do": "look",
+              "x": 0.5599999999999999,
+              "y": 0.05
+            }
+          ],
+          "held": {
+            "item": "suitcase",
+            "side": "right"
+          }
+        }
+      ],
+      "objects": [
+        {
+          "kind": "panda",
+          "x": 0.2,
+          "y": 0.37,
+          "size": 0.12,
+          "enter": "none"
+        },
+        {
+          "kind": "moneyBag",
+          "x": 0.6,
+          "y": 0.34,
+          "size": 0.1,
+          "enter": "none"
+        }
+      ],
+      "texts": []
+    },
+    {
+      "id": "p6",
+      "template": "dialogue",
+      "background": "cream",
+      "set": {
+        "name": "tropics",
+        "mood": "golden"
+      },
+      "duration": 1.0,
+      "camera": [
+        {
+          "at": 0,
+          "target": "at:0.5,0.5",
+          "zoom": 1.05,
+          "speed": "cut",
+          "roll": 0
+        }
+      ],
+      "actors": [
+        {
+          "id": "png",
+          "flag": "pg",
+          "x": 0.5,
+          "y": 0.53,
+          "size": 0.14,
+          "cues": [
+            {
+              "at": 0,
+              "do": "expression",
+              "id": "scared"
+            },
+            {
+              "at": 0,
+              "do": "turn",
+              "to": 0
+            },
+            {
+              "at": 0,
+              "do": "look",
+              "x": 0.0,
+              "y": 0.05
+            }
+          ],
+          "blur": 3,
+          "z": -5
+        },
+        {
+          "id": "cn",
+          "flag": "cn",
+          "x": 0.25,
+          "y": 0.6,
+          "size": 0.32,
+          "cues": [
+            {
+              "at": 0,
+              "do": "expression",
+              "id": "angry"
+            },
+            {
+              "at": 0,
+              "do": "turn",
+              "to": 0.85
+            },
+            {
+              "at": 0,
+              "do": "look",
+              "x": 0.68,
+              "y": 0.05
+            }
+          ]
+        },
+        {
+          "id": "tw",
+          "flag": "tw",
+          "x": 0.75,
+          "y": 0.6,
+          "size": 0.3,
+          "cues": [
+            {
+              "at": 0,
+              "do": "expression",
+              "id": "angry"
+            },
+            {
+              "at": 0,
+              "do": "turn",
+              "to": -0.85
+            },
+            {
+              "at": 0,
+              "do": "look",
+              "x": -0.68,
+              "y": 0.05
+            }
+          ]
+        }
+      ],
+      "objects": [
+        {
+          "kind": "rocket",
+          "x": 0.3,
+          "y": 0.36,
+          "size": 0.13,
+          "enter": "none"
+        },
+        {
+          "kind": "chip",
+          "x": 0.7,
+          "y": 0.36,
+          "size": 0.11,
+          "enter": "none"
+        }
+      ],
+      "texts": []
+    },
+    {
+      "id": "p7",
+      "template": "dialogue",
+      "background": "cream",
+      "set": {
+        "name": "tropics",
+        "mood": "golden"
+      },
+      "duration": 1.0,
+      "camera": [
+        {
+          "at": 0,
+          "target": "at:0.5,0.5",
+          "zoom": 1.0,
+          "speed": "cut",
+          "roll": 0
+        }
+      ],
+      "actors": [
+        {
+          "id": "png",
+          "flag": "pg",
+          "x": 0.5,
+          "y": 0.58,
+          "size": 0.46,
+          "cues": [
+            {
+              "at": 0,
+              "do": "expression",
+              "id": "wide-shock"
+            },
+            {
+              "at": 0,
+              "do": "emote",
+              "kind": "sweat",
+              "dur": 3
+            },
+            {
+              "at": 0,
+              "do": "turn",
+              "to": 0
+            },
+            {
+              "at": 0,
+              "do": "look",
+              "x": 0,
+              "y": -0.1
+            }
+          ]
+        },
+        {
+          "id": "cn",
+          "flag": "cn",
+          "x": 0.0,
+          "y": 0.64,
+          "size": 0.6,
+          "cues": [
+            {
+              "at": 0,
+              "do": "expression",
+              "id": "greedy"
+            },
+            {
+              "at": 0,
+              "do": "turn",
+              "to": 0.9
+            },
+            {
+              "at": 0,
+              "do": "look",
+              "x": 0.7200000000000001,
+              "y": 0.05
+            }
+          ],
+          "blur": 10,
+          "z": 5
+        },
+        {
+          "id": "tw",
+          "flag": "tw",
+          "x": 1.0,
+          "y": 0.64,
+          "size": 0.6,
+          "cues": [
+            {
+              "at": 0,
+              "do": "expression",
+              "id": "greedy"
+            },
+            {
+              "at": 0,
+              "do": "turn",
+              "to": -0.9
+            },
+            {
+              "at": 0,
+              "do": "look",
+              "x": -0.7200000000000001,
+              "y": 0.05
+            }
+          ],
+          "blur": 10,
+          "z": 5
+        }
+      ],
+      "objects": [],
+      "texts": []
+    },
+    {
+      "id": "p8",
+      "template": "dialogue",
+      "background": "cream",
+      "set": {
+        "name": "tropics",
+        "mood": "golden"
+      },
+      "duration": 1.0,
+      "camera": [
+        {
+          "at": 0,
+          "target": "at:0.5,0.5",
+          "zoom": 1.0,
+          "speed": "cut",
+          "roll": -3
+        }
+      ],
+      "actors": [
+        {
+          "id": "bou",
+          "flag": "bougainville",
+          "x": 0.5,
+          "y": 0.43,
+          "size": 0.2,
+          "cues": [
+            {
+              "at": 0,
+              "do": "expression",
+              "id": "cool"
+            },
+            {
+              "at": 0,
+              "do": "turn",
+              "to": 0
+            },
+            {
+              "at": 0,
+              "do": "look",
+              "x": 0,
+              "y": 0.1
+            }
+          ],
+          "z": 3
+        },
+        {
+          "id": "cn",
+          "flag": "cn",
+          "x": 0.16,
+          "y": 0.62,
+          "size": 0.28,
+          "cues": [
+            {
+              "at": 0,
+              "do": "expression",
+              "id": "greedy"
+            },
+            {
+              "at": 0,
+              "do": "turn",
+              "to": 0.6
+            },
+            {
+              "at": 0,
+              "do": "look",
+              "x": 0.5,
+              "y": -0.6
+            }
+          ]
+        },
+        {
+          "id": "tw",
+          "flag": "tw",
+          "x": 0.84,
+          "y": 0.62,
+          "size": 0.28,
+          "cues": [
+            {
+              "at": 0,
+              "do": "expression",
+              "id": "greedy"
+            },
+            {
+              "at": 0,
+              "do": "turn",
+              "to": -0.6
+            },
+            {
+              "at": 0,
+              "do": "look",
+              "x": -0.5,
+              "y": -0.6
+            }
+          ]
+        }
+      ],
+      "objects": [
+        {
+          "kind": "cashPile",
+          "x": 0.5,
+          "y": 0.62,
+          "size": 0.42,
+          "enter": "none"
+        }
+      ],
+      "texts": []
+    },
+    {
+      "id": "p9",
+      "template": "dialogue",
+      "background": "cream",
+      "set": {
+        "name": "tropics",
+        "mood": "dusk",
+        "offsetX": -0.85,
+        "offsetY": -0.03
+      },
+      "duration": 1.0,
+      "camera": [
+        {
+          "at": 0,
+          "target": "actors",
+          "zoom": 1.15,
+          "speed": "cut",
+          "roll": 0
+        }
+      ],
+      "actors": [
+        {
+          "id": "au",
+          "flag": "au",
+          "x": 0.32,
+          "y": 0.56,
+          "size": 0.3,
+          "cues": [
+            {
+              "at": 0,
+              "do": "turn",
+              "to": 0.5
+            },
+            {
+              "at": 0,
+              "do": "look",
+              "x": 0.4,
+              "y": 0.05
+            }
+          ],
+          "held": {
+            "item": "binoculars",
+            "side": "right"
+          }
+        },
+        {
+          "id": "usa",
+          "flag": "us",
+          "x": 0.7,
+          "y": 0.56,
+          "size": 0.32,
+          "cues": [
+            {
+              "at": 0,
+              "do": "expression",
+              "id": "smug"
+            },
+            {
+              "at": 0,
+              "do": "turn",
+              "to": -0.6
+            },
+            {
+              "at": 0,
+              "do": "look",
+              "x": -0.48,
+              "y": 0.05
+            }
+          ],
+          "held": {
+            "item": "checkbook",
+            "side": "right"
+          }
+        }
+      ],
+      "objects": [
+        {
+          "kind": "ridge",
+          "x": 0.5,
+          "y": 0.66,
+          "size": 0.5,
+          "enter": "none",
+          "layer": "front"
+        }
+      ],
+      "texts": []
+    },
+    {
+      "id": "p10",
+      "template": "dialogue",
+      "background": "cream",
+      "set": {
+        "name": "tropics",
+        "mood": "dusk",
+        "offsetX": -0.85,
+        "offsetY": -0.03
+      },
+      "duration": 1.0,
+      "camera": [
+        {
+          "at": 0,
+          "target": "at:0.5,0.45",
+          "zoom": 0.55,
+          "speed": "cut",
+          "roll": 0
+        }
+      ],
+      "actors": [
+        {
+          "id": "au",
+          "flag": "au",
+          "x": 0.32,
+          "y": 0.56,
+          "size": 0.3,
+          "cues": [
+            {
+              "at": 0,
+              "do": "expression",
+              "id": "suspicious"
+            },
+            {
+              "at": 0,
+              "do": "turn",
+              "to": 0.5
+            },
+            {
+              "at": 0,
+              "do": "look",
+              "x": 0.4,
+              "y": 0.05
+            }
+          ]
+        },
+        {
+          "id": "usa",
+          "flag": "us",
+          "x": 0.7,
+          "y": 0.56,
+          "size": 0.32,
+          "cues": [
+            {
+              "at": 0,
+              "do": "expression",
+              "id": "smug"
+            },
+            {
+              "at": 0,
+              "do": "turn",
+              "to": -0.6
+            },
+            {
+              "at": 0,
+              "do": "look",
+              "x": -0.48,
+              "y": 0.05
+            }
+          ]
+        }
+      ],
+      "objects": [
+        {
+          "kind": "ridge",
+          "x": 0.5,
+          "y": 0.66,
+          "size": 0.5,
+          "enter": "none",
+          "layer": "front"
+        }
+      ],
+      "texts": [
+        {
+          "text": "Geopolitics: Where you don't even have to exist yet to get courted",
+          "at": 0,
+          "y": 0.14
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "title": "Flex Wars #1: Who invented it first?",
+  "strictness": "comedy",
+  "tone": "Silly, fast, absurd escalation. Jokes about things, never about people.",
+  "cast": {
+    "it": {
+      "flag": "it",
+      "name": "Italy",
+      "voice": "energetic, theatrical, quick"
+    },
+    "en": {
+      "flag": "gb-eng",
+      "name": "England",
+      "voice": "dry, deadpan, unhurried"
+    },
+    "ch": {
+      "flag": "ch",
+      "name": "Switzerland",
+      "voice": "flat, calm, precise"
+    }
+  },
+  "lines": [
+    {
+      "id": "l1",
+      "scene": "l1",
+      "speaker": "it",
+      "kind": "joke",
+      "delivery": "smug, theatrical",
+      "text": "Excuse me. I invented pasta."
+    },
+    {
+      "id": "l2",
+      "scene": "l2",
+      "speaker": "en",
+      "kind": "joke",
+      "delivery": "flat, bored",
+      "text": "I invented football."
+    },
+    {
+      "id": "l3",
+      "scene": "l3",
+      "speaker": "it",
+      "kind": "joke",
+      "delivery": "offended, dramatic",
+      "text": "Football? I invented the Renaissance."
+    },
+    {
+      "id": "l4",
+      "scene": "l4",
+      "speaker": "en",
+      "kind": "joke",
+      "delivery": "calm, unimpressed",
+      "text": "I invented tea."
+    },
+    {
+      "id": "l5",
+      "scene": "l5",
+      "speaker": "it",
+      "kind": "joke",
+      "delivery": "panicking, making it up",
+      "text": "Tea?! I invented... Tuesday."
+    },
+    {
+      "id": "l6",
+      "scene": "l6",
+      "speaker": "en",
+      "kind": "joke",
+      "delivery": "smug for the first time",
+      "text": "I invented the weekend."
+    },
+    {
+      "id": "l7",
+      "scene": "l7",
+      "speaker": "it",
+      "kind": "joke",
+      "delivery": "triumphant",
+      "text": "I invented the second weekend."
+    },
+    {
+      "id": "l8",
+      "scene": "l8",
+      "speaker": "en",
+      "kind": "joke",
+      "delivery": "deadpan, escalating",
+      "text": "I invented the third weekend."
+    },
+    {
+      "id": "l9",
+      "scene": "l9",
+      "speaker": "ch",
+      "kind": "joke",
+      "delivery": "flat, precise, calm",
+      "text": "I invented being on time."
+    },
+    {
+      "id": "l10",
+      "scene": "l10",
+      "speaker": "ch",
+      "kind": "joke",
+      "delivery": "flat, precise, calm",
+      "text": "You are both four minutes late."
+    },
+    {
+      "id": "l11",
+      "scene": "l11",
+      "speaker": "en",
+      "kind": "joke",
+      "delivery": "small, worried",
+      "text": "Is that... a rule?"
+    },
+    {
+      "id": "l12",
+      "scene": "l12",
+      "speaker": "ch",
+      "kind": "joke",
+      "delivery": "flat, final",
+      "text": "Yes. Next."
+    }
+  ]
+}

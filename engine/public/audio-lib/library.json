@@ -1,0 +1,39 @@
+{
+  "_note": "Epidemic Sound files (downloaded via the Epidemic connector, user's subscription). Do not publish/redistribute public/audio-lib/epidemic/. Several files per effect are rotated through automatically. Old synthesised beeps remain in placeholder/ for tests.",
+  "music": {
+    "main": "epidemic/music/backwards-walk-full.mp3",
+    "sparse": "epidemic/music/backwards-walk-instruments.mp3"
+  },
+  "sfx": {
+    "whoosh": [
+      "epidemic/sfx/whoosh-1.wav",
+      "epidemic/sfx/whoosh-2.wav"
+    ],
+    "whoosh-soft": [
+      "epidemic/sfx/whoosh-soft-1.wav"
+    ],
+    "splash": [
+      "epidemic/sfx/splash-1.wav",
+      "epidemic/sfx/splash-2.wav"
+    ],
+    "pop": [
+      "epidemic/sfx/pop-1.wav",
+      "epidemic/sfx/pop-2.wav"
+    ],
+    "thud": [
+      "epidemic/sfx/thud-1.wav"
+    ],
+    "tick": [
+      "epidemic/sfx/tick-1.wav",
+      "epidemic/sfx/tick-2.wav"
+    ],
+    "ding": [
+      "epidemic/sfx/ding-1.wav"
+    ]
+  },
+  "musicCredits": {
+    "main": "Backwards Walk by Stationary Sign",
+    "sparse": "Backwards Walk (instruments stem) by Stationary Sign"
+  },
+  "credit": "Music and sound effects: Epidemic Sound"
+}

@@ -1,0 +1,170 @@
+{
+  "_note": "Every prop the spec can use. src is the untouched original; scripts/recolor.mjs writes the palette-locked copy to public/props/<id>.svg.",
+  "props": {
+    "apple": {
+      "src": "fluent/apple.svg",
+      "source": "Microsoft Fluent Emoji (Flat) - github.com/microsoft/fluentui-emoji",
+      "license": "MIT"
+    },
+    "bags": {
+      "src": "fluent/bags.svg",
+      "source": "Microsoft Fluent Emoji (Flat) - github.com/microsoft/fluentui-emoji",
+      "license": "MIT"
+    },
+    "baguette": {
+      "src": "fluent/baguette.svg",
+      "source": "Microsoft Fluent Emoji (Flat) - github.com/microsoft/fluentui-emoji",
+      "license": "MIT"
+    },
+    "banana": {
+      "src": "fluent/banana.svg",
+      "source": "Microsoft Fluent Emoji (Flat) - github.com/microsoft/fluentui-emoji",
+      "license": "MIT"
+    },
+    "barchart": {
+      "src": "fluent/barchart.svg",
+      "source": "Microsoft Fluent Emoji (Flat) - github.com/microsoft/fluentui-emoji",
+      "license": "MIT"
+    },
+    "brain": {
+      "src": "fluent/brain.svg",
+      "source": "Microsoft Fluent Emoji (Flat) - github.com/microsoft/fluentui-emoji",
+      "license": "MIT"
+    },
+    "bread": {
+      "src": "fluent/bread.svg",
+      "source": "Microsoft Fluent Emoji (Flat) - github.com/microsoft/fluentui-emoji",
+      "license": "MIT"
+    },
+    "bulb": {
+      "src": "fluent/bulb.svg",
+      "source": "Microsoft Fluent Emoji (Flat) - github.com/microsoft/fluentui-emoji",
+      "license": "MIT"
+    },
+    "carrot": {
+      "src": "fluent/carrot.svg",
+      "source": "Microsoft Fluent Emoji (Flat) - github.com/microsoft/fluentui-emoji",
+      "license": "MIT"
+    },
+    "cart": {
+      "src": "fluent/cart.svg",
+      "source": "Microsoft Fluent Emoji (Flat) - github.com/microsoft/fluentui-emoji",
+      "license": "MIT"
+    },
+    "chart": {
+      "src": "fluent/chart.svg",
+      "source": "Microsoft Fluent Emoji (Flat) - github.com/microsoft/fluentui-emoji",
+      "license": "MIT"
+    },
+    "cheese": {
+      "src": "fluent/cheese.svg",
+      "source": "Microsoft Fluent Emoji (Flat) - github.com/microsoft/fluentui-emoji",
+      "license": "MIT"
+    },
+    "chocolate": {
+      "src": "fluent/chocolate.svg",
+      "source": "Microsoft Fluent Emoji (Flat) - github.com/microsoft/fluentui-emoji",
+      "license": "MIT"
+    },
+    "coin": {
+      "src": "fluent/coin.svg",
+      "source": "Microsoft Fluent Emoji (Flat) - github.com/microsoft/fluentui-emoji",
+      "license": "MIT"
+    },
+    "cookie": {
+      "src": "fluent/cookie.svg",
+      "source": "Microsoft Fluent Emoji (Flat) - github.com/microsoft/fluentui-emoji",
+      "license": "MIT"
+    },
+    "cow": {
+      "src": "fluent/cow.svg",
+      "source": "Microsoft Fluent Emoji (Flat) - github.com/microsoft/fluentui-emoji",
+      "license": "MIT"
+    },
+    "egg": {
+      "src": "fluent/egg.svg",
+      "source": "Microsoft Fluent Emoji (Flat) - github.com/microsoft/fluentui-emoji",
+      "license": "MIT"
+    },
+    "footprints": {
+      "src": "fluent/footprints.svg",
+      "source": "Microsoft Fluent Emoji (Flat) - github.com/microsoft/fluentui-emoji",
+      "license": "MIT"
+    },
+    "hourglass": {
+      "src": "fluent/hourglass.svg",
+      "source": "Microsoft Fluent Emoji (Flat) - github.com/microsoft/fluentui-emoji",
+      "license": "MIT"
+    },
+    "ice": {
+      "src": "fluent/ice.svg",
+      "source": "Microsoft Fluent Emoji (Flat) - github.com/microsoft/fluentui-emoji",
+      "license": "MIT"
+    },
+    "lock": {
+      "src": "fluent/lock.svg",
+      "source": "Microsoft Fluent Emoji (Flat) - github.com/microsoft/fluentui-emoji",
+      "license": "MIT"
+    },
+    "magnifier": {
+      "src": "fluent/magnifier.svg",
+      "source": "Microsoft Fluent Emoji (Flat) - github.com/microsoft/fluentui-emoji",
+      "license": "MIT"
+    },
+    "milk": {
+      "src": "fluent/milk.svg",
+      "source": "Microsoft Fluent Emoji (Flat) - github.com/microsoft/fluentui-emoji",
+      "license": "MIT"
+    },
+    "money": {
+      "src": "fluent/money.svg",
+      "source": "Microsoft Fluent Emoji (Flat) - github.com/microsoft/fluentui-emoji",
+      "license": "MIT"
+    },
+    "package": {
+      "src": "fluent/package.svg",
+      "source": "Microsoft Fluent Emoji (Flat) - github.com/microsoft/fluentui-emoji",
+      "license": "MIT"
+    },
+    "pin": {
+      "src": "fluent/pin.svg",
+      "source": "Microsoft Fluent Emoji (Flat) - github.com/microsoft/fluentui-emoji",
+      "license": "MIT"
+    },
+    "question": {
+      "src": "fluent/question.svg",
+      "source": "Microsoft Fluent Emoji (Flat) - github.com/microsoft/fluentui-emoji",
+      "license": "MIT"
+    },
+    "receipt": {
+      "src": "fluent/receipt.svg",
+      "source": "Microsoft Fluent Emoji (Flat) - github.com/microsoft/fluentui-emoji",
+      "license": "MIT"
+    },
+    "snowflake": {
+      "src": "fluent/snowflake.svg",
+      "source": "Microsoft Fluent Emoji (Flat) - github.com/microsoft/fluentui-emoji",
+      "license": "MIT"
+    },
+    "stopwatch": {
+      "src": "fluent/stopwatch.svg",
+      "source": "Microsoft Fluent Emoji (Flat) - github.com/microsoft/fluentui-emoji",
+      "license": "MIT"
+    },
+    "store": {
+      "src": "fluent/store.svg",
+      "source": "Microsoft Fluent Emoji (Flat) - github.com/microsoft/fluentui-emoji",
+      "license": "MIT"
+    },
+    "thermometer": {
+      "src": "fluent/thermometer.svg",
+      "source": "Microsoft Fluent Emoji (Flat) - github.com/microsoft/fluentui-emoji",
+      "license": "MIT"
+    },
+    "truck": {
+      "src": "fluent/truck.svg",
+      "source": "Microsoft Fluent Emoji (Flat) - github.com/microsoft/fluentui-emoji",
+      "license": "MIT"
+    }
+  }
+}

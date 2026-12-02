@@ -1,0 +1,773 @@
+{
+  "version": 1,
+  "title": "The Big Vote",
+  "captions": true,
+  "scenes": [
+    {
+      "id": "vote",
+      "template": "dialogue",
+      "background": "cream",
+      "set": {
+        "name": "tropics",
+        "mood": "dawn"
+      },
+      "camera": "auto",
+      "tail": 0.5,
+      "texts": [
+        {
+          "text": "THE BIG VOTE",
+          "at": 0.7,
+          "exitAt": 3.3,
+          "y": 0.13,
+          "style": "title"
+        }
+      ],
+      "objects": [
+        {
+          "id": "box",
+          "kind": "ballotBox",
+          "x": 0.55,
+          "y": 0.7,
+          "size": 0.15,
+          "at": 2.0,
+          "enter": "pop"
+        }
+      ],
+      "actors": [
+        {
+          "id": "png",
+          "flag": "pg",
+          "x": 0.28,
+          "y": 0.7,
+          "size": 0.4,
+          "appearAt": 1.3,
+          "enter": {
+            "from": "left",
+            "dur": 1.9,
+            "hops": 4
+          },
+          "held": {
+            "item": "stamp",
+            "side": "right"
+          },
+          "cues": [
+            {
+              "at": 0,
+              "do": "expression",
+              "id": "sad"
+            },
+            {
+              "at": "@l1.promised",
+              "do": "emote",
+              "kind": "sweat",
+              "dur": 2.4
+            },
+            {
+              "at": "@l2.stamp",
+              "do": "expression",
+              "id": "scared"
+            },
+            {
+              "at": "@l2.stamp",
+              "do": "hop",
+              "height": 0.3,
+              "count": 1
+            },
+            {
+              "at": "@l3.start",
+              "do": "expression",
+              "id": "sad"
+            },
+            {
+              "at": "@l3.everyone",
+              "do": "emote",
+              "kind": "question",
+              "dur": 1.6
+            }
+          ]
+        },
+        {
+          "id": "bou",
+          "flag": "bougainville",
+          "x": 0.78,
+          "y": 0.7,
+          "size": 0.22,
+          "appearAt": 2.4,
+          "cues": [
+            {
+              "at": 2.4,
+              "do": "drop",
+              "from": 3.2
+            },
+            {
+              "at": 2.4,
+              "do": "expression",
+              "id": "happy"
+            },
+            {
+              "at": "@l2.98",
+              "do": "expression",
+              "id": "excited"
+            },
+            {
+              "at": "@l2.98",
+              "do": "hop",
+              "height": 0.6,
+              "count": 3
+            },
+            {
+              "at": "@l2.seat",
+              "do": "emote",
+              "kind": "sparkle",
+              "dur": 1.4
+            },
+            {
+              "at": "@l2.border",
+              "do": "hop",
+              "height": 0.45,
+              "count": 2
+            },
+            {
+              "at": "@l3.start",
+              "do": "expression",
+              "id": "begging"
+            }
+          ]
+        }
+      ],
+      "cameraExtra": [
+        {
+          "at": 0,
+          "target": "at:0.5,0.38",
+          "zoom": 0.5,
+          "speed": "cut"
+        },
+        {
+          "at": 0.2,
+          "target": "actors",
+          "zoom": 1.0,
+          "speed": "glide"
+        },
+        {
+          "at": 2.95,
+          "target": "actors",
+          "zoom": 1.0,
+          "speed": "fast",
+          "shake": 0.8
+        },
+        {
+          "at": "@l2.start-0.1",
+          "target": "actor:bou",
+          "zoom": 1.25,
+          "speed": "drift"
+        },
+        {
+          "at": "@l3.start",
+          "target": "actor:png",
+          "zoom": 1.15,
+          "speed": "drift",
+          "roll": -3
+        },
+        {
+          "at": "@l3.end-0.3",
+          "target": "actors",
+          "zoom": 1.0,
+          "speed": "slow",
+          "roll": 0
+        }
+      ],
+      "lead": 3.8
+    },
+    {
+      "id": "arrivals",
+      "template": "dialogue",
+      "background": "cream",
+      "set": {
+        "name": "tropics",
+        "mood": "day",
+        "offsetX": 0.95,
+        "offsetY": -0.07
+      },
+      "camera": "auto",
+      "tail": 0.4,
+      "transition": {
+        "type": "swoosh",
+        "duration": 0.5,
+        "color": "amber"
+      },
+      "objects": [
+        {
+          "id": "bush",
+          "kind": "bushEyes",
+          "x": 0.82,
+          "y": 0.73,
+          "size": 0.26,
+          "at": 0,
+          "enter": "none",
+          "rustle": true,
+          "exitAt": "@l5.start-0.2"
+        }
+      ],
+      "actors": [
+        {
+          "id": "bou",
+          "flag": "bougainville",
+          "x": 0.48,
+          "y": 0.73,
+          "size": 0.24,
+          "cues": [
+            {
+              "at": 0,
+              "do": "expression",
+              "id": "happy"
+            },
+            {
+              "at": "@l4.uh",
+              "do": "expression",
+              "id": "confused"
+            },
+            {
+              "at": "@l4.who",
+              "do": "emote",
+              "kind": "question",
+              "dur": 1.8
+            },
+            {
+              "at": "@l5.start",
+              "do": "expression",
+              "id": "excited"
+            },
+            {
+              "at": "@l5.sign",
+              "do": "emote",
+              "kind": "sparkle",
+              "dur": 1.6
+            },
+            {
+              "at": "@l6.start",
+              "do": "expression",
+              "id": "star-eyes-hype"
+            }
+          ]
+        },
+        {
+          "id": "cn",
+          "flag": "cn",
+          "x": 0.2,
+          "y": 0.73,
+          "size": 0.34,
+          "appearAt": "@l5.start-0.9",
+          "enter": {
+            "from": "left",
+            "dur": 0.9,
+            "hops": 3
+          },
+          "held": {
+            "item": "suitcase",
+            "side": "right"
+          },
+          "cues": [
+            {
+              "at": "@l5.start",
+              "do": "expression",
+              "id": "smug"
+            },
+            {
+              "at": "@l5.friend",
+              "do": "hold",
+              "item": "panda",
+              "side": "right"
+            },
+            {
+              "at": "@l5.sign",
+              "do": "hold",
+              "item": "moneyBag",
+              "side": "right"
+            },
+            {
+              "at": "@l6.start",
+              "do": "expression",
+              "id": "unamused-flat"
+            }
+          ]
+        },
+        {
+          "id": "tw",
+          "flag": "tw",
+          "x": 0.82,
+          "y": 0.73,
+          "size": 0.3,
+          "appearAt": "@l6.start-0.9",
+          "enter": {
+            "from": "right",
+            "dur": 0.9,
+            "hops": 3
+          },
+          "held": {
+            "item": "bubbleTea",
+            "side": "left"
+          },
+          "cues": [
+            {
+              "at": "@l6.start",
+              "do": "expression",
+              "id": "angry"
+            },
+            {
+              "at": "@l6.agricultural",
+              "do": "hop",
+              "height": 0.35,
+              "count": 2
+            },
+            {
+              "at": "@l6.scholarships",
+              "do": "hold",
+              "item": "bear",
+              "side": "left"
+            }
+          ]
+        }
+      ],
+      "cameraExtra": [
+        {
+          "at": 0,
+          "target": "actors",
+          "zoom": 0.75,
+          "speed": "cut"
+        },
+        {
+          "at": "@l4.start",
+          "target": "actor:bou",
+          "zoom": 1.2,
+          "speed": "drift"
+        },
+        {
+          "at": "@l4.who",
+          "target": "object:bush",
+          "zoom": 1.4,
+          "speed": "fast",
+          "shake": 0.3
+        },
+        {
+          "at": "@l5.start-0.2",
+          "target": "actor:cn",
+          "zoom": 1.25,
+          "speed": "fast",
+          "shake": 0.6,
+          "roll": -3
+        },
+        {
+          "at": "@l5.deep",
+          "target": "actors",
+          "zoom": 0.8,
+          "speed": "drift",
+          "roll": 0
+        },
+        {
+          "at": "@l5.stadium",
+          "target": "actor:bou",
+          "zoom": 1.25,
+          "speed": "drift",
+          "roll": 2
+        },
+        {
+          "at": "@l5.bridges",
+          "target": "actor:cn",
+          "zoom": 1.15,
+          "speed": "drift",
+          "roll": -2
+        },
+        {
+          "at": "@l5.sign",
+          "target": "actors",
+          "zoom": 0.85,
+          "speed": "drift",
+          "roll": 0
+        },
+        {
+          "at": "@l6.start-0.2",
+          "target": "actor:tw",
+          "zoom": 1.25,
+          "speed": "fast",
+          "shake": 0.6,
+          "roll": 3
+        },
+        {
+          "at": "@l6.island",
+          "target": "actors",
+          "zoom": 0.8,
+          "speed": "drift",
+          "roll": 0
+        },
+        {
+          "at": "@l6.end-1.2",
+          "target": "actors",
+          "zoom": 0.75,
+          "speed": "glide"
+        }
+      ]
+    },
+    {
+      "id": "bidding",
+      "template": "dialogue",
+      "background": "cream",
+      "set": {
+        "name": "tropics",
+        "mood": "golden",
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      "camera": "auto",
+      "tail": 0.4,
+      "transition": {
+        "type": "swoosh",
+        "duration": 0.5,
+        "color": "amber"
+      },
+      "objects": [
+        {
+          "id": "pile",
+          "kind": "cashPile",
+          "x": 0.5,
+          "y": 0.7,
+          "size": 0.56,
+          "at": "@l9.end-0.2",
+          "enter": "rise",
+          "layer": "front"
+        }
+      ],
+      "actors": [
+        {
+          "id": "cn",
+          "flag": "cn",
+          "x": 0.16,
+          "y": 0.7,
+          "size": 0.28,
+          "enter": {
+            "from": "left",
+            "at": 0.1,
+            "dur": 0.9,
+            "hops": 3
+          },
+          "held": {
+            "item": "suitcase",
+            "side": "right"
+          },
+          "cues": [
+            {
+              "at": 0,
+              "do": "expression",
+              "id": "smug"
+            },
+            {
+              "at": "@l7.start",
+              "do": "expression",
+              "id": "squint-smirk"
+            },
+            {
+              "at": "@l7.spaceport",
+              "do": "hold",
+              "item": "rocket",
+              "side": "right"
+            },
+            {
+              "at": "@l7.spaceport",
+              "do": "hop",
+              "height": 0.5,
+              "count": 2
+            },
+            {
+              "at": "@l9.start",
+              "do": "expression",
+              "id": "wide-shock"
+            }
+          ]
+        },
+        {
+          "id": "tw",
+          "flag": "tw",
+          "x": 0.84,
+          "y": 0.7,
+          "size": 0.27,
+          "enter": {
+            "from": "right",
+            "at": 0.1,
+            "dur": 0.9,
+            "hops": 3
+          },
+          "held": {
+            "item": "bear",
+            "side": "left"
+          },
+          "cues": [
+            {
+              "at": 0,
+              "do": "expression",
+              "id": "angry"
+            },
+            {
+              "at": "@l8.start",
+              "do": "expression",
+              "id": "star-eyes-hype"
+            },
+            {
+              "at": "@l8.semiconductors",
+              "do": "hold",
+              "item": "chip",
+              "side": "left"
+            },
+            {
+              "at": "@l8.semiconductors",
+              "do": "hop",
+              "height": 0.5,
+              "count": 2
+            },
+            {
+              "at": "@l9.start",
+              "do": "expression",
+              "id": "wide-shock"
+            }
+          ]
+        },
+        {
+          "id": "png",
+          "flag": "pg",
+          "x": 0.5,
+          "y": 0.7,
+          "size": 0.3,
+          "z": -1,
+          "held": {
+            "item": "stamp",
+            "side": "right"
+          },
+          "cues": [
+            {
+              "at": 0,
+              "do": "expression",
+              "id": "sad"
+            },
+            {
+              "at": "@l9.start",
+              "do": "expression",
+              "id": "wide-shock"
+            },
+            {
+              "at": "@l9.counting",
+              "do": "emote",
+              "kind": "exclaim",
+              "dur": 1.6
+            },
+            {
+              "at": "@l10.start",
+              "do": "expression",
+              "id": "sad"
+            }
+          ]
+        },
+        {
+          "id": "bou",
+          "flag": "bougainville",
+          "x": 0.5,
+          "y": 0.495,
+          "size": 0.17,
+          "z": 2,
+          "appearAt": "@l10.start",
+          "cues": [
+            {
+              "at": "@l10.start",
+              "do": "drop",
+              "from": 2
+            },
+            {
+              "at": "@l10.start",
+              "do": "expression",
+              "id": "cool"
+            },
+            {
+              "at": "@l10.week",
+              "do": "hop",
+              "height": 0.35,
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "cameraExtra": [
+        {
+          "at": 0,
+          "target": "actors",
+          "zoom": 0.65,
+          "speed": "cut"
+        },
+        {
+          "at": "@l7.start",
+          "target": "actor:cn",
+          "zoom": 1.2,
+          "speed": "drift"
+        },
+        {
+          "at": "@l8.start-0.2",
+          "target": "actor:tw",
+          "zoom": 1.2,
+          "speed": "fast",
+          "roll": 2
+        },
+        {
+          "at": "@l8.semiconductors+0.6",
+          "target": "actors",
+          "zoom": 0.65,
+          "speed": "drift",
+          "roll": 0
+        },
+        {
+          "at": "@l9.start-0.15",
+          "target": "actor:png",
+          "zoom": 1.35,
+          "speed": "snap",
+          "shake": 0.9,
+          "roll": -3
+        },
+        {
+          "at": "@l10.start",
+          "target": "actor:bou",
+          "zoom": 1.2,
+          "speed": "glide",
+          "roll": 0
+        },
+        {
+          "at": "@l10.end-1.0",
+          "target": "actors",
+          "zoom": 0.85,
+          "speed": "drift"
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "template": "dialogue",
+      "background": "navy",
+      "set": {
+        "name": "tropics",
+        "mood": "dusk",
+        "offsetX": -0.85,
+        "offsetY": 0
+      },
+      "camera": "auto",
+      "tail": 4.2,
+      "transition": {
+        "type": "swoosh",
+        "duration": 0.5,
+        "color": "amber"
+      },
+      "texts": [
+        {
+          "text": "Geopolitics: Where you don't even have to exist yet to get courted",
+          "at": "@l12.end+0.6",
+          "y": 0.2,
+          "style": "punch"
+        }
+      ],
+      "objects": [
+        {
+          "id": "ridge",
+          "kind": "ridge",
+          "x": 0.5,
+          "y": 0.81,
+          "size": 0.5,
+          "at": 0,
+          "enter": "none",
+          "layer": "front"
+        }
+      ],
+      "actors": [
+        {
+          "id": "au",
+          "flag": "au",
+          "x": 0.3,
+          "y": 0.71,
+          "size": 0.32,
+          "held": {
+            "item": "binoculars",
+            "side": "right"
+          },
+          "cues": [
+            {
+              "at": 0,
+              "do": "expression",
+              "id": "suspicious"
+            },
+            {
+              "at": "@l11.submarine",
+              "do": "hold",
+              "item": "none"
+            },
+            {
+              "at": "@l11.submarine",
+              "do": "emote",
+              "kind": "question",
+              "dur": 1.6
+            }
+          ]
+        },
+        {
+          "id": "usa",
+          "flag": "us",
+          "x": 0.7,
+          "y": 0.71,
+          "size": 0.34,
+          "cues": [
+            {
+              "at": 0,
+              "do": "expression",
+              "id": "smug"
+            },
+            {
+              "at": "@l12.start",
+              "do": "hold",
+              "item": "checkbook",
+              "side": "right"
+            },
+            {
+              "at": "@l12.start",
+              "do": "hop",
+              "height": 0.45,
+              "count": 1
+            },
+            {
+              "at": "@l12.start",
+              "do": "expression",
+              "id": "flex"
+            }
+          ]
+        }
+      ],
+      "cameraExtra": [
+        {
+          "at": 0,
+          "target": "actors",
+          "zoom": 0.65,
+          "speed": "cut"
+        },
+        {
+          "at": "@l11.start-0.1",
+          "target": "actor:au",
+          "zoom": 1.25,
+          "speed": "glide"
+        },
+        {
+          "at": "@l12.start-0.2",
+          "target": "actor:usa",
+          "zoom": 1.2,
+          "speed": "fast",
+          "shake": 0.5
+        },
+        {
+          "at": "@l12.end",
+          "target": "at:0.5,0.5",
+          "zoom": 0.5,
+          "speed": "glide"
+        }
+      ]
+    }
+  ]
+}
