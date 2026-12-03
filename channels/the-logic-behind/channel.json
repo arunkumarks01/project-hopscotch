@@ -1,7 +1,7 @@
 {
   "id": "the-logic-behind",
   "name": "The Logic Behind",
-  "tagline": "Friendly explanations of why everyday things are the way they are.",
+  "tagline": "The logic behind anything, explained so a 10-year-old gets it.",
   "language": "en-US",
   "platforms": {
     "youtube": "",
@@ -41,8 +41,7 @@
     "defaultMusic": "main"
   },
   "content": {
-    "strictness": "friendly",
-    "tone": "Friendly neighbour explaining something over the fence. Curious, never preachy. Say what the evidence supports and no more."
+    "tone": "Friendly neighbour explaining something over the fence. Curious, never preachy. Simple enough for a 10-year-old, never dumbed down. Get the facts right."
   },
   "publish": {
     "aiDisclosure": true,
@@ -54,7 +53,7 @@
       "#TheLogicBehind",
       "#Explained"
     ],
-    "descriptionFooter": "The Logic Behind: friendly explanations of why everyday things are the way they are.",
+    "descriptionFooter": "The Logic Behind: the logic behind anything, explained so a 10-year-old gets it.",
     "syntheticVoiceNote": "Narrated with an AI-generated voice. Characters and scenes are original animation."
   }
 }

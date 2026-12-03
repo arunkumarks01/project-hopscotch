@@ -29,8 +29,7 @@
     "library": "audio-lib/library.json"
   },
   "content": {
-    "strictness": "comedy",
-    "tone": "Silly, fast, absurd escalation. Jokes about achievements and everyday things only: never about people, tragedies, wars or politics. Nobody is a villain."
+    "tone": "Silly, fast, absurd escalation. Countries flex and feud about achievements, history, wars and geopolitics. Nobody is a villain; never mock victims or hate on people for who they are."
   },
   "publish": {
     "aiDisclosure": true,

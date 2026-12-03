@@ -17,5 +17,6 @@ engine/public/audio-lib/epidemic/
 reference-images/
 voice/research/
 
-# local tooling
-.claude/
+# local tooling (agents are shared and tracked)
+.claude/*
+!.claude/agents/

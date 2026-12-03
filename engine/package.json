@@ -8,7 +8,6 @@
     "typecheck": "tsc --noEmit",
     "render:spec": "node scripts/render-spec.mjs",
     "assets": "node scripts/recolor.mjs",
-    "check:script": "node scripts/check-script.mjs",
     "voice": "node scripts/voice.mjs",
     "publish:pack": "node scripts/publish.mjs",
     "check:publish": "node scripts/check-publish.mjs",

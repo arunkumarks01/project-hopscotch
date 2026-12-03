@@ -6,20 +6,19 @@ that makes a channel *that channel* lives here.
 ```
 channels/<channel>/
   channel.json            name, handles, THEME (palette + font), cast, voice config, audio library,
-                          content standards (fact-check strictness, tone), publish defaults
+                          content standards (tone), publish defaults
   voice/                  the channel's locked voice: host_voice.json, reference clip, anchor clips, anchor.npy
   videos/<video>/
-    script.json           spoken lines + claims/sources (fact gate)
+    script.json           spoken lines (+ optional sources, listed in the description)
     spec.json             scenes (no cast needed: it comes from channel.json)
     voice/                generated narration + timings.json   (generated)
     .resolved/spec.json   fully resolved spec the renderer uses (generated)
-    FACTSHEET.md          sources for the description         (generated)
 ```
 
 ## Commands (run in `engine/`)
 ```bash
 npm run voice -- the-logic-behind/milk-at-the-back          # narration + word timings
-npm run render:spec -- the-logic-behind/milk-at-the-back    # fact gate -> render 16:9 + 9:16 -> out/<channel>/
+npm run render:spec -- the-logic-behind/milk-at-the-back    # render 16:9 + 9:16 -> out/<channel>/
 npm run studio                                              # preview (the-logic-behind)
 node scripts/use-channel.mjs <channel>                      # switch the theme Studio uses
 ```
@@ -44,12 +43,12 @@ node scripts/use-channel.mjs <channel>                      # switch the theme S
 cd engine
 node scripts/publish.mjs <channel>/<video>               # scaffold publish.json (first run) + rebuild PUBLISH.md
 node scripts/publish.mjs <channel>/<video> --thumbnail   # also render thumbnail.png (1280x720) + vertical cover frame
-node scripts/check-publish.mjs <channel>/<video>         # publish gate (exit 1 if not ready)
-node scripts/publish.mjs <channel>/<video> --status ready --note "..."   # 'ready'/'published' require the gate to pass
+node scripts/check-publish.mjs <channel>/<video>         # publish checks (exit 1 if not ready)
+node scripts/publish.mjs <channel>/<video> --status ready --note "..."   # 'ready'/'published' require the publish checks to pass
 ```
 `publish.json` is yours to edit (titles, description intro, tags, captions, thumbnail text, manual checklist, links);
 `PUBLISH.md` is generated (copy-paste blocks, sources, audio credits, checklist, history). Status flow:
-draft -> fact-checked -> rendered -> reviewed -> ready -> published. Platform limits in `publish-lib.mjs` are from
+draft -> rendered -> reviewed -> ready -> published. Platform limits in `publish-lib.mjs` are from
 memory of current rules; verify before relying on them. No auto-upload yet (YouTube API keeps unverified projects' uploads private).
 
 ## Running commands

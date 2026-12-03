@@ -243,7 +243,7 @@ export const AudioPlanSchema = z.object({
 export const VideoSpecSchema = z.object({
   version: z.literal(1),
   title: z.string(),
-  script: z.string().optional(), // path to the fact-checked script (content/<name>/script.json)
+  script: z.string().optional(), // path to the script (content/<name>/script.json)
   // Authoring: pick a music track by library name; sound effects are placed automatically unless sfx: false.
   music: z.object({track: z.string(), volume: z.number().min(0).max(1).default(0.18), duckTo: z.number().min(0).max(1).default(0.07)}).optional(),
   sfx: z.boolean().default(true),

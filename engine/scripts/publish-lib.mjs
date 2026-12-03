@@ -1,6 +1,5 @@
 // Shared logic for the publish pack: derive everything we can from the script, channel and renders,
 // assemble the per-platform text, and run the publish checks.
-import {spawnSync} from 'node:child_process';
 import {existsSync, mkdirSync, readFileSync, renameSync, statSync, writeFileSync} from 'node:fs';
 import {join} from 'node:path';
 import {ENGINE, loadChannel} from './channel.mjs';
@@ -55,9 +54,7 @@ export function derive(t) {
   const renders = {
     '16x9': existsSync(join(out, `${t.video}-16x9.mp4`)) ? join(out, `${t.video}-16x9.mp4`) : null,
     '9x16': existsSync(join(out, `${t.video}-9x16.mp4`)) ? join(out, `${t.video}-9x16.mp4`) : null,
-    draftOnly: !existsSync(join(out, `${t.video}-9x16.mp4`)) && (existsSync(join(out, `${t.video}-DRAFT-9x16.mp4`)) || existsSync(join(out, `${t.video}-DRAFT-16x9.mp4`))),
   };
-  const gate = existsSync(t.script) ? spawnSync('node', [join(ENGINE, 'scripts', 'check-script.mjs'), t.script], {encoding: 'utf8'}) : null;
 
   return {
     channel: ch,
@@ -71,7 +68,6 @@ export function derive(t) {
     igCaption,
     fbCaption,
     renders,
-    factGate: gate ? (gate.status === 0 ? 'pass' : 'FAIL') : 'no script',
     thumbnail: join(t.dir, 'publish', 'thumbnail.png'),
     cover: join(t.dir, 'publish', 'cover-vertical.jpg'),
   };
@@ -99,8 +95,6 @@ export function check(t, d) {
   if (d.igHashtags.length > LIMITS.igHashtags) errors.push(`${d.igHashtags.length} instagram hashtags (max ${LIMITS.igHashtags})`);
   if (!d.pub.facebook?.caption?.trim()) warnings.push('facebook.caption is empty (falls back to the instagram caption)');
 
-  if (d.factGate !== 'pass') errors.push(`fact-check gate: ${d.factGate}`);
-  if (d.renders.draftOnly) errors.push('only DRAFT renders exist — re-render without --draft after the gate passes');
   const isShort = (yt.kind ?? 'short') === 'short'; // Shorts/Reels are posted once, vertical only
   if (!isShort && !d.renders['16x9']) errors.push('no 16:9 render found');
   if (!d.renders['9x16']) errors.push('no 9:16 render found');
@@ -121,12 +115,11 @@ export const MANUAL_CHECKLIST = [
   ['epidemicChannelsLinked', 'Epidemic Sound: this channel is linked in my Epidemic account (so the music is cleared there)'],
   ['reviewedOnPhone', 'Watched both renders on a phone with sound on (voice, captions, music, safe zones)'],
   ['syntheticDisclosureSet', "YouTube Studio: answered the 'altered or synthetic content' question (AI voice narration)"],
-  ['sourcesReadByHuman', 'A human read each source\'s finding and it supports the line that cites it'],
   ['uploadedUnlistedFirst', 'Uploaded as unlisted first and checked it in the real app'],
 ];
 
 
-export const STATUSES = ['draft', 'fact-checked', 'rendered', 'reviewed', 'ready', 'published'];
+export const STATUSES = ['draft', 'rendered', 'reviewed', 'ready', 'published'];
 const now = () => new Date().toISOString();
 
 /** Atomic JSON write (temp file + rename) so a crash never leaves half a file. */
@@ -195,7 +188,6 @@ const md = `# Publish pack — ${ch.name}: ${pub.youtube?.title || t.video}
 | Channel | ${ch.name} |
 | Status | **${pub.status ?? 'draft'}** ${pub.owner ? `(owner: ${pub.owner})` : ''} |
 | Length | ${d.duration ? d.duration.toFixed(1) + ' s' : 'unknown (render first)'} |
-| Fact-check gate | ${d.factGate} |
 | 16:9 file | ${(yt.kind ?? 'short') === 'short' ? 'not needed (Short, vertical only)' : rel(d.renders['16x9'])} |
 | 9:16 file | ${rel(d.renders['9x16'])} |
 | Thumbnail (1280×720) | ${existsSync(d.thumbnail) ? rel(d.thumbnail) : '— not rendered —'} |
