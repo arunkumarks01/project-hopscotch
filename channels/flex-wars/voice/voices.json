@@ -1,5 +1,5 @@
 {
-  "_note": "PROVISIONAL: candidate A for every character until the owner picks. Each character is locked to its reference clip.",
+  "_note": "Each character is locked to its reference clip. 'picked' = owner-approved by ear; no 'picked' = provisional.",
   "mode": "speakers",
   "embed_model": "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-8bit",
   "language": "English",
@@ -27,7 +27,24 @@
     },
     "usa": {
       "audio": "refs/usa.wav",
-      "text": "Way ahead of you."
+      "text": "Big empty continent, here I come!",
+      "picked": "earth-land-grab/usa_b (owner, 2026-12-04)"
+    },
+    "uk": {
+      "audio": "refs/uk.wav",
+      "text": "Rainy little island, please. Lovely. Pass the tea.",
+      "picked": "earth-land-grab/uk_b (owner, 2026-12-04)"
+    },
+    "earth": {
+      "audio": "refs/earth.wav",
+      "text": "Welcome to Land Grab! Pick an empty spot, it's yours!",
+      "picked": "earth-land-grab/earth_g (owner, 2026-12-04)"
+    },
+    "russia": {
+      "audio": "refs/russia.wav",
+      "text": "I take the big frozen one. So cozy!",
+      "language": "Russian",
+      "picked": "earth-land-grab/russia_h (owner, 2026-12-04)"
     }
   }
 }

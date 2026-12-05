@@ -1,0 +1,83 @@
+{
+  "id": "flex-wars/earth-land-grab",
+  "status": "rendered",
+  "owner": "Arun",
+  "created": "2026-12-04T19:13:29.000Z",
+  "history": [
+    {
+      "at": "2026-12-04T19:13:29.000Z",
+      "status": "rendered",
+      "note": "v10 (voices, accurate flags, SFX Kit) approved by owner; publish pack drafted"
+    }
+  ],
+  "renders": {
+    "9x16": "out/flex-wars/earth-land-grab_full_v10.mp4"
+  },
+  "youtube": {
+    "titleOptions": [
+      "Free Land! (It Wasn't) #countryballs",
+      "The USA Found an \"Empty\" Continent (It Wasn't)",
+      "Earth's Land Grab: Free Land! (It Wasn't)",
+      "When the USA Called Dibs on an \"Empty\" Continent"
+    ],
+    "title": "The USA Found an \"Empty\" Continent (It Wasn't)",
+    "descriptionIntro": "Earth hosts the ultimate game show: pick an empty spot, it's yours! Russia grabs frozen Siberia, the UK settles for a rainy little island and a cup of tea... and the USA rows off to a \"big empty continent.\"\n\nSmall issue: the lights are on.\n\nThe fact behind the joke: it was never empty. Before 1492, millions of people lived in North America north of Mexico (scholarly estimates range from about 1 to 18 million). Today the United States federally recognizes 575 tribes and Alaska Native villages.",
+    "tags": [
+      "countryballs",
+      "country balls",
+      "polandball",
+      "flex wars",
+      "countryballs animation",
+      "animated comedy",
+      "history comedy",
+      "funny history",
+      "USA",
+      "Russia",
+      "UK",
+      "Earth",
+      "empty continent",
+      "Native American history",
+      "Haudenosaunee",
+      "1492",
+      "shorts"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#History",
+      "#Animation"
+    ],
+    "kind": "short",
+    "visibility": "",
+    "playlist": "",
+    "scheduledAt": ""
+  },
+  "instagram": {
+    "caption": "Earth's game show: pick an empty spot, it's yours! 🌍 Russia takes Siberia, the UK takes a rainy island and tea... and the USA finds a \"big empty continent.\" Small issue: the lights are on. 💡\n\nFact: it was never empty. Before 1492, millions of people lived in North America north of Mexico.",
+    "hashtags": [
+      "#countryballs",
+      "#polandball",
+      "#animation",
+      "#history",
+      "#comedy",
+      "#funny",
+      "#cartoon"
+    ]
+  },
+  "facebook": {
+    "caption": "Earth's game show: pick an empty spot, it's yours! Russia takes Siberia, the UK takes a rainy island... and the USA finds a \"big empty continent.\" Small issue: the lights are on.\n\nFact: it was never empty. Before 1492, millions of people lived in North America north of Mexico."
+  },
+  "thumbnail": {
+    "note": "SHORT: the 9:16 cover is what matters. publish/cover-vertical.jpg = designed 1080x1920 cover, option a (FREE LAND! (IT WASN'T)); options v-a/v-b/v-c in publish/cover-options/ (plus plain video frames a/b/c). In the YouTube app: Shorts upload > thumbnail/cover; or pick the matching frame. 16:9 versions (search/channel/sharing) in publish/thumbnail-options/, thumbnail.png = option a."
+  },
+  "coverTime": 40,
+  "checklist": {},
+  "links": {
+    "youtube": "",
+    "instagram": "",
+    "facebook": ""
+  },
+  "notes": "Before publishing: re-check the BIA page (https://www.bia.gov/about-us) for the current number of federally recognized tribes (575 on 2026-12-03); if it changed, update the end card and this description.",
+  "channelOverrides": {
+    "disclaimer": "This is comedy: the characters and the game show are made up. The fact above is real; sources below."
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "_note": "Voice designs per speaker for candidates.py (tags a, b, c... in order). Temperament, pace and pitch; Flex Wars voices are funny and over the top. An accent only where the owner asks: either in the description, or (better, Russia 2026-12-04) by setting \"language\" so the model speaks English the way a native of that language would. Never a caricature. Append new designs at the end so existing tags keep their meaning.",
+  "speakers": {
+    "png": [
+      {
+        "description": "A nervous, anxious adult male voice, polite and a little breathy, mid pitch, speaking carefully and worried."
+      },
+      {
+        "description": "A flustered, slightly higher adult male voice, polite and sweating with stress, speaking quickly and trailing off."
+      }
+    ],
+    "bou": [
+      {
+        "description": "A very small, high-pitched, bouncy and excitable voice, like a tiny cheerful character, fast and squeaky."
+      },
+      {
+        "description": "A young, bright, high and energetic voice that gets louder with excitement, fast and playful."
+      }
+    ],
+    "cn": [
+      {
+        "description": "A smooth, warm, confident salesman-style adult male voice, persuasive and relaxed, medium-low pitch."
+      },
+      {
+        "description": "A silky, charming adult male voice, slightly amused, unhurried and very sure of himself."
+      }
+    ],
+    "tw": [
+      {
+        "description": "An earnest, enthusiastic adult male voice, friendly and a little defensive, quick and sincere, medium pitch."
+      },
+      {
+        "description": "A bright, upbeat adult male voice, eager and warm, a bit indignant when pushing back."
+      }
+    ],
+    "au": [
+      {
+        "description": "A relaxed, laid-back adult male voice speaking in a low whisper, casual and mildly worried."
+      },
+      {
+        "description": "A low, easygoing adult male voice, hushed and conspiratorial, slow and calm."
+      }
+    ],
+    "usa": [
+      {
+        "description": "A loud, brash, confident adult male voice, cheerful and over-the-top, slow and sure of himself."
+      },
+      {
+        "description": "A big, booming, friendly adult male voice, proud and relaxed, delivering lines with swagger."
+      }
+    ],
+    "earth": [
+      {
+        "description": "A bright, upbeat, warm game-show host voice, adult, mid-high pitch, fast and bubbly, big smile in the voice."
+      },
+      {
+        "description": "A friendly, energetic, slightly frantic adult host voice, clear and lively, a little high, like a cartoon presenter."
+      },
+      {
+        "description": "A grown adult man, classic TV game-show host, warm, confident and charismatic, medium pitch, polished and energetic."
+      },
+      {
+        "description": "A grown adult woman, upbeat TV game-show host, warm and confident, clear medium pitch, polished and lively."
+      },
+      {
+        "description": "A grown adult man, smooth radio-announcer host voice, rich and slightly deep, enthusiastic and showy."
+      },
+      {
+        "description": "A grown adult man, hammy over-the-top cartoon game-show host, wildly enthusiastic, exaggerated and goofy, big theatrical swoops in pitch, very funny."
+      },
+      {
+        "description": "A grown adult woman, zany cartoon TV host, bursting with fake cheer, exaggerated and comedic, sing-song and a bit unhinged."
+      }
+    ],
+    "russia": [
+      {
+        "description": "A deep, booming, jolly adult male voice, slow and delighted, very warm, shivering slightly with cold."
+      },
+      {
+        "description": "A big, low, hearty adult male voice, cheerful and content, rumbling laugh in it, relaxed pace."
+      },
+      {
+        "description": "A deep, booming, jolly adult male voice with a light, warm Russian accent, slow and delighted, shivering slightly with cold."
+      },
+      {
+        "description": "A big, hearty adult male voice with a noticeable but friendly Russian accent, low and cheerful, relaxed and content."
+      },
+      {
+        "description": "A rich, low adult male voice with a gentle Russian accent, warm and proud, speaking slowly with a happy rumble."
+      },
+      {
+        "description": "A huge, comically booming adult male cartoon voice with a friendly Russian accent, over-the-top delighted, hammy and funny, teeth chattering from cold."
+      },
+      {
+        "description": "A big goofy adult male cartoon voice with a light Russian accent, exaggerated, jolly and silly, laughing as he talks, very theatrical."
+      },
+      {
+        "description": "A huge, comically booming adult male cartoon voice, over-the-top delighted, hammy and funny, teeth chattering from cold.",
+        "language": "Russian"
+      },
+      {
+        "description": "A big goofy adult male cartoon voice, exaggerated, jolly and silly, laughing as he talks, very theatrical.",
+        "language": "Russian"
+      },
+      {
+        "description": "A deep, booming, jolly adult male voice, slow and delighted, warm, shivering slightly with cold.",
+        "language": "Russian"
+      }
+    ],
+    "uk": [
+      {
+        "description": "A dry, calm, refined adult male voice, quiet and perfectly content, unhurried, mildly amused."
+      },
+      {
+        "description": "A crisp, proper, understated adult male voice, polite and deadpan, slow and relaxed."
+      }
+    ]
+  }
+}

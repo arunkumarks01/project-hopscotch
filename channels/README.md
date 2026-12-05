@@ -8,6 +8,8 @@ channels/<channel>/
   channel.json            name, handles, THEME (palette + font), cast, voice config, audio library,
                           content standards (tone), publish defaults
   voice/                  the channel's locked voice: host_voice.json, reference clip, anchor clips, anchor.npy
+                          (cast channels such as Flex Wars: voices.json in "speakers" mode, one locked clip per
+                          character in refs/, designs.json for new candidates; see flex-wars/PRODUCTION.md)
   videos/<video>/
     script.json           spoken lines (+ optional sources, listed in the description)
     spec.json             scenes (no cast needed: it comes from channel.json)

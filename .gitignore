@@ -20,3 +20,6 @@ voice/research/
 # local tooling (agents are shared and tracked)
 .claude/*
 !.claude/agents/
+
+# Third-party SFX libraries (large; re-download, see channels/flex-wars/PRODUCTION.md)
+assets/sfx/

@@ -26,10 +26,13 @@
     "config": "voice/voices.json"
   },
   "audio": {
-    "library": "audio-lib/library.json"
+    "library": "audio-lib/library.json",
+    "epidemic": false,
+    "sfx": "assets/sfx/sfx-kit",
+    "credit": "Sound effects: SFX Kit by Wyzowl (CC0)"
   },
   "content": {
-    "tone": "Silly, fast, absurd escalation. Countries flex and feud about achievements, history, wars and geopolitics. Nobody is a villain; never mock victims or hate on people for who they are."
+    "tone": "Silly, fast, absurd escalation. Countries flex and feud about achievements, history, wars and geopolitics. A country can be the bad guy; never mock victims or hate on people for who they are."
   },
   "publish": {
     "aiDisclosure": true,

@@ -1,0 +1,76 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Flex Wars: caption pass</title>
+<style>
+@font-face{font-family:'FW Bangers';src:url('../../../engine/public/fonts/bangers/Bangers-Regular.ttf')}
+@font-face{font-family:'FW Comic Neue';src:url('../../../engine/public/fonts/comicneue/ComicNeue-Bold.ttf');font-weight:700}
+@font-face{font-family:'FW Lilita';src:url('../../../engine/public/fonts/lilitaone/LilitaOne-Regular.ttf')}
+@font-face{font-family:'FW Fredoka';src:url('../../../engine/public/fonts/fredoka/Fredoka%5Bwdth,wght%5D.ttf');font-weight:300 700}
+@font-face{font-family:'FW Luckiest';src:url('../../../engine/public/fonts/luckiestguy/LuckiestGuy-Regular.ttf')}
+@font-face{font-family:'FW Baloo';src:url('../../../engine/public/fonts/baloo2/Baloo2%5Bwght%5D.ttf');font-weight:400 800}
+@font-face{font-family:'FW Montserrat';src:url('../../../engine/public/fonts/montserrat/Montserrat%5Bwght%5D.ttf');font-weight:100 900}
+@font-face{font-family:'FW Nunito';src:url('../../../engine/public/fonts/nunito/Nunito%5Bwght%5D.ttf');font-weight:200 1000}
+body{margin:0;background:#222}
+</style></head><body>
+<canvas id="c" width="720" height="1280"></canvas>
+<script>
+// Caption pass for the reel (approved 'B+A mix'): speech bubbles on the speaker, words appear as spoken;
+// the one punchline uses the bold pop; hook title big for the first 2.5 s, then a small label at the top.
+// The renderer calls compose(scenePNG, globalFrame, anchors) for each frame.
+const cv=document.getElementById('c'),ctx=cv.getContext('2d'),K=2,INK='#1f1f1f';
+// Font pairs approved for Flex Wars (pick one per video: script.json "fontPair", default 3).
+// pop = display font (hook, bold pop), bub = bubble font. K = size factor so each pair reads at the size of pair 3.
+const PAIRS={
+ 1:{n:'Bangers + Comic Neue',pop:"'FW Bangers'",popW:400,popK:1.277,bub:"'FW Comic Neue'",bubW:700,bubK:1.029},
+ 2:{n:'Lilita One + Fredoka',pop:"'FW Lilita'",popW:400,popK:1.128,bub:"'FW Fredoka'",bubW:600,bubK:.971},
+ 3:{n:'Luckiest Guy + Baloo 2',pop:"'FW Luckiest'",popW:400,popK:1,bub:"'FW Baloo'",bubW:700,bubK:1},
+ 4:{n:'Montserrat + Nunito',pop:"'FW Montserrat'",popW:900,popK:1.011,bub:"'FW Nunito'",bubW:800,bubK:.952}};
+let FP=PAIRS[3];
+const popF=px=>`${FP.popW===400?'':FP.popW+' '}${+(px*FP.popK).toFixed(2)}px ${FP.pop},'Arial Black',Arial,sans-serif`,
+ bubF=px=>`${FP.bubW} ${+(px*FP.bubK).toFixed(2)}px ${FP.bub},'Arial Rounded MT Bold',Arial,sans-serif`;
+async function loadPair(){await document.fonts.load(popF(31));await document.fonts.load(bubF(17));}
+window.setFontPair=async n=>{if(!PAIRS[n])throw new Error('unknown font pair '+n);FP=PAIRS[n];await loadPair();return FP.n;};
+const E={io:u=>u<.5?4*u*u*u:1-Math.pow(-2*u+2,3)/2,back:u=>1+2*Math.pow(u-1,3)+Math.pow(u-1,2),out:u=>1-Math.pow(1-u,3)};
+const popS=u=>u<=0?0:.75+.25*E.back(Math.min(1,u));
+const CX=164;window.HOOK_END=1e9;let HOOK=['FREE LAND!',"(IT WASN'T)"],LINES=[];
+function outl(t,x,y,fill,lw){ctx.lineJoin='round';ctx.miterLimit=2;ctx.lineWidth=lw;ctx.strokeStyle=INK;ctx.strokeText(t,x,y);ctx.fillStyle=fill;ctx.fillText(t,x,y);}
+function rrect(x,y,w,h,r){ctx.beginPath();ctx.moveTo(x+r,y);ctx.arcTo(x+w,y,x+w,y+h,r);ctx.arcTo(x+w,y+h,x,y+h,r);ctx.arcTo(x,y+h,x,y,r);ctx.arcTo(x,y,x+w,y,r);ctx.closePath();}
+// same word-timing rule as the scene pages
+function wordTimes(t,a,b){const ws=t.split(' '),wt=ws.map(w=>w.replace(/[^A-Za-z0-9']/g,'').length+2+(/[.,?!]$/.test(w)?3:0)),T=wt.reduce((x,y)=>x+y,0);let s=a;
+ return ws.map((w,i)=>{const d=(b-a)*wt[i]/T,o={w,a:Math.round(s),b:Math.round(s+d)};s+=d;return o;});}
+function setLines(L){LINES=L.map(l=>{const o=Object.assign({},l);o.words=l.t==='...'?[{w:'…',a:l.a,b:l.b,pause:true}]:(l.words||wordTimes(l.t,l.a,l.b));// l.words: real voice timings
+ if(o.pop){o.chunks=[];let cur=[];o.words.forEach(w=>{cur.push(w);if(cur.length>=3||/[.,?!]$/.test(w.w)){o.chunks.push(cur);cur=[];}});if(cur.length)o.chunks.push(cur);}return o;});}
+function wrapW(words,maxW){const out=[];let line=[];words.forEach(w=>{const test=[...line,w].map(x=>x.w).join(' ');if(line.length&&ctx.measureText(test).width>maxW){out.push(line);line=[w];}else line.push(w);});if(line.length)out.push(line);return out;}
+function hook(f){ctx.textAlign='center';ctx.textBaseline='alphabetic';const u=(f-3)/6;
+ if(u>0&&f<78){let sc=popS(u);if(f>=70)sc*=1-E.io((f-70)/8);ctx.save();ctx.translate(CX,84);ctx.rotate(-3*Math.PI/180);ctx.scale(sc,sc);ctx.font=popF(33);
+  ctx.shadowColor='rgba(0,0,0,.25)';ctx.shadowOffsetY=3;outl(HOOK[0],0,-6,'#fff',8);outl(HOOK[1],0,34,'#FFD43B',8);ctx.restore();}
+ if(f>=74){const v=(f-74)/6;ctx.save();ctx.translate(CX,34);ctx.scale(popS(v),popS(v));ctx.font=popF(15);const t=HOOK.join(' '),w=ctx.measureText(t).width+20;
+  ctx.fillStyle='#FFD43B';rrect(-w/2,-17,w,25,8);ctx.fill();ctx.lineWidth=3;ctx.strokeStyle=INK;ctx.stroke();ctx.fillStyle=INK;ctx.fillText(t,0,1);ctx.restore();}}
+function wordText(wd,f){if(wd.pause){if(f<wd.a)return'';if(f<wd.b)return'.'.repeat(1+((f-wd.a)>>3)%3);return'…';}return f<wd.a?'':wd.w;}
+// speech bubble; side: 'above' (default), 'below', 'right'; no anchor = off-screen speaker (no tail)
+function bubble(f,Ln,an){ctx.font=bubF(17);ctx.textAlign='left';ctx.textBaseline='alphabetic';const side=an?(Ln.side||'above'):'none';
+ const lines=wrapW(Ln.words,side==='right'?96:190),lh=22,lws=lines.map(l=>ctx.measureText(l.map(x=>x.w).join(' ')).width),w=Math.max(...lws)+30,h=lines.length*lh+18;
+ let cx,top,tip=null;
+ if(side==='above'){const tx=an.x,ty=an.y-an.r;const bot=Math.max(70+h,Math.min(ty-22,500));top=bot-h;cx=Math.max(14+w/2,Math.min(298-w/2,tx+(Ln.dx||0)));tip=[tx+(cx-tx)*.15,Math.min(ty-4,bot+30)];}
+ else if(side==='below'){const tx=an.x,ty=an.y+an.r;top=Math.min(ty+22,500-h);cx=Math.max(14+w/2,Math.min(298-w/2,tx));tip=[tx+(cx-tx)*.15,Math.max(ty+4,top-30)];}
+ else if(side==='right'){const tx=an.x+an.r*.95,ty=an.y-an.r*.25;cx=Math.min(298-w/2,tx+18+w/2);top=Math.max(12,Math.min(500-h,ty-h/2));tip=[tx-2,ty];}
+ else{cx=CX;top=360;}
+ const sc=popS((f-Ln.a+1)/6);if(sc<=0)return;const ox=tip?tip[0]:cx,oy=tip?tip[1]:top+h;
+ ctx.save();ctx.translate(ox,oy);ctx.scale(sc,sc);ctx.translate(-ox,-oy);
+ const tail=()=>{if(!tip)return false;ctx.beginPath();if(side==='right'){ctx.moveTo(cx-w/2+2,top+h/2-10);ctx.lineTo(tip[0],tip[1]);ctx.lineTo(cx-w/2+2,top+h/2+8);}
+  else if(side==='below'){ctx.moveTo(cx-12,top+2);ctx.lineTo(tip[0],tip[1]);ctx.lineTo(cx+10,top+2);}else{ctx.moveTo(cx-12,top+h-2);ctx.lineTo(tip[0],tip[1]);ctx.lineTo(cx+10,top+h-2);}ctx.closePath();return true;};
+ ctx.lineWidth=3.5;ctx.strokeStyle=INK;ctx.lineJoin='round';rrect(cx-w/2,top,w,h,16);ctx.stroke();if(tail())ctx.stroke();
+ ctx.fillStyle='#fff';rrect(cx-w/2,top,w,h,16);ctx.fill();if(tail())ctx.fill();
+ ctx.fillStyle=INK;lines.forEach((l,k)=>{let x=cx-lws[k]/2;l.forEach(wd=>{ctx.fillText(wordText(wd,f),x,top+9+lh*(k+1)-5);x+=ctx.measureText(wd.w+' ').width;});});ctx.restore();}
+// bold pop: 1-3 words at a time, the spoken word in yellow
+function pop(f,Ln){let ci=-1;Ln.chunks.forEach((c,i)=>{if(f>=c[0].a)ci=i;});if(ci<0)return;const c=Ln.chunks[ci];
+ ctx.font=popF(31);ctx.textBaseline='alphabetic';ctx.textAlign='left';const ws=c.map(w=>({w,t:w.w.toUpperCase()})),sp=ctx.measureText(' ').width;
+ let lines=[[]],lw=[0];ws.forEach(o=>{o.wd=ctx.measureText(o.t).width;const cur=lines.length-1;if(lines[cur].length&&lw[cur]+sp+o.wd>270){lines.push([]);lw.push(0);}const k=lines.length-1;lw[k]+=(lines[k].length?sp:0)+o.wd;lines[k].push(o);});
+ const sc=popS((f-c[0].a+1)/5),y0=486-(lines.length-1)*36;ctx.save();ctx.translate(CX,y0-10);ctx.scale(sc,sc);ctx.translate(-CX,-(y0-10));ctx.shadowColor='rgba(0,0,0,.3)';ctx.shadowOffsetY=3;
+ lines.forEach((ln,k)=>{let x=CX-lw[k]/2;ln.forEach((o,i)=>{const nx=ws[ws.indexOf(o)+1],on=f>=o.w.a&&(!nx||f<nx.w.a);outl(o.t,x,y0+k*36,on?'#FFD43B':'#fff',8);x+=o.wd+sp;});});ctx.restore();}
+const img=new Image();
+window.compose=async(b64,gf,ancs)=>{img.src='data:image/png;base64,'+b64;await img.decode();ctx.setTransform(1,0,0,1,0,0);ctx.drawImage(img,0,0);ctx.setTransform(K,0,0,K,0,0);
+ LINES.forEach(Ln=>{if(gf<Ln.a||gf>=Ln.b+(Ln.hold??12))return;const an=Ln.off?null:(ancs||{})[Ln.who];if(Ln.pop)pop(gf,Ln);else bubble(gf,Ln,an);});
+ if(gf<HOOK_END)hook(gf);return cv.toDataURL('image/png').split(',')[1];};
+window.setLines=setLines;
+(async()=>{try{await loadPair();}catch(e){}window.ready=true;})();
+</script></body></html>

@@ -1,0 +1,82 @@
+{
+  "lines": [
+    {
+      "id": "l1",
+      "speaker": "earth",
+      "delivery": "big game-show host energy",
+      "text": "Welcome to Land Grab! Pick an empty spot, it's yours!"
+    },
+    {
+      "id": "l2",
+      "speaker": "russia",
+      "delivery": "thrilled, teeth chattering",
+      "text": "I take the big frozen one. So cozy!"
+    },
+    {
+      "id": "l3",
+      "speaker": "uk",
+      "delivery": "dry, perfectly content",
+      "text": "Rainy little island, please. Lovely. Pass the tea."
+    },
+    {
+      "id": "l4",
+      "speaker": "usa",
+      "delivery": "loud, pumped, rowing hard",
+      "text": "Big empty continent, here I come!"
+    },
+    {
+      "id": "l5",
+      "speaker": "usa",
+      "delivery": "triumphant, greedy",
+      "text": "Jackpot! Rivers, forests, gold... and nobody home!"
+    },
+    {
+      "id": "l6",
+      "speaker": "usa",
+      "delivery": "slowing down, unsure",
+      "text": "Wait. Why are the lights on?"
+    },
+    {
+      "id": "l7",
+      "speaker": "usa",
+      "delivery": "whispering into the phone",
+      "text": "Uh, Earth? Small issue. Houses. Gardens. Their own flag."
+    },
+    {
+      "id": "l8",
+      "speaker": "earth",
+      "delivery": "full panic, voice cracking",
+      "text": "OCCUPIED ZONE! Abort! Abort! Row back right now!"
+    },
+    {
+      "id": "l9",
+      "speaker": "usa",
+      "delivery": "silent; long blank stare, then hangs up",
+      "text": "..."
+    },
+    {
+      "id": "l10",
+      "speaker": "earth",
+      "delivery": "off-screen, small, nervous",
+      "text": "Hello? America? ...Hello?"
+    },
+    {
+      "id": "l11",
+      "speaker": "usa",
+      "delivery": "calm, breezy, way too relaxed",
+      "text": "Earth, buddy! Bad signal earlier. Ignore all that."
+    },
+    {
+      "id": "l12",
+      "speaker": "usa",
+      "delivery": "smooth, casual, sipping, obvious lie",
+      "text": "It was completely empty. Always was. Nobody. Ever."
+    },
+    {
+      "id": "l13",
+      "speaker": "earth",
+      "delivery": "flat, stunned, to camera",
+      "text": "I have the recording."
+    }
+  ]
+}

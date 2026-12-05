@@ -24,7 +24,7 @@ Chapters 3's storyboard, stills, picture and sound were all approved on 2026-12-
    peak 0.907. No new downloads.
 4. Agreed a new model split with the owner (**Opus plans and reviews; Sonnet builds what's planned**) and wrote it
    into `../../PRODUCTION.md` §1.
-5. Committed and pushed the Logic Behind work (see the last section).
+5. Committed and pushed everything (see "Committed, and what is not").
 
 ## Files to check further
 
@@ -41,27 +41,26 @@ Chapters 3's storyboard, stills, picture and sound were all approved on 2026-12-
 - `CH3-STILLS-REVIEW.md`: the approved stills.
 - Code: `engine/src/episodes/cryptocurrency/Chapter3.tsx`, `Chapter3Sound.tsx`, `engine/src/lookdev/Chapter3.tsx`.
 
-**Shared files mixed with Flex Wars work, please check these:**
-The working tree had Flex Wars changes next to the Logic Behind ones. I left the whole of `channels/flex-wars/`
-alone, but a few shared engine and voice files carry changes from both sides and went into the commit because
-the Logic Behind code needs them to build:
+**Shared files with changes from both channels, please check these:**
+A few shared engine and voice files carry changes from Logic Behind and Flex Wars together (they were in the
+first commit because the Logic Behind code needs them to build):
 - `engine/src/character/Host.tsx`, `hair.tsx`, `outfits.tsx`, `poses.ts`, `visemes.tsx` (the rig; lip-sync visemes, seated kids)
 - `engine/public/audio-lib/library.json`, `engine/scripts/publish-lib.mjs`, `engine/scripts/voice.mjs`
 - `voice/synth.py`, `voice/candidates.py`, `voice/profile_ref.py`, `voice/timeline.py`
 
-Check them with `git show --stat HEAD` and make sure nothing in them is Flex Wars work you didn't want
-committed. If something is, it can be backed out in a follow-up commit.
+Check them with `git log --stat -3`. The Flex Wars side of them is work in progress.
 
-## Not committed (still local only)
+## Committed, and what is not
 
-- **All of `channels/flex-wars/`** (the Flex Wars work in progress, including its voices, ideas, reel and the
-  `earth-land-grab` video). Untouched.
-- `.gitignore` (a Flex Wars-related `assets/sfx/` line) and `channels/README.md` (a Flex Wars note).
-- **Renders**: `out/` is gitignored. Re-render with the commands in each `CHn-REVIEW.md`
-  (`cd engine && node scripts/use-channel.mjs the-logic-behind`, then `npx remotion render src/index.ts TLB-Crypto-Ch3 ../out/the-logic-behind/cryptocurrency/chapter3.mp4 --codec=h264 --crf=18 --concurrency=2`,
-  about 10 min; keep concurrency at 2).
-- **Epidemic Sound files** (`engine/public/audio-lib/epidemic/`): licensed, gitignored, never redistribute. On a
-  new machine they have to be fetched again; `SOURCES.md` in that folder lists them.
+- **Everything in the working tree was committed and pushed on 2026-12-05 at the owner's request**, in two commits:
+  the Logic Behind work first, then everything else (the Flex Wars work in progress, `.gitignore` and
+  `channels/README.md`). The Flex Wars files are therefore in git as work in progress, not as approved work.
+- **Not in git on purpose:**
+  - **Renders**: `out/` is gitignored. Re-render with the commands in each `CHn-REVIEW.md`
+    (`cd engine && node scripts/use-channel.mjs the-logic-behind`, then `npx remotion render src/index.ts TLB-Crypto-Ch3 ../out/the-logic-behind/cryptocurrency/chapter3.mp4 --codec=h264 --crf=18 --concurrency=2`,
+    about 10 min; keep concurrency at 2).
+  - **Epidemic Sound files** (`engine/public/audio-lib/epidemic/`): licensed, gitignored, never redistribute. On a
+    new machine they have to be fetched again; `SOURCES.md` in that folder lists them.
 
 ## Gotchas learned
 

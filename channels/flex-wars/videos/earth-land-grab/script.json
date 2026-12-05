@@ -1,0 +1,280 @@
+{
+  "title": "Earth's Land Grab",
+  "format": "short",
+  "hookTitle": "Free Land! (It Wasn't)",
+  "fontPair": 3,
+  "tone": "Reality-show parody. Earth is the panicking host, the USA is the bad guy. The joke is the USA's lie, never the Native nations. Their removal is never shown: hang-up, hard cut, calm callback.",
+  "cast": {
+    "earth": {
+      "flag": "earth",
+      "name": "Earth",
+      "voice": "upbeat game-show host who loses control fast; high, cracking panic"
+    },
+    "russia": {
+      "flag": "ru",
+      "name": "Russia",
+      "voice": "deep, booming, delighted; teeth chattering"
+    },
+    "uk": {
+      "flag": "gb",
+      "name": "UK",
+      "voice": "dry, posh, perfectly content"
+    },
+    "usa": {
+      "flag": "us",
+      "name": "USA",
+      "voice": "loud, brash, cheerful; goes suspiciously smooth when lying"
+    }
+  },
+  "extras": {
+    "haudenosaunee": {
+      "flag": "haudenosaunee",
+      "new": "flag asset (new)",
+      "name": "Haudenosaunee Confederacy",
+      "role": "Non-speaking. Shown only indirectly: their flag on a pole beside lit longhouses. Never the joke, never mocked, no clichés.",
+      "flagDesign": "Hiawatha Belt flag: dark field, white great tree in the centre, two white squares on each side, all joined by white lines. Build from a reference image of the real flag.",
+      "claims": [
+        "haudenosaunee-flag"
+      ]
+    }
+  },
+  "claims": [
+    {
+      "id": "pre-1492-population",
+      "claim": "Before 1492, millions of people lived in North America north of Mexico; scholarly estimates range from about 1 million to 18 million.",
+      "sources": [
+        {
+          "publisher": "Computer Applications and Quantitative Methods in Archaeology (CAA) 2000 proceedings",
+          "title": "Setting Demographic Limits: The North American Case (Dean R. Snow, Pennsylvania State University)",
+          "url": "https://proceedings.caaconference.org/files/2000/35_Snow_CAA_2000.pdf",
+          "type": "primary-study",
+          "accessed": "2026-12-03",
+          "finding": "Abstract: estimates for the aboriginal population of the continent north of Mexico at the time of European discovery range from 1 to 18 million and are controversial; the author concludes the 1492 population was near the lower end, around 3.4 million."
+        },
+        {
+          "publisher": "Science (abstract via Europe PMC)",
+          "title": "Microchronology and demographic evidence relating to the size of pre-Columbian North American Indian populations (Snow, 1995, Science 268:1601-1604)",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:17754613%20AND%20SRC:MED&resultType=core&format=json",
+          "type": "primary-study",
+          "accessed": "2026-12-03",
+          "finding": "Abstract: recent estimates for the aggregate North American Indian population in A.D. 1492 vary from about 18 million to less than 2 million; the Mohawk Iroquois case supports the lower estimates."
+        }
+      ],
+      "notes": "Estimates vary widely, so the end card says 'millions' and gives the 1-18 million range, scoped to 'north of Mexico' as the source does. Do not state a single number."
+    },
+    {
+      "id": "recognized-tribes-today",
+      "claim": "Today the United States federally recognizes 575 tribes and Alaska Native villages.",
+      "sources": [
+        {
+          "publisher": "U.S. Department of the Interior, Bureau of Indian Affairs",
+          "title": "About Us",
+          "url": "https://www.bia.gov/about-us",
+          "type": "official",
+          "accessed": "2026-12-03",
+          "finding": "States there are 575 federally recognized tribes, American Indian tribes and Alaska Native Villages in the United States."
+        }
+      ],
+      "notes": "The number changes over time; re-check the BIA page just before publishing."
+    },
+    {
+      "id": "haudenosaunee-flag",
+      "claim": "The Haudenosaunee flag is based on the Hiawatha Belt: a dark belt with the great tree in the centre and two white squares on either side, joined by white rows.",
+      "sources": [
+        {
+          "publisher": "Onondaga Nation",
+          "title": "Hiawatha Belt",
+          "url": "https://www.onondaganation.org/culture/wampum/hiawatha-belt/",
+          "type": "official",
+          "accessed": "2026-12-03",
+          "finding": "The belt records when the Seneca, Cayuga, Onondaga, Oneida and Mohawk buried their weapons of war to live in peace; it has 5 symbols, the third (the tree) representing Onondaga; 'Today, the Hiawatha Belt has been fashioned into a flag that has been flown in many places around the world.'"
+        },
+        {
+          "publisher": "Haudenosaunee Confederacy",
+          "title": "Wampum",
+          "url": "https://www.haudenosauneeconfederacy.com/wampum/",
+          "type": "official",
+          "accessed": "2026-12-03",
+          "finding": "Describes the Hiawatha Belt as a broad dark belt with 38 rows, the great tree symbol in the centre with two white squares on either side, all connected by rows of white wampum, conveying the unity of the five nations."
+        },
+        {
+          "publisher": "Haudenosaunee Confederacy",
+          "title": "Housing",
+          "url": "https://www.haudenosauneeconfederacy.com/housing/",
+          "type": "official",
+          "accessed": "2026-12-03",
+          "finding": "Longhouses (also called bark houses) were communal homes for extended clan families, often up to 200 feet long and 18 feet wide. Used only to keep the background set accurate."
+        }
+      ],
+      "notes": "Visual only, nothing said on screen. Neither source gives the exact field colour (the Confederacy page says 'dark'); match the flag art to a photo of the real flag."
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "scene": "studio",
+      "speaker": "earth",
+      "kind": "joke",
+      "delivery": "big game-show host energy",
+      "expression": "happy",
+      "action": "hop",
+      "camera": "wide",
+      "visual": "Game-show stage, spotlights. Earth behind a map table with a giant glowing world map; globe spin behind it. Hook title over the first 2.5 s.",
+      "text": "Welcome to Land Grab! Pick an empty spot, it's yours!"
+    },
+    {
+      "id": "l2",
+      "scene": "russia-spot",
+      "speaker": "russia",
+      "kind": "joke",
+      "delivery": "thrilled, teeth chattering",
+      "expression": "happy",
+      "action": "planting a flag",
+      "camera": "whip pan",
+      "visual": "Whip pan across the map table, which dissolves into a blizzard. Russia, frost on its face, plants its flag on a pole in deep snow and hugs itself happily.",
+      "text": "I take the big frozen one. So cozy!"
+    },
+    {
+      "id": "l3",
+      "scene": "uk-spot",
+      "speaker": "uk",
+      "kind": "joke",
+      "delivery": "dry, perfectly content",
+      "expression": "smug",
+      "action": "teacup sip",
+      "camera": "whip pan",
+      "visual": "Second whip pan to a small green island under its own personal rain cloud. UK sits in the drizzle, flag planted, sipping a teacup that keeps filling with rain.",
+      "text": "Rainy little island, please. Lovely. Pass the tea."
+    },
+    {
+      "id": "l4",
+      "scene": "ocean",
+      "speaker": "usa",
+      "kind": "joke",
+      "delivery": "loud, pumped, rowing hard",
+      "expression": "smug",
+      "action": "rowing",
+      "camera": "parallax truck",
+      "visual": "USA in a rowing boat crossing the ocean, flag pole sticking out of the boat. Parallax truck alongside: foreground waves, mid-ground boat, far horizon, all sliding at different speeds. Hold about 3 s.",
+      "text": "Big empty continent, here I come!"
+    },
+    {
+      "id": "l5",
+      "scene": "landing",
+      "speaker": "usa",
+      "kind": "joke",
+      "delivery": "triumphant, greedy",
+      "expression": "happy",
+      "action": "planting a flag",
+      "camera": "pan",
+      "visual": "Pan from the beached rowing boat up a green hill: rivers, forests, a gold glint in a stream. Ends on USA slamming its flag pole into the hilltop.",
+      "text": "Jackpot! Rivers, forests, gold... and nobody home!"
+    },
+    {
+      "id": "l6",
+      "scene": "landing",
+      "speaker": "usa",
+      "kind": "joke",
+      "delivery": "slowing down, unsure",
+      "expression": "confused",
+      "camera": "slow push-in",
+      "visual": "Slow push-in on USA's face. In its eyes (and the valley behind): bark longhouses with warm lit doorways, smoke rising from the roofs, neat garden rows, and the Haudenosaunee flag already flying on a pole. Nobody there is the joke.",
+      "text": "Wait. Why are the lights on?",
+      "claims": [
+        "haudenosaunee-flag"
+      ]
+    },
+    {
+      "id": "l7",
+      "scene": "call",
+      "speaker": "usa",
+      "kind": "joke",
+      "delivery": "whispering into the phone",
+      "expression": "worried",
+      "action": "phone to ear",
+      "camera": "wide",
+      "visual": "Phone call split screen. Left: USA crouched behind its own flag on the hill. Right: Earth at the map table, smiling, phone to ear.",
+      "text": "Uh, Earth? Small issue. Houses. Gardens. Their own flag."
+    },
+    {
+      "id": "l8",
+      "scene": "call",
+      "speaker": "earth",
+      "kind": "joke",
+      "delivery": "full panic, voice cracking",
+      "expression": "shouting",
+      "action": "phone to ear",
+      "camera": "whip pan",
+      "visual": "Whip pan into Earth's half of the split screen, which takes over the frame. Map table lights flash red: OCCUPIED. Earth waves its arms, phone clamped to its face.",
+      "text": "OCCUPIED ZONE! Abort! Abort! Row back right now!",
+      "say": "Occupied zone! Abort! Abort! Row back right now!"
+    },
+    {
+      "id": "l9",
+      "scene": "call",
+      "speaker": "usa",
+      "kind": "joke",
+      "delivery": "silent; long blank stare, then hangs up",
+      "expression": "unimpressed",
+      "action": "phone to ear",
+      "camera": "wide",
+      "visual": "Static wide: USA alone on the hilltop, valley out of frame. It slowly lowers the phone. Click. Hard cut on the click. Hold about 2 s.",
+      "text": "..."
+    },
+    {
+      "id": "l10",
+      "scene": "technical-difficulties",
+      "speaker": "earth",
+      "kind": "joke",
+      "delivery": "off-screen, small, nervous",
+      "expression": "worried",
+      "camera": "wide",
+      "visual": "Full-frame 'Technical difficulties. Please stand by.' card with colour bars and a faint test tone. Nothing else is shown. Hold about 3 s.",
+      "text": "Hello? America? ...Hello?"
+    },
+    {
+      "id": "l11",
+      "scene": "callback",
+      "speaker": "usa",
+      "kind": "joke",
+      "delivery": "calm, breezy, way too relaxed",
+      "expression": "smirk",
+      "action": "phone to ear",
+      "camera": "pan",
+      "visual": "Split screen returns. Pan from frazzled Earth to USA, tight framing: sitting on a treasure chest by its flag, coffee mug in hand, blue sky behind. The valley is never shown. No broom.",
+      "text": "Earth, buddy! Bad signal earlier. Ignore all that."
+    },
+    {
+      "id": "l12",
+      "scene": "callback",
+      "speaker": "usa",
+      "kind": "joke",
+      "delivery": "smooth, casual, sipping, obvious lie",
+      "expression": "smug",
+      "action": "phone to ear",
+      "camera": "punch-in",
+      "cameraExtra": [
+        "shake"
+      ],
+      "visual": "Punch-in on USA's face plus shake on 'completely'. Big bold-pop caption. USA takes a sip of coffee.",
+      "pop": true,
+      "text": "It was completely empty. Always was. Nobody. Ever."
+    },
+    {
+      "id": "l13",
+      "scene": "confessional",
+      "speaker": "earth",
+      "kind": "joke",
+      "delivery": "flat, stunned, to camera",
+      "expression": "unimpressed",
+      "camera": "slow push-in",
+      "visual": "Reality-show confessional: Earth on a stool in front of a plain backdrop, holding up the phone. Slow push-in as it stares into the lens.",
+      "text": "I have the recording."
+    }
+  ],
+  "endCard": "Fact: it was never empty. Before 1492, millions of people lived north of Mexico (estimates: about 1 to 18 million). Today the U.S. federally recognizes 575 tribes and Alaska Native villages.",
+  "endCardClaims": [
+    "pre-1492-population",
+    "recognized-tribes-today"
+  ]
+}

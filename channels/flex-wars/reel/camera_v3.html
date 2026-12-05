@@ -1,0 +1,252 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Flex Wars camera test v3</title>
+<style>
+body{margin:0;background:#f4f1ea;font:14px system-ui,-apple-system,sans-serif;color:#222;padding:16px}
+.wrap{display:flex;gap:20px;flex-wrap:wrap;align-items:flex-start}
+#c{width:360px;height:640px;border-radius:12px;border:1px solid #c9c2b4;display:block;background:#CFC3A8;flex:none}
+.ctl{flex:1;min-width:260px;max-width:480px;display:flex;flex-direction:column;gap:12px}
+.mv{display:flex;flex-wrap:wrap;gap:6px}
+button{font-size:13px;padding:6px 10px;border-radius:8px;border:1px solid #bbb;background:#fff;color:#222;cursor:pointer}
+button.on{background:#222;color:#fff;border-color:#222}
+.desc{color:#555;line-height:1.45}
+.ro{color:#666;font-size:13px;font-variant-numeric:tabular-nums}
+.row{display:flex;gap:14px;flex-wrap:wrap;align-items:center;color:#555}
+.row label{display:inline-flex;gap:6px;align-items:center}
+#map{width:100%;height:auto;border:1px solid #c9c2b4;border-radius:8px;display:block}
+.hide{display:none!important}
+</style></head><body>
+<div class="wrap">
+ <canvas id="c" width="720" height="1280"></canvas>
+ <div class="ctl">
+  <div class="mv" id="modes"></div>
+  <div class="mv" id="mv"></div>
+  <div class="desc" id="desc"></div>
+  <div class="row"><button id="rp">↺ Replay</button><button id="pp">⏸ Pause</button><span class="ro" id="ro">Loading…</span></div>
+  <div class="row">
+   <label><input type="checkbox" id="lp" checked> Loop</label>
+   <label><input type="checkbox" id="px" checked> Parallax</label>
+   <label><input type="checkbox" id="sz"> Safe zones</label>
+  </div>
+  <div id="mapw" class="hide"><div class="ro" style="margin-bottom:4px">Director's view: the whole set. Red box = what the camera sees.</div><canvas id="map" width="830" height="500"></canvas></div>
+ </div>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+const NS='http://www.w3.org/2000/svg';
+const cv=$('c'),ctx=cv.getContext('2d'),K=2,mcv=$('map'),mctx=mcv.getContext('2d');
+const INK='#1f1f1f',DARK='#2a1414',TONG='#D9706A',CT=.6,CB=2.0,MSC=1.1*1.4,SW=4/MSC,R=82,TW=840,TH=328,SB=2*R+8,SP=480,BS=.85;
+const WA=.3,HP=Math.PI/2,WE=WA*HP+(1-WA),YAWS=[-.45,-.22,0,.22,.45];
+const el=(tag,at,par)=>{const e=document.createElementNS(NS,tag);for(const a in at)e.setAttribute(a,at[a]);if(par)par.appendChild(e);return e;};
+const S3={stroke:INK,'stroke-width':3,'stroke-linejoin':'round','stroke-linecap':'round'};
+// ---------- flags ----------
+function starP(c,cx,cy,r){c.beginPath();for(let k=0;k<10;k++){const a=-Math.PI/2+k*Math.PI/5,rr=k%2?r*.382:r;c.lineTo(cx+rr*Math.cos(a),cy+rr*Math.sin(a));}c.closePath();c.fill();}
+const FL={
+USA:c=>{const h=164/13;for(let k=0;k<13;k++){c.fillStyle=k%2?'#FFFFFF':'#B22234';c.fillRect(-210,-82+k*h-0.3,420,h+0.6);}c.fillStyle='#3C3B6E';c.fillRect(-210,-82,202,7*h);c.fillStyle='#fff';for(let r=0;r<5;r++)for(let k=0;k<11;k++)starP(c,-200+k*17.5+(r%2?8.7:0),-72+r*15,4.2);},
+UK:c=>{c.save();c.translate(-164,-82);c.scale(5.4667,5.4667);c.fillStyle='#012169';c.fillRect(-10,-10,80,50);c.strokeStyle='#fff';c.lineWidth=6;c.beginPath();c.moveTo(0,0);c.lineTo(60,30);c.moveTo(60,0);c.lineTo(0,30);c.stroke();
+ c.save();c.clip(new Path2D('M30,15 h30 v15 z v15 h-30 z h-30 v-15 z v-15 h30 z'));c.strokeStyle='#C8102E';c.lineWidth=4;c.beginPath();c.moveTo(0,0);c.lineTo(60,30);c.moveTo(60,0);c.lineTo(0,30);c.stroke();c.restore();
+ c.strokeStyle='#fff';c.lineWidth=10;c.beginPath();c.moveTo(30,-10);c.lineTo(30,40);c.moveTo(-10,15);c.lineTo(70,15);c.stroke();c.strokeStyle='#C8102E';c.lineWidth=6;c.stroke();c.restore();},
+FRA:c=>{c.fillStyle='#002654';c.fillRect(-210,-82,178,164);c.fillStyle='#fff';c.fillRect(-32,-82,64,164);c.fillStyle='#CE1126';c.fillRect(32,-82,178,164);},
+GER:c=>{const h=164/3;['#000','#DD0000','#FFCE00'].forEach((col,i)=>{c.fillStyle=col;c.fillRect(-210,-82+i*h-.3,420,h+.6);});},
+JPN:c=>{c.fillStyle='#fff';c.fillRect(-210,-82,420,164);c.fillStyle='#BC002D';c.beginPath();c.arc(0,0,48,0,2*Math.PI);c.fill();}};
+const TEX={};
+// @@FLAGSET USA=us UK=gb FRA=fr GER=de JPN=jp
+// @@FLAGS-BEGIN
+// Accurate flags (flag-icons 4x3, MIT). The 4:3 flag is drawn at the ball's flag height, centred on the
+// face; the strip outside it repeats the flag's edge colour so turning balls never show a seam.
+// FLAT[k] is the plain 4:3 flag (240x180 canvas) for cloth on poles, banners and name tags.
+const FLAT={};
+const FLAGSVG=/*@@FLAGDATA*/{"USA": "<svg width=\"640\" height=\"480\" xmlns=\"http://www.w3.org/2000/svg\" id=\"flag-icons-us\" viewBox=\"0 0 640 480\"> <path fill=\"#bd3d44\" d=\"M0 0h640v480H0\"/> <path stroke=\"#fff\" stroke-width=\"37\" d=\"M0 55.3h640M0 129h640M0 203h640M0 277h640M0 351h640M0 425h640\"/> <path fill=\"#192f5d\" d=\"M0 0h364.8v258.5H0\"/> <marker id=\"us-a\" markerHeight=\"30\" markerWidth=\"30\"> <path fill=\"#fff\" d=\"m14 0 9 27L0 10h28L5 27z\"/> </marker> <path fill=\"none\" marker-mid=\"url(#us-a)\" d=\"m0 0 16 11h61 61 61 61 60L47 37h61 61 60 61L16 63h61 61 61 61 60L47 89h61 61 60 61L16 115h61 61 61 61 60L47 141h61 61 60 61L16 166h61 61 61 61 60L47 192h61 61 60 61L16 218h61 61 61 61 60z\"/> </svg>", "UK": "<svg width=\"640\" height=\"480\" xmlns=\"http://www.w3.org/2000/svg\" id=\"flag-icons-gb\" viewBox=\"0 0 640 480\"> <path fill=\"#012169\" d=\"M0 0h640v480H0z\"/> <path fill=\"#FFF\" d=\"m75 0 244 181L562 0h78v62L400 241l240 178v61h-80L320 301 81 480H0v-60l239-178L0 64V0z\"/> <path fill=\"#C8102E\" d=\"m424 281 216 159v40L369 281zm-184 20 6 35L54 480H0zM640 0v3L391 191l2-44L590 0zM0 0l239 176h-60L0 42z\"/> <path fill=\"#FFF\" d=\"M241 0v480h160V0zM0 160v160h640V160z\"/> <path fill=\"#C8102E\" d=\"M0 193v96h640v-96zM273 0v480h96V0z\"/> </svg>", "FRA": "<svg width=\"640\" height=\"480\" xmlns=\"http://www.w3.org/2000/svg\" id=\"flag-icons-fr\" viewBox=\"0 0 640 480\"> <path fill=\"#000091\" d=\"M0 0h213.3v480H0z\"/> <path fill=\"#fff\" d=\"M213.3 0h213.4v480H213.3z\"/> <path fill=\"#e1000f\" d=\"M426.7 0H640v480H426.7z\"/> </svg>", "GER": "<svg width=\"640\" height=\"480\" xmlns=\"http://www.w3.org/2000/svg\" id=\"flag-icons-de\" viewBox=\"0 0 640 480\"> <path fill=\"#fc0\" d=\"M0 320h640v160H0z\"/> <path fill=\"#000001\" d=\"M0 0h640v160H0z\"/> <path fill=\"red\" d=\"M0 160h640v160H0z\"/> </svg>", "JPN": "<svg width=\"640\" height=\"480\" xmlns=\"http://www.w3.org/2000/svg\" id=\"flag-icons-jp\" viewBox=\"0 0 640 480\"> <defs> <clipPath id=\"jp-a\"> <path fill-opacity=\".7\" d=\"M-88 32h640v480H-88z\"/> </clipPath> </defs> <g fill-rule=\"evenodd\" stroke-width=\"1pt\" clip-path=\"url(#jp-a)\" transform=\"translate(88 -32)\"> <path fill=\"#fff\" d=\"M-128 32h720v480h-720z\"/> <circle cx=\"523.1\" cy=\"344.1\" r=\"194.9\" fill=\"#bc002d\" transform=\"translate(-168.4 8.6)scale(.76554)\"/> </g> </svg>"}/*@@FLAGDATA-END*/;
+function flagFromImg(img){const H=164,W=H*4/3,x0=-W/2;return c=>{c.imageSmoothingEnabled=true;
+ c.drawImage(img,0,0,2,480,-212,-82,x0+213,H);c.drawImage(img,638,0,2,480,-x0-1,-82,213+x0,H);c.drawImage(img,x0,-82,W,H);};}
+async function buildFlags(mini=true){for(const k in FLAGSVG){const img=new Image();img.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(FLAGSVG[k]);await img.decode();FL[k]=flagFromImg(img);
+  const fc=document.createElement('canvas');fc.width=240;fc.height=180;fc.getContext('2d').drawImage(img,0,0,240,180);FLAT[k]=fc;}
+ for(const k in FL){const c=document.createElement('canvas');c.width=TW;c.height=TH;const x=c.getContext('2d');x.setTransform(2,0,0,2,420,164);FL[k](x);TEX[k]=x.getImageData(0,0,TW,TH).data;if(mini&&typeof MINI!=='undefined')MINI[k]=c;}}
+// @@FLAGS-END
+function wrapX(L){if(L>HP)return R*(WE+WA*(L-HP));if(L<-HP)return -R*(WE+WA*(-L-HP));return R*(WA*L+(1-WA)*Math.sin(L));}
+function flagCanvas(flag,yaw){const c=document.createElement('canvas');c.width=SP;c.height=SP;const cx=c.getContext('2d'),img=cx.createImageData(SP,SP),dst=img.data,src=TEX[flag];
+ for(let py=0;py<SP;py++)for(let px=0;px<SP;px++){const x=(px+.5)/SP*SB-SB/2,y=(py+.5)/SP*SB-SB/2,rr=x*x+y*y;if(rr>R*R)continue;
+  let u=(wrapX(Math.atan2(x,Math.sqrt(R*R-rr))-yaw)+210)*2|0;u=Math.max(0,Math.min(TW-1,u));const v=Math.max(0,Math.min(TH-1,(y+82)*2|0));
+  const s=(v*TW+u)<<2,d=(py*SP+px)<<2;dst[d]=src[s];dst[d+1]=src[s+1];dst[d+2]=src[s+2];dst[d+3]=255;}
+ cx.putImageData(img,0,0);return c;}
+// ---------- faces (SVG overlay rasterised into sprites) ----------
+function lid(yc,k,rx,top){const Rr=rx+50,H=120,dir=top?-1:1,pts=[];
+ for(let j=0;j<=12;j++){const x=-(rx+3)+j*(2*rx+6)/12;pts.push([x,yc+dir*k*Math.pow(x/rx,2)]);}
+ const ye=pts[0][1],far=yc+dir*H;
+ return `M ${-Rr} ${ye} `+pts.map(p=>`L ${p[0].toFixed(2)} ${p[1].toFixed(2)}`).join(' ')+` L ${Rr} ${ye} L ${Rr} ${far} L ${-Rr} ${far} Z`;}
+const EXP={neu:{s:1,up:.1,lo:0,tilt:0},ang:{s:.95,up:.45,lo:0,tilt:26},smug:{s:1,up:.42,lo:.3,tilt:-6},unimp:{s:1,up:.5,lo:0,tilt:0}};
+function ser(s){let str=new XMLSerializer().serializeToString(s);if(!/^<svg[^>]*xmlns=/.test(str))str=str.replace('<svg','<svg xmlns="http://www.w3.org/2000/svg"');return 'data:image/svg+xml;charset=utf-8,'+encodeURIComponent(str);}
+function loadImg(url){return new Promise((res,rej)=>{const i=new Image();i.onload=()=>res(i);i.onerror=rej;i.src=url;});}
+function faceURL(ex,yaw,mouth){const p=EXP[ex],s=el('svg',{viewBox:`${-SB/2} ${-SB/2} ${SB} ${SB}`,width:SP,height:SP}),defs=el('defs',{},s);
+ el('circle',{r:R,fill:'none',stroke:INK,'stroke-width':4},s);
+ [0,1].forEach(i=>{const sg=i?1:-1,ey=-20,rE=Math.sqrt(R*R-ey*ey),lon=sg*.255+yaw,ex=rE*Math.sin(lon),kx=Math.cos(lon),rx=15.5*p.s*kx,ry=18.5*p.s;
+  const uy=-ry+p.up*2*ry,ly=ry-p.lo*2*ry,a=p.tilt*(i?-1:1);
+  const du=lid(uy,CT*ry*.55,rx,true),dl=lid(ly,CB*ry*.55,rx,false),tr=`rotate(${a} 0 ${uy})`;
+  const mk=el('mask',{id:'m'+i,maskUnits:'userSpaceOnUse',x:-80,y:-80,width:160,height:160},defs);el('ellipse',{rx:rx+3,ry:ry+3,fill:'#fff'},mk);el('path',{d:du,transform:tr,fill:'#000'},mk);el('path',{d:dl,fill:'#000'},mk);
+  const ecp=el('clipPath',{id:'e'+i},defs);el('ellipse',{rx:rx+3,ry:ry+3},ecp);
+  const eg=el('g',{transform:`translate(${ex},${ey})`},s);el('ellipse',{rx,ry,fill:'#fff',stroke:INK,'stroke-width':4,mask:`url(#m${i})`},eg);
+  const g2=el('g',{'clip-path':`url(#e${i})`},eg);el('path',{d:du,transform:tr,fill:'none',stroke:INK,'stroke-width':4},g2);el('path',{d:dl,fill:'none',stroke:INK,'stroke-width':4},g2);});
+ const rM=Math.sqrt(R*R-32*32),mg=el('g',{transform:`translate(${rM*Math.sin(yaw)},32) scale(${Math.cos(yaw)*MSC},${MSC})`},s);
+ if(mouth==='grit'){el('rect',{x:-14,y:-6,width:28,height:13,rx:5,fill:'#fff',stroke:INK,'stroke-width':SW},mg);el('path',{d:'M -14 0.5 L 14 0.5 M -5 -6 L -5 7 M 4.5 -6 L 4.5 7',stroke:INK,'stroke-width':SW*.55,fill:'none'},mg);}
+ else if(mouth==='shout'){el('path',{d:'M -13 -6 Q 0 -9 13 -6 Q 11 14 0 14 Q -11 14 -13 -6 Z',fill:DARK,stroke:INK,'stroke-width':SW,'stroke-linejoin':'round'},mg);el('path',{d:'M -7 10 Q 0 5 7 10 Q 4 13 0 13 Q -4 13 -7 10 Z',fill:TONG},mg);el('path',{d:'M -11 -5.5 Q 0 -8 11 -5.5 L 10 -2.5 Q 0 -4.5 -10 -2.5 Z',fill:'#fff'},mg);}
+ else if(mouth==='smile')el('path',{d:'M -12 -3 Q 0 8 12 -3',fill:'none',stroke:INK,'stroke-width':SW,'stroke-linecap':'round'},mg);
+ else el('path',{d:'M -10 0 L 10 0',fill:'none',stroke:INK,'stroke-width':SW,'stroke-linecap':'round'},mg);
+ return ser(s);}
+const EXF={USA:'ang',UK:'smug',FRA:'smug',GER:'unimp',JPN:'neu'};
+const MOUTHS={USA:['grit','shout'],UK:['smile'],FRA:['smile'],GER:['flat','grit'],JPN:['smile','grit']};
+const SPR={};
+async function buildSprites(){const jobs=[];
+ for(const f in MOUTHS)YAWS.forEach((yaw,yi)=>{const fc=flagCanvas(f,yaw);
+  MOUTHS[f].forEach(m=>jobs.push(loadImg(faceURL(EXF[f],yaw,m)).then(img=>{const c=document.createElement('canvas');c.width=SP;c.height=SP;const x=c.getContext('2d');x.drawImage(fc,0,0);x.drawImage(img,0,0,SP,SP);SPR[`${f}|${yi}|${m}`]=c;})));});
+ await Promise.all(jobs);}
+// ---------- set drawings (SVG, rasterised ONCE) ----------
+function sky(defs){const sk=el('linearGradient',{id:'sky',x1:0,y1:0,x2:0,y2:1},defs);el('stop',{offset:0,'stop-color':'#8FC7EC'},sk);el('stop',{offset:1,'stop-color':'#D4ECF8'},sk);}
+function wallBase(g,X0,X1){el('rect',{x:X0,y:-180,width:X1-X0,height:660,fill:'#D8C49A'},g);
+ for(let x=X0;x<X1;x+=30)el('rect',{x,y:-180,width:15,height:480,fill:'#CDB78A'},g);
+ el('rect',{x:X0-4,y:300,width:X1-X0+8,height:170,fill:'#8B5E3C',...S3},g);
+ for(let x=X0+14;x<X1;x+=86)el('rect',{x,y:322,width:72,height:118,rx:4,fill:'none',stroke:'#5E3A22','stroke-width':3},g);
+ el('rect',{x:X0-4,y:294,width:X1-X0+8,height:11,fill:'#6E4529',...S3},g);
+ el('rect',{x:X0,y:470,width:X1-X0,height:360,fill:'#7A2430'},g);}
+function win(p,cx){const g=el('g',{transform:`translate(${cx-180} 0)`},p);
+ el('rect',{x:120,y:72,width:120,height:190,fill:'url(#sky)',stroke:INK,'stroke-width':4},g);
+ el('ellipse',{cx:160,cy:120,rx:24,ry:9,fill:'#fff',opacity:.9},g);el('ellipse',{cx:205,cy:160,rx:18,ry:7,fill:'#fff',opacity:.85},g);
+ el('path',{d:'M 180 72 L 180 262 M 120 160 L 240 160',stroke:INK,'stroke-width':4},g);
+ el('path',{d:'M 92 64 Q 100 170 90 286 L 128 286 Q 140 200 132 150 Q 126 100 140 64 Z',fill:'#9E2A2B',...S3},g);
+ el('path',{d:'M 268 64 Q 260 170 270 286 L 232 286 Q 220 200 228 150 Q 234 100 220 64 Z',fill:'#9E2A2B',...S3},g);
+ el('path',{d:'M 106 90 Q 110 180 104 270 M 254 90 Q 250 180 256 270',stroke:'#7A1F21','stroke-width':3,fill:'none'},g);
+ el('rect',{x:86,y:50,width:188,height:22,rx:4,fill:'#7E1F21',...S3},g);}
+function pic(p,cx,k){if(k%2===0){const g=el('g',{transform:`translate(${cx-47} 0)`},p);el('rect',{x:16,y:92,width:62,height:80,fill:'#C9A227',...S3},g);el('rect',{x:24,y:100,width:46,height:64,fill:'#6F8F7A',stroke:INK,'stroke-width':2},g);el('circle',{cx:47,cy:122,r:9,fill:'#E9D6B0'},g);el('path',{d:'M 32 164 Q 47 136 62 164 Z',fill:'#2F3E5C'},g);}
+ else{const g=el('g',{transform:`translate(${cx-313} 0)`},p);el('rect',{x:282,y:92,width:62,height:80,fill:'#C9A227',...S3},g);el('rect',{x:290,y:100,width:46,height:64,fill:'#B9D5E8',stroke:INK,'stroke-width':2},g);el('path',{d:'M 296 116 q 8 -6 14 0 t 10 6 v 8 h -24 Z M 318 140 q 6 -4 12 2 v 10 h -12 Z',fill:'#7FA36A'},g);}}
+function chand(p,cx){const g=el('g',{transform:`translate(${cx-180} 0)`},p);el('line',{x1:180,y1:-180,x2:180,y2:20,stroke:INK,'stroke-width':3},g);
+ el('path',{d:'M 150 36 Q 180 52 210 36',fill:'none',stroke:'#C9A227','stroke-width':5},g);el('ellipse',{cx:180,cy:28,rx:14,ry:10,fill:'#E0B83A',...S3},g);
+ [150,165,195,210].forEach(x=>{el('rect',{x:x-3,y:22,width:6,height:14,fill:'#F5F1E6',stroke:INK,'stroke-width':2},g);el('ellipse',{cx:x,cy:18,rx:3,ry:5,fill:'#FFC83D'},g);});}
+function plant(g,x){el('rect',{x:x-16,y:250,width:32,height:44,fill:'#B5653A',...S3},g);el('path',{d:`M ${x} 250 Q ${x-40} 200 ${x-26} 150 Q ${x-6} 200 ${x} 250 Q ${x+8} 170 ${x+28} 140 Q ${x+30} 210 ${x} 250`,fill:'#5E8C4A',...S3},g);}
+function room(g){wallBase(g,-160,520);win(g,180);pic(g,47,0);pic(g,313,1);chand(g,180);plant(g,-70);plant(g,430);}
+function hall(g){wallBase(g,-340,980);for(let i=0;i<5;i++)win(g,-260+i*260);for(let i=0;i<5;i++){pic(g,-130+i*260,i);chand(g,-130+i*260);}}
+function table(g){
+ el('rect',{x:-140,y:446,width:640,height:28,fill:'#2F5D3A',...S3},g);el('rect',{x:-140,y:474,width:640,height:18,fill:'#6B3E1F',...S3},g);
+ el('rect',{x:-140,y:492,width:640,height:340,fill:'#24482E',...S3},g);el('line',{x1:-140,y1:502,x2:500,y2:502,stroke:'#C9A227','stroke-width':3},g);
+ el('polygon',{points:'24,452 74,448 78,466 28,470',fill:'#fff',...S3,'stroke-width':2.5},g);el('polygon',{points:'282,449 334,452 330,470 278,467',fill:'#fff',...S3,'stroke-width':2.5},g);
+ [[34,456,70],[284,456,326]].forEach(([x,y,x2])=>{el('line',{x1:x+4,y1:y+2,x2:x2-6,y2:y-1,stroke:'#9AA3AB','stroke-width':1.5},g);el('line',{x1:x+5,y1:y+7,x2:x2-10,y2:y+4,stroke:'#9AA3AB','stroke-width':1.5},g);});
+ [[58,'USA'],[248,'UK']].forEach(([x,t])=>{el('path',{d:`M ${x} 458 L ${x+6} 438 L ${x+54} 438 L ${x+60} 458 Z`,fill:'#F5F1E6',...S3,'stroke-width':2.5},g);const tx=el('text',{x:x+30,y:453,'text-anchor':'middle','font-size':12,'font-weight':700,'font-family':'Arial, Helvetica, sans-serif',fill:INK},g);tx.textContent=t;});
+ [[132,-1],[228,1]].forEach(([x,s])=>{el('path',{d:`M ${x} 458 Q ${x-6*s} 440 ${x+8*s} 418`,fill:'none',stroke:'#333','stroke-width':3},g);el('ellipse',{cx:x+9*s,cy:414,rx:5,ry:7,fill:'#222',stroke:INK,'stroke-width':2,transform:`rotate(${30*s} ${x+9*s} 414)`},g);el('ellipse',{cx:x,cy:458,rx:9,ry:3,fill:'#333'},g);});
+ [160,200].forEach(x=>{el('path',{d:`M ${x-7} 432 L ${x+7} 432 L ${x+5} 458 L ${x-5} 458 Z`,fill:'#CFE9F7','fill-opacity':.7,...S3,'stroke-width':2},g);el('line',{x1:x-5,y1:442,x2:x+5,y2:442,stroke:'#8EC9F0','stroke-width':2},g);});
+ el('line',{x1:180,y1:458,x2:180,y2:404,stroke:'#8A5A2B','stroke-width':3},g);
+ el('rect',{x:156,y:404,width:24,height:15,fill:'#B22234',stroke:INK,'stroke-width':2},g);el('rect',{x:156,y:404,width:11,height:8,fill:'#3C3B6E'},g);el('path',{d:'M 156 409 H 180 M 156 414 H 180',stroke:'#fff','stroke-width':1.6},g);
+ el('rect',{x:180,y:404,width:24,height:15,fill:'#012169',stroke:INK,'stroke-width':2},g);el('path',{d:'M 192 404 V 419 M 180 411.5 H 204',stroke:'#C8102E','stroke-width':3},g);
+ el('ellipse',{cx:180,cy:458,rx:8,ry:3,fill:'#8A5A2B'},g);}
+function stanchions(g){for(let x=-560;x<=1600;x+=180){if(x<1600){el('path',{d:`M ${x} 556 Q ${x+90} 592 ${x+180} 556`,fill:'none',stroke:INK,'stroke-width':9,'stroke-linecap':'round'},g);el('path',{d:`M ${x} 556 Q ${x+90} 592 ${x+180} 556`,fill:'none',stroke:'#9E2A2B','stroke-width':5,'stroke-linecap':'round'},g);}
+ el('ellipse',{cx:x,cy:614,rx:17,ry:5,fill:'#A88420',...S3,'stroke-width':2},g);el('rect',{x:x-4,y:548,width:8,height:64,fill:'#C9A227',...S3,'stroke-width':2},g);el('circle',{cx:x,cy:545,r:7,fill:'#E0B83A',...S3,'stroke-width':2},g);}}
+async function raster(drawFn,X,Y,W,H,sc,soft){const s=el('svg',{viewBox:`${X} ${Y} ${W} ${H}`,width:Math.round(W*sc),height:Math.round(H*sc)}),d=el('defs',{},s);sky(d);
+ let g=s;if(soft){const f=el('filter',{id:'farR',filterUnits:'userSpaceOnUse',x:X-20,y:Y-20,width:W+40,height:H+40},d);el('feColorMatrix',{type:'saturate',values:.5},f);el('feGaussianBlur',{stdDeviation:2.6},f);g=el('g',{filter:'url(#farR)'},s);}
+ drawFn(g);if(soft)el('rect',{x:X,y:Y,width:W,height:H,fill:'#EFE8DC',opacity:.38},s);
+ const img=await loadImg(ser(s)),c=document.createElement('canvas');c.width=Math.round(W*sc);c.height=Math.round(H*sc);c.getContext('2d').drawImage(img,0,0,c.width,c.height);
+ return {c,X,Y,W,H};}
+const A={};
+// ---------- camera & motion helpers ----------
+const E={lin:u=>u,io:u=>u<.5?4*u*u*u:1-Math.pow(-2*u+2,3)/2,sine:u=>-(Math.cos(Math.PI*u)-1)/2,out:u=>1-Math.pow(1-u,3),back:u=>1+2*Math.pow(u-1,3)+Math.pow(u-1,2)};
+function tr(t,k){if(t<=k[0][0])return k[0][1];for(let i=1;i<k.length;i++){if(t<=k[i][0]){const a=k[i-1],b=k[i],u=(t-a[0])/(b[0]-a[0]);return a[1]+(b[1]-a[1])*E[b[2]||'io'](u);}}return k[k.length-1][1];}
+const sq=(f,f0,a)=>f<f0?0:a*Math.exp(-(f-f0)/7)*Math.cos((f-f0)*.85);
+function shk(f,f0,a,d){if(f<f0||f>f0+d)return[0,0,0];const k=Math.pow(1-(f-f0)/d,2)*a;return[k*(Math.sin(f*2.7)+.5*Math.sin(f*5.3)),k*.8*(Math.cos(f*3.1)+.5*Math.sin(f*4.4)),k*.15*Math.sin(f*3.7)];}
+const whipB=(f,f0,n)=>{const u=(f-f0)/n;return u>0&&u<1?26*Math.sin(Math.PI*u):0;};
+function camT(o,d0){const d=$('px').checked?d0:1,zl=1+(o.z-1)*d,ex=180+(o.x-180)*d,ey=320+(o.y-320)*d;
+ ctx.setTransform(K,0,0,K,0,0);ctx.translate(180+o.sx,320+o.sy);ctx.rotate(o.r*Math.PI/180);ctx.scale(zl,zl);ctx.translate(-ex,-ey);}
+function blit(r){ctx.drawImage(r.c,r.X,r.Y,r.W,r.H);}
+function shadow(x,y,rx,ry){ctx.save();ctx.translate(x,y);ctx.scale(1,ry/rx);const g=ctx.createRadialGradient(0,0,0,0,0,rx);g.addColorStop(0,'rgba(0,0,0,.3)');g.addColorStop(1,'rgba(0,0,0,0)');ctx.fillStyle=g;ctx.beginPath();ctx.arc(0,0,rx,0,2*Math.PI);ctx.fill();ctx.restore();}
+function yawIdx(y){let bi=0,bd=9;YAWS.forEach((v,i)=>{const d=Math.abs(v-y);if(d<bd){bd=d;bi=i;}});return bi;}
+function drawBall(flag,mouth,x,gy,sc,o){const spr=SPR[`${flag}|${yawIdx(o.yaw||0)}|${mouth}`];if(!spr)return;const s=o.s||0;
+ ctx.save();ctx.translate(x,gy-R*sc-(o.lift||0));ctx.scale(sc,sc);ctx.translate(0,R);ctx.rotate((o.rot||0)*Math.PI/180);ctx.scale(1+s,1-s);ctx.translate(0,-R);
+ ctx.drawImage(spr,-SB/2,-SB/2,SB,SB);ctx.restore();}
+const SLINES=[[60,140,180],[120,250,120],[30,330,220],[200,400,150],[90,470,200],[240,200,110],[10,560,160],[160,90,140],[260,520,90]];
+function overlays(o){ctx.setTransform(K,0,0,K,0,0);
+ const a=Math.min(1,(o.blur||0)/16);if(a>.01){ctx.fillStyle=`rgba(255,255,255,${(.75*a).toFixed(3)})`;SLINES.forEach(([x,y,w])=>ctx.fillRect(x,y,w,3));}
+ const vg=ctx.createRadialGradient(180,288,0,180,288,480);vg.addColorStop(.6,'rgba(0,0,0,0)');vg.addColorStop(1,'rgba(0,0,0,.22)');ctx.fillStyle=vg;ctx.fillRect(0,0,360,640);
+ if($('sz').checked){ctx.fillStyle='rgba(226,75,74,.18)';ctx.fillRect(0,0,360,64);ctx.fillRect(0,512,360,128);ctx.fillRect(306,250,54,262);
+  ctx.fillStyle='#8A1F1E';ctx.font='600 13px system-ui,sans-serif';ctx.textAlign='center';ctx.fillText('top UI 10%',180,38);ctx.fillText('captions / UI 20%',180,580);}}
+// ---------- TABLE scene ----------
+const MOVES={
+ wide:{n:'Wide',dur:60,d:'Baseline two-shot. Both balls, the table and the room all in frame.',f:f=>({})},
+ push:{n:'Slow push-in',dur:120,d:'Slow 3 s creep toward the table. Builds tension under dialogue.',f:f=>({z:tr(f,[[0,1],[15,1],[105,1.35,'sine']]),y:tr(f,[[0,320],[15,320],[105,360,'sine']])})},
+ punch:{n:'Punch-in',dur:110,d:'5-frame snap onto the shouting ball with a small shake, then ease back out.',f:f=>{const s=shk(f,20,6,12);return{z:tr(f,[[0,1],[15,1],[20,1.9,'back'],[72,1.9],[86,1,'io']]),x:tr(f,[[0,180],[15,180],[20,98,'out'],[72,98],[86,180,'io']]),y:tr(f,[[0,320],[15,320],[20,385,'out'],[72,385],[86,320,'io']]),sx:s[0],sy:s[1],r:s[2],usa:f>=18&&f<72?'shout':'grit',usq:sq(f,18,.09)};}},
+ pan:{n:'Pan',dur:100,d:'Close on one speaker, then a smooth 20-frame move to the other.',f:f=>({z:1.6,x:tr(f,[[0,100],[35,100],[55,260,'io']]),y:380})},
+ shake:{n:'Impact shake',dur:70,d:'14-frame decaying shake plus a tiny zoom bump; both balls squish.',f:f=>{const s=shk(f,15,11,14);return{z:tr(f,[[0,1],[15,1],[17,1.06,'out'],[38,1,'io']]),sx:s[0],sy:s[1],r:s[2],usq:sq(f,15,.12),ksq:sq(f,15,.12),usa:f>=13&&f<40?'shout':'grit'};}},
+ truck:{n:'Parallax truck',dur:120,d:'Sideways slide. Room moves slower than the balls, table moves faster. Toggle Parallax off to compare.',f:f=>({z:1.3,x:tr(f,[[0,120],[120,240,'sine']]),y:370})},
+ whip:{n:'Whip pan',dur:90,d:'7-frame whip with speed lines. Fast switch to the other speaker.',f:f=>({z:1.6,x:tr(f,[[0,100],[30,100],[37,260,'io']]),y:380,blur:whipB(f,30,7)})},
+ seq:{n:'▶ Sequence',dur:270,d:'Wide → slow push → USA shouts (punch-in, shake, slight tilt) → whip to UK → pull back.',f:f=>{const s=shk(f,95,7,12);return{
+  z:tr(f,[[0,1],[30,1],[88,1.2,'sine'],[93,1.9,'back'],[150,1.9],[157,1.8,'io'],[210,1.8],[240,1,'io']]),
+  x:tr(f,[[0,180],[88,180],[93,98,'out'],[150,98],[157,262,'io'],[210,262],[240,180,'io']]),
+  y:tr(f,[[0,320],[30,320],[88,350,'sine'],[93,385,'out'],[210,385],[240,320,'io']]),
+  r:tr(f,[[0,0],[88,0],[93,-2,'out'],[150,-2],[157,1.5,'io'],[210,1.5],[240,0,'io']])+s[2],
+  sx:s[0],sy:s[1],blur:whipB(f,150,7),usa:f>=91&&f<150?'shout':'grit',usq:sq(f,91,.1)};}}};
+const BASE={x:180,y:320,z:1,r:0,sx:0,sy:0,blur:0};
+function drawTable(f){const o=Object.assign({},BASE,{usa:'grit',usq:0,ksq:0},MOVES[cur].f(f));
+ ctx.setTransform(1,0,0,1,0,0);ctx.fillStyle='#CFC3A8';ctx.fillRect(0,0,cv.width,cv.height);
+ camT(o,.55);blit(A.farT);
+ camT(o,1);shadow(95,458,60,8);shadow(265,458,60,8);
+ drawBall('USA',o.usa,95,468,BS,{yaw:.22,s:o.usq+.007*Math.sin(2*Math.PI*f/48)});
+ drawBall('UK','smile',265,468,BS,{yaw:-.22,s:o.ksq+.007*Math.sin(2*Math.PI*f/48+1.7)});
+ camT(o,1.15);blit(A.frontT);
+ overlays(o);$('ro').textContent=`Frame ${f+1} / ${MOVES[cur].dur} · 30 fps`;}
+// ---------- HALL scene (moving show, auto-framing camera) ----------
+const CAST=[
+ {n:'FRA',row:1,col:'#4D7CC9',x:[[0,-180],[105,-180],[165,230,'lin'],[245,230],[365,730,'lin']],m:()=>'smile'},
+ {n:'GER',row:1,col:'#333',x:[[0,900],[115,900],[180,430,'lin'],[245,430],[365,930,'lin']],m:f=>f>=216&&f<240?'grit':'flat'},
+ {n:'USA',row:0,col:'#B22234',x:[[0,-160],[52,300,'lin'],[214,300],[226,345,'out'],[245,345],[365,845,'lin']],m:f=>f>=216&&f<252?'shout':'grit',hit:214},
+ {n:'UK',row:0,col:'#012169',x:[[0,860],[50,860],[120,520,'lin'],[245,520],[365,1020,'lin']],m:()=>'smile'},
+ {n:'JPN',row:0,col:'#fff',x:[[0,-220],[190,-220],[214,160,'lin'],[226,140,'out'],[245,140],[365,640,'lin']],m:f=>f>=214&&f<236?'grit':'smile',hit:214}];
+CAST.forEach(c=>{c.sc=c.row?BS*.85:BS;c.gy=c.row?432:470;});
+const HDUR=400;let HS;
+function hallReset(){HS={cam:{x:300,z:1.4,vx:0,vz:0},st:CAST.map(()=>({ph:0,as:0,s:0,sv:0,yaw:0,x:0,lift:0,rot:0,ss:0}))};}
+function hallFrame(f){const dt=1/30,W=2*Math.PI*3.5,Zs=.35,cam=HS.cam;
+ const D=CAST.map(c=>({x:tr(f,c.x),v:(tr(f+1,c.x)-tr(Math.max(0,f-1),c.x))*30/(f>0?2:1)}));
+ const hw=180/cam.z;let mn=1e9,mx=-1e9,vs=0,n=0;
+ D.forEach((d,i)=>{const r=R*CAST[i].sc;if(Math.abs(d.x-cam.x)<hw+r+50){mn=Math.min(mn,d.x-r);mx=Math.max(mx,d.x+r);vs+=d.v;n++;}});
+ let tx=cam.x,tz=cam.z;if(n){tz=Math.max(.6,Math.min(1.45,360/(mx-mn+50)));tx=(mn+mx)/2+Math.max(-50,Math.min(50,vs/n*.35));}
+ const wx=2*Math.PI*.75,wz=2*Math.PI*.6;for(let k=0;k<2;k++){const h=dt/2;cam.vx+=(wx*wx*(tx-cam.x)-2*wx*cam.vx)*h;cam.x+=cam.vx*h;cam.vz+=(wz*wz*(tz-cam.z)-2*wz*cam.vz)*h;cam.z+=cam.vz*h;}
+ const s=shk(f,214,9,12),ctr=n?(mn+mx)/2:cam.x,o={x:cam.x,y:470-110/cam.z,z:cam.z,r:s[2],sx:s[0],sy:s[1],blur:0};
+ CAST.forEach((c,i)=>{const st=HS.st[i],d=D[i],sp=Math.abs(d.v),dir=Math.sign(d.v);
+  st.as+=(Math.min(1,sp/70)-st.as)*.25;const prev=Math.floor(st.ph);st.ph+=(2.2+sp/150)*dt*st.as;
+  if(Math.floor(st.ph)>prev&&st.as>.2)st.sv+=(.05+sp/6000)*W;
+  for(let k=0;k<4;k++){st.sv+=(-W*W*st.s-2*Zs*W*st.sv)*dt/4;st.s+=st.sv*dt/4;}
+  st.lift=(4+sp/45)*st.as*Math.abs(Math.sin(Math.PI*st.ph));
+  st.rot=(7-Math.min(5,sp/100))*st.as*Math.sin(Math.PI*st.ph)+dir*Math.min(14,sp/30)*st.as;
+  const ty=st.as>.3?dir*.45:(Math.abs(ctr-d.x)<12?0:Math.sign(ctr-d.x)*.22);st.yaw+=(ty-st.yaw)*.2;
+  st.x=d.x;st.ss=st.s+(c.hit?sq(f,c.hit,.14):0);});
+ // draw
+ ctx.setTransform(1,0,0,1,0,0);ctx.fillStyle='#CFC3A8';ctx.fillRect(0,0,cv.width,cv.height);
+ camT(o,.55);blit(A.farH);
+ camT(o,1);ctx.fillStyle='#8C2C38';ctx.fillRect(-900,405,2800,1000);ctx.fillStyle=INK;ctx.fillRect(-900,403.5,2800,3);ctx.fillStyle='#C9A227';ctx.fillRect(-900,414.5,2800,3);
+ CAST.forEach((c,i)=>{const st=HS.st[i];shadow(st.x,c.gy-2,60*c.sc/BS*(1-st.lift/60),8);});
+ [1,0].forEach(row=>CAST.forEach((c,i)=>{if(c.row!==row)return;const st=HS.st[i];drawBall(c.n,c.m(f),st.x,c.gy,c.sc,{yaw:st.yaw,lift:st.lift,rot:st.rot,s:st.ss});}));
+ camT(o,1.25);blit(A.frontH);
+ overlays(o);
+ // director's map
+ mctx.setTransform(.5,0,0,.5,170,90);mctx.fillStyle='#E6DCC6';mctx.fillRect(-340,-180,1660,1000);mctx.fillStyle='#C7A98A';mctx.fillRect(-340,300,1660,105);mctx.fillStyle='#B5707A';mctx.fillRect(-340,405,1660,415);
+ CAST.forEach((c,i)=>{const st=HS.st[i];mctx.beginPath();mctx.arc(st.x,c.gy-R*c.sc-st.lift,R*c.sc,0,2*Math.PI);mctx.fillStyle=c.col;mctx.fill();mctx.lineWidth=6;mctx.strokeStyle=INK;mctx.stroke();});
+ mctx.lineWidth=10;mctx.strokeStyle='#E24B4A';mctx.strokeRect(cam.x-180/cam.z,o.y-320/cam.z,360/cam.z,640/cam.z);
+ $('ro').textContent=`Frame ${f+1} / ${HDUR} · 30 fps · zoom ${cam.z.toFixed(2)}×`;}
+// ---------- UI + loop ----------
+let mode='table',cur='seq',fr=0,playing=true,ready=false;
+const MODES={table:'Table scene (fixed set)',hall:'▶ Moving show (follow cam)'},mb={},btns={};
+for(const k in MODES){const b=document.createElement('button');b.textContent=MODES[k];b.onclick=()=>setMode(k);$('modes').appendChild(b);mb[k]=b;}
+for(const k in MOVES){const b=document.createElement('button');b.textContent=MOVES[k].n;b.onclick=()=>pick(k);$('mv').appendChild(b);btns[k]=b;}
+const HDESC='13 s continuous shot in a long summit hall. Nobody tells the camera where to go: it frames whoever is on screen, widens when someone walks in, leads in the direction of travel, shakes on the bump and tracks the group march. France and Germany stand in a back row for depth.';
+function draw(){if(!ready)return;mode==='table'?drawTable(fr):hallFrame(fr);}
+function restart(){fr=0;playing=true;$('pp').textContent='⏸ Pause';if(mode==='hall')hallReset();draw();}
+function pick(k){cur=k;for(const j in btns)btns[j].classList.toggle('on',j===k);$('desc').textContent=MOVES[k].d;restart();}
+function setMode(m){mode=m;for(const j in mb)mb[j].classList.toggle('on',j===m);$('mv').classList.toggle('hide',m!=='table');$('mapw').classList.toggle('hide',m!=='hall');
+ if(m==='table')pick(cur);else{$('desc').textContent=HDESC;restart();}}
+$('rp').onclick=restart;$('pp').onclick=()=>{playing=!playing;$('pp').textContent=playing?'⏸ Pause':'▶ Play';};
+$('sz').onchange=()=>{if(mode==='table')drawTable(fr);};$('px').onchange=$('sz').onchange;
+let last=0,acc=0;
+function loop(ts){requestAnimationFrame(loop);if(!last){last=ts;return;}acc+=ts-last;last=ts;if(acc<1000/30)return;acc=Math.min(acc-1000/30,1000/30);
+ if(!playing||!ready)return;const dur=mode==='table'?MOVES[cur].dur:HDUR;fr++;
+ if(fr>=dur){if($('lp').checked){fr=0;if(mode==='hall')hallReset();}else{fr=dur-1;playing=false;return;}}draw();}
+// test hook: jump to a frame (used for checking)
+window.seek=(m,k,f)=>{playing=false;$('pp').textContent='▶ Play';if(m!==mode||(k&&k!==cur)){mode=m;if(k)cur=k;}
+ for(const j in mb)mb[j].classList.toggle('on',j===mode);$('mv').classList.toggle('hide',mode!=='table');$('mapw').classList.toggle('hide',mode!=='hall');
+ if(mode==='hall'){hallReset();for(let i=0;i<=f;i++){fr=i;hallFrame(i);}}else{fr=f;drawTable(f);}return 'ok';};
+(async()=>{await buildFlags();ctx.fillStyle='#CFC3A8';ctx.fillRect(0,0,cv.width,cv.height);ctx.fillStyle='#555';ctx.font='28px system-ui';ctx.textAlign='center';ctx.fillText('Loading…',360,640);
+ const [farT,frontT,farH,frontH]=await Promise.all([raster(room,-160,-120,680,900,1.6,true),raster(table,-150,395,660,450,3.5,false),raster(hall,-340,-180,1320,1000,1.3,true),raster(stanchions,-600,535,2220,90,3,false),buildSprites()]);
+ Object.assign(A,{farT,frontT,farH,frontH});ready=true;hallReset();setMode('table');requestAnimationFrame(loop);})();
+</script>
+</body></html>
