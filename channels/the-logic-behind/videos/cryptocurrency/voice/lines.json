@@ -1,0 +1,784 @@
+{
+  "lines": [
+    {
+      "id": "h-1",
+      "speaker": "sam",
+      "delivery": "bursting with pride",
+      "text": "Guess what. I'm rich. I own bitcoin."
+    },
+    {
+      "id": "h-2",
+      "speaker": "mia",
+      "delivery": "not even looking up",
+      "text": "Cool. Show me."
+    },
+    {
+      "id": "h-3",
+      "speaker": "sam",
+      "delivery": "beat, then a lot less sure",
+      "text": "I can't. It's... on the internet."
+    },
+    {
+      "id": "h-4",
+      "speaker": "host",
+      "delivery": "amused, to camera",
+      "text": "And honestly? Mia has a point."
+    },
+    {
+      "id": "h-5",
+      "speaker": "host",
+      "delivery": "genuinely curious",
+      "text": "How can something you can't even touch be worth thousands of dollars?"
+    },
+    {
+      "id": "h-6",
+      "speaker": "host",
+      "delivery": "storyteller, leaning in",
+      "text": "Funny thing is, people have done this before. Over a hundred years ago, on a tiny island."
+    },
+    {
+      "id": "h-7",
+      "speaker": "host",
+      "delivery": "leaning in",
+      "text": "One family there was rich because of a giant stone coin. Nobody alive had ever seen it."
+    },
+    {
+      "id": "h-8",
+      "speaker": "host",
+      "delivery": "beat before it, deadpan",
+      "text": "It was at the bottom of the sea."
+    },
+    {
+      "id": "h-9",
+      "speaker": "host",
+      "delivery": "amused",
+      "text": "And everyone agreed it still counted. So Sam's in good company."
+    },
+    {
+      "id": "c1-1",
+      "speaker": "host",
+      "delivery": "casual",
+      "text": "To get Sam's invisible money, let's go back to before money."
+    },
+    {
+      "id": "c1-2",
+      "speaker": "host",
+      "delivery": "setting the scene",
+      "text": "Picture a world with no money. You've got apples. You need shoes."
+    },
+    {
+      "id": "c1-3",
+      "speaker": "you",
+      "delivery": "hopeful customer voice",
+      "text": "Hi! One pair of shoes, please. I'll pay in apples."
+    },
+    {
+      "id": "c1-4",
+      "speaker": "shoemaker",
+      "delivery": "flat, unimpressed",
+      "text": "I don't need apples. I need a haircut."
+    },
+    {
+      "id": "c1-6",
+      "speaker": "host",
+      "delivery": "deadpan",
+      "text": "So now you're hunting for a barber who's really into apples."
+    },
+    {
+      "id": "c1-7",
+      "speaker": "host",
+      "delivery": "explaining, warm",
+      "text": "That's barter, and it wears everybody out fast."
+    },
+    {
+      "id": "c1-8",
+      "speaker": "host",
+      "delivery": "list rhythm, twist on the third",
+      "text": "So people picked one thing everyone would take. Shells. Peppercorns. Shiny metal."
+    },
+    {
+      "id": "c1-9",
+      "speaker": "host",
+      "delivery": "a mini-reveal",
+      "text": "The shells weren't special. What mattered was that everybody agreed to take them."
+    },
+    {
+      "id": "c1-10",
+      "speaker": "host",
+      "delivery": "storyteller",
+      "text": "Now, about that island. It's called Yap, and it's out in the Pacific."
+    },
+    {
+      "id": "c1-12",
+      "speaker": "host",
+      "delivery": "impressed",
+      "text": "Some stones were up to twelve feet wide. That's taller than your ceiling."
+    },
+    {
+      "id": "c1-13",
+      "speaker": "host",
+      "delivery": "impressed",
+      "text": "Carved on islands hundreds of miles away, so getting one home was an adventure."
+    },
+    {
+      "id": "c1-14",
+      "speaker": "host",
+      "delivery": "wry",
+      "text": "Which is a big part of why they were precious."
+    },
+    {
+      "id": "c1-15",
+      "speaker": "host",
+      "delivery": "building",
+      "text": "The big ones were too heavy to move. So when one was sold..."
+    },
+    {
+      "id": "c1-16",
+      "speaker": "host",
+      "delivery": "payoff of the build",
+      "text": "...it just stayed put. No receipt. No paperwork. The whole island just remembered."
+    },
+    {
+      "id": "c1-17",
+      "speaker": "host",
+      "delivery": "callback, fond",
+      "text": "Including the one at the bottom of the sea. Still counted. Still a fortune."
+    },
+    {
+      "id": "c1-18",
+      "speaker": "host",
+      "delivery": "clear, the takeaway",
+      "text": "So money doesn't have to be something you hold. It can be something everyone remembers."
+    },
+    {
+      "id": "c2-1",
+      "speaker": "host",
+      "delivery": "casual, to the viewer",
+      "text": "Sounds like an island thing, right? So where's your money right now?"
+    },
+    {
+      "id": "c2-2",
+      "speaker": "host",
+      "delivery": "gently teasing",
+      "text": "If you said 'in my wallet'... I have news."
+    },
+    {
+      "id": "c2-3",
+      "speaker": "host",
+      "delivery": "matter-of-fact",
+      "text": "In the UK, for example, notes and coins are only about 3% of all money."
+    },
+    {
+      "id": "c2-4",
+      "speaker": "host",
+      "delivery": "beat, deadpan",
+      "text": "The rest? Numbers. In bank computers. That's it."
+    },
+    {
+      "id": "c2-6",
+      "speaker": "host",
+      "delivery": "callback",
+      "text": "So your bank is basically a giant notebook of who owns what."
+    },
+    {
+      "id": "c2-8",
+      "speaker": "host",
+      "delivery": "beat before 'as long as'",
+      "text": "And that works fine... as long as you trust whoever keeps the notebook."
+    },
+    {
+      "id": "c2-10",
+      "speaker": "host",
+      "delivery": "serious, not scary",
+      "text": "In 2008, big banks got into serious trouble. Some governments had to rescue them."
+    },
+    {
+      "id": "c2-11",
+      "speaker": "host",
+      "delivery": "intrigued",
+      "text": "That same year, someone called Satoshi Nakamoto posted a nine-page paper online."
+    },
+    {
+      "id": "c2-12",
+      "speaker": "host",
+      "delivery": "playful mystery, beat before 'Still.'",
+      "text": "And who's Satoshi? Nobody knows for sure. Still."
+    },
+    {
+      "id": "c2-13",
+      "speaker": "host",
+      "delivery": "clear",
+      "text": "The idea: money you send straight to anyone online, with no bank in the middle."
+    },
+    {
+      "id": "c2-15",
+      "speaker": "host",
+      "delivery": "setting up a problem",
+      "text": "Which runs straight into a problem. Digital stuff can be copied."
+    },
+    {
+      "id": "c2-17",
+      "speaker": "host",
+      "delivery": "building, amused",
+      "text": "Sam would love that. Buy candy. Copy the coin. Buy more candy."
+    },
+    {
+      "id": "c2-18",
+      "speaker": "host",
+      "delivery": "punchline lands lightly",
+      "text": "That's called double spending, and it's why digital money is tricky."
+    },
+    {
+      "id": "c2-19",
+      "speaker": "host",
+      "delivery": "puzzle to the viewer",
+      "text": "Banks stop that by checking their notebook. No bank? Then who checks?"
+    },
+    {
+      "id": "c2-20",
+      "speaker": "host",
+      "delivery": "beat, then the reveal",
+      "text": "Satoshi's answer: everybody."
+    },
+    {
+      "id": "c3-1",
+      "speaker": "host",
+      "delivery": "curious, a puzzle",
+      "text": "Everybody? Okay, but how do strangers keep one honest notebook?"
+    },
+    {
+      "id": "c3-2",
+      "speaker": "host",
+      "delivery": "playful",
+      "text": "Let's try it in Sam's class. They have a snack fund."
+    },
+    {
+      "id": "c3-3",
+      "speaker": "host",
+      "delivery": "explaining",
+      "text": "No treasurer. Every kid keeps their own copy of the money notebook."
+    },
+    {
+      "id": "c3-4",
+      "speaker": "host",
+      "delivery": "narrating",
+      "text": "Mia pays Sam two coins. She says it out loud. Everyone writes it down."
+    },
+    {
+      "id": "c3-5",
+      "speaker": "host",
+      "delivery": "ominous, comic",
+      "text": "Simple. Until Sam has an idea."
+    },
+    {
+      "id": "c3-6",
+      "speaker": "sam",
+      "delivery": "smug",
+      "text": "I'm writing down that I have a hundred coins."
+    },
+    {
+      "id": "c3-7",
+      "speaker": "mia",
+      "delivery": "suspicious",
+      "text": "From who?"
+    },
+    {
+      "id": "c3-8",
+      "speaker": "sam",
+      "delivery": "beat, then far too confident",
+      "text": "From... the universe."
+    },
+    {
+      "id": "c3-9",
+      "speaker": "host",
+      "delivery": "amused, then clear",
+      "text": "Nobody has to argue. Every kid just checks the rules."
+    },
+    {
+      "id": "c3-10",
+      "speaker": "host",
+      "delivery": "explaining",
+      "text": "Every coin needs a real history, and every move needs its owner's signature."
+    },
+    {
+      "id": "c3-11",
+      "speaker": "host",
+      "delivery": "satisfied",
+      "text": "Sam's coins came from nowhere. So every single notebook says no."
+    },
+    {
+      "id": "c3-12",
+      "speaker": "host",
+      "delivery": "clear",
+      "text": "No boss, no treasurer, everybody checking everything. That's what decentralized means."
+    },
+    {
+      "id": "c3-13",
+      "speaker": "host",
+      "delivery": "explaining",
+      "text": "Bitcoin does this with computers worldwide. Each keeps a copy. Each one checks."
+    },
+    {
+      "id": "c3-14",
+      "speaker": "host",
+      "delivery": "explaining",
+      "text": "Payments get bundled into pages. Bitcoin calls them blocks."
+    },
+    {
+      "id": "c3-15",
+      "speaker": "host",
+      "delivery": "this is the clever bit",
+      "text": "And each page carries a fingerprint of the page before it."
+    },
+    {
+      "id": "c3-16",
+      "speaker": "host",
+      "delivery": "explaining",
+      "text": "A short code made from everything on it."
+    },
+    {
+      "id": "c3-17",
+      "speaker": "host",
+      "delivery": "building",
+      "text": "So if Sam sneaks back and changes one old page, its fingerprint changes."
+    },
+    {
+      "id": "c3-18",
+      "speaker": "host",
+      "delivery": "building, faster",
+      "text": "Then the next page stops matching. And the next. Busted."
+    },
+    {
+      "id": "c3-19",
+      "speaker": "host",
+      "delivery": "dry",
+      "text": "That's a blockchain: pages chained together, so nobody can quietly swap one out."
+    },
+    {
+      "id": "c3-20",
+      "speaker": "host",
+      "delivery": "myth-bust, conspiratorial",
+      "text": "Oh, and crypto wallets? There are no coins in them."
+    },
+    {
+      "id": "c3-21",
+      "speaker": "host",
+      "delivery": "explaining",
+      "text": "The coins live in the shared notebook. Your wallet holds the key that signs for them."
+    },
+    {
+      "id": "c3-23",
+      "speaker": "host",
+      "delivery": "light",
+      "text": "And anyone can read the notebook. Every payment, ever. Just codes, no names."
+    },
+    {
+      "id": "c3-24",
+      "speaker": "host",
+      "delivery": "beat before '...ish'",
+      "text": "So it's private... ish."
+    },
+    {
+      "id": "c3-25",
+      "speaker": "host",
+      "delivery": "clear",
+      "text": "If someone links a code to you, they can trace its whole history."
+    },
+    {
+      "id": "c3-26",
+      "speaker": "host",
+      "delivery": "punchline",
+      "text": "Less invisibility cloak. More mask in your own neighborhood."
+    },
+    {
+      "id": "c4-1",
+      "speaker": "host",
+      "delivery": "puzzled",
+      "text": "Okay, but if everybody has a copy, who gets to write the next page?"
+    },
+    {
+      "id": "c4-2",
+      "speaker": "host",
+      "delivery": "energetic",
+      "text": "Bitcoin turns it into a race. A ridiculous guessing game."
+    },
+    {
+      "id": "c4-3",
+      "speaker": "host",
+      "delivery": "explaining",
+      "text": "Computers hunt for a winning number. No shortcut, just guessing."
+    },
+    {
+      "id": "c4-4",
+      "speaker": "host",
+      "delivery": "rhythm, speeding up",
+      "text": "And guess. And guess. Over and over, absurdly fast."
+    },
+    {
+      "id": "c4-5",
+      "speaker": "host",
+      "delivery": "excited",
+      "text": "Whoever finds one first adds the page, and earns new bitcoins plus sending fees."
+    },
+    {
+      "id": "c4-6",
+      "speaker": "host",
+      "delivery": "wry",
+      "text": "That's mining. Satoshi compared it to digging for gold, except the shovel is electricity."
+    },
+    {
+      "id": "c4-7",
+      "speaker": "host",
+      "delivery": "steady",
+      "text": "A new page lands about every ten minutes. If miners speed up, the puzzle gets harder."
+    },
+    {
+      "id": "c4-12",
+      "speaker": "host",
+      "delivery": "mock-dramatic",
+      "text": "Naturally, Sam has a new plan. Go back and rewrite an old page."
+    },
+    {
+      "id": "c4-13",
+      "speaker": "host",
+      "delivery": "explaining",
+      "text": "He'd have to redo the guessing for that page, and every page after. Faster than everyone."
+    },
+    {
+      "id": "c4-15",
+      "speaker": "host",
+      "delivery": "firm",
+      "text": "To pull that off reliably, he'd need more computer power than all the honest miners combined."
+    },
+    {
+      "id": "c4-16",
+      "speaker": "host",
+      "delivery": "clear",
+      "text": "And even then, he couldn't take your coins. At most, he could try to undo his own recent payment."
+    },
+    {
+      "id": "c4-17",
+      "speaker": "host",
+      "delivery": "dry, to Sam",
+      "text": "Sam, buddy. With that much power, playing fair would probably pay you more."
+    },
+    {
+      "id": "c4-18",
+      "speaker": "host",
+      "delivery": "callback",
+      "text": "Being hard to get is something Bitcoin shares with Yap's stones."
+    },
+    {
+      "id": "c4-19",
+      "speaker": "host",
+      "delivery": "firm, a key fact",
+      "text": "The rules say there will never be more than 21 million bitcoins."
+    },
+    {
+      "id": "c4-20",
+      "speaker": "host",
+      "delivery": "explaining",
+      "text": "The new bitcoins started at 50 a page. About every four years, it's cut in half."
+    },
+    {
+      "id": "c4-21",
+      "speaker": "host",
+      "delivery": "steady",
+      "text": "It's called the halving. The last bitcoin should arrive around the year 2140."
+    },
+    {
+      "id": "c4-22",
+      "speaker": "host",
+      "delivery": "beat, deadpan",
+      "text": "So. Not a problem for this week."
+    },
+    {
+      "id": "c5-1",
+      "speaker": "host",
+      "delivery": "the viewer's skeptical question",
+      "text": "So now you know how it works. But why would anyone pay real money for it?"
+    },
+    {
+      "id": "c5-2",
+      "speaker": "host",
+      "delivery": "callback",
+      "text": "Same reason the underwater stone worked. People agree it's valuable."
+    },
+    {
+      "id": "c5-3",
+      "speaker": "host",
+      "delivery": "list rhythm",
+      "text": "And they've got reasons. Nobody can just decide to print more. It's very hard to fake."
+    },
+    {
+      "id": "c5-4",
+      "speaker": "host",
+      "delivery": "list rhythm",
+      "text": "And it crosses the world, no bank required."
+    },
+    {
+      "id": "c5-5",
+      "speaker": "host",
+      "delivery": "misdirection",
+      "text": "It's a bit like gold. Gold isn't valuable because it's shiny."
+    },
+    {
+      "id": "c5-6",
+      "speaker": "host",
+      "delivery": "beat, conceding",
+      "text": "Okay, partly because it's shiny. But also because it's rare, and it lasts."
+    },
+    {
+      "id": "c5-7",
+      "speaker": "host",
+      "delivery": "storyteller",
+      "text": "But it didn't start out valuable. In 2010, bitcoins were worth almost nothing."
+    },
+    {
+      "id": "c5-8",
+      "speaker": "host",
+      "delivery": "storyteller",
+      "text": "A man in Florida posted an offer. 10,000 bitcoins for two large pizzas."
+    },
+    {
+      "id": "c5-9",
+      "speaker": "host",
+      "delivery": "cheerful",
+      "text": "Someone took the deal. Everyone was happy."
+    },
+    {
+      "id": "c5-11",
+      "speaker": "host",
+      "delivery": "beat after 'many millions', then sympathetic",
+      "text": "Years later? Many millions. For two pizzas. I really hope they were good pizzas."
+    },
+    {
+      "id": "c5-12",
+      "speaker": "host",
+      "delivery": "curious",
+      "text": "And that brings us to Sam's favorite hobby: checking the price."
+    },
+    {
+      "id": "c5-12b",
+      "speaker": "host",
+      "delivery": "rhythm, each one a little sadder",
+      "text": "At breakfast, Sam's rich. By lunch, a bit less rich. By dinner, he's not talking about it."
+    },
+    {
+      "id": "c5-13",
+      "speaker": "host",
+      "delivery": "playful",
+      "text": "A price is just what buyers and sellers agree on. Picture a lemonade stand."
+    },
+    {
+      "id": "c5-14",
+      "speaker": "host",
+      "delivery": "rhythm, sunny then gloomy",
+      "text": "Hottest day of the year? Everyone wants lemonade. Price goes up. It rains? Price goes down."
+    },
+    {
+      "id": "c5-15",
+      "speaker": "host",
+      "delivery": "explaining",
+      "text": "Bitcoin's supply follows fixed rules. So the price moves when buyers rush in, or sellers rush out."
+    },
+    {
+      "id": "c5-17",
+      "speaker": "host",
+      "delivery": "explaining",
+      "text": "Plus, next to the world's big money markets, it's still small. Easy to push around."
+    },
+    {
+      "id": "c6-1",
+      "speaker": "host",
+      "delivery": "bright, then disbelieving",
+      "text": "And Bitcoin's not alone anymore. There are thousands of other cryptocurrencies."
+    },
+    {
+      "id": "c6-2",
+      "speaker": "host",
+      "delivery": "explaining",
+      "text": "Bitcoin's often called digital gold. It's mostly for holding and sending."
+    },
+    {
+      "id": "c6-3",
+      "speaker": "host",
+      "delivery": "explaining",
+      "text": "Ethereum, launched in 2015, went bigger. Its notebook can run little programs."
+    },
+    {
+      "id": "c6-4",
+      "speaker": "host",
+      "delivery": "playful",
+      "text": "They're called smart contracts. Think vending machine. Coins in, snack out."
+    },
+    {
+      "id": "c6-7",
+      "speaker": "host",
+      "delivery": "explaining",
+      "text": "Then there are stablecoins. Most are designed to stay worth about one US dollar."
+    },
+    {
+      "id": "c6-8",
+      "speaker": "host",
+      "delivery": "explaining",
+      "text": "Many come from a company that promises you can swap each coin back for a dollar."
+    },
+    {
+      "id": "c6-9",
+      "speaker": "host",
+      "delivery": "callback, beat before 'yep'",
+      "text": "So it only works if its reserves, cash plus other investments, cover that. Hello again, notebook keeper."
+    },
+    {
+      "id": "c6-12",
+      "speaker": "host",
+      "delivery": "honest, a little serious",
+      "text": "Now, the fine print."
+    },
+    {
+      "id": "c6-13",
+      "speaker": "host",
+      "delivery": "calm, clear",
+      "text": "One. There's no 'forgot password' button. Sam wrote his key on a sticky note. Then lost the sticky note."
+    },
+    {
+      "id": "c6-13b",
+      "speaker": "host",
+      "delivery": "calm, clear",
+      "text": "With no backup copy, those coins are stuck for good."
+    },
+    {
+      "id": "c6-14",
+      "speaker": "host",
+      "delivery": "callback, gentle",
+      "text": "It's the sea stone again. Except this time, nobody can ever trade it."
+    },
+    {
+      "id": "c6-15",
+      "speaker": "host",
+      "delivery": "calm, clear",
+      "text": "Two. Once a payment's confirmed, there's no undo button."
+    },
+    {
+      "id": "c6-15b",
+      "speaker": "host",
+      "delivery": "dry",
+      "text": "Only the person who got the coins can send them back. Scammers, oddly, don't."
+    },
+    {
+      "id": "c6-16",
+      "speaker": "host",
+      "delivery": "calm, clear",
+      "text": "Three. The blockchain is very hard to cheat. Some apps and websites around it got hacked."
+    },
+    {
+      "id": "c6-17",
+      "speaker": "host",
+      "delivery": "callback",
+      "text": "Four. The price swings. Ask Sam at dinnertime."
+    },
+    {
+      "id": "c6-18",
+      "speaker": "host",
+      "delivery": "calm, factual",
+      "text": "Five. Bitcoin mining uses a lot of electricity."
+    },
+    {
+      "id": "c6-19",
+      "speaker": "host",
+      "delivery": "factual",
+      "text": "One US estimate put its 2023 use near Greece's. Maybe Australia's."
+    },
+    {
+      "id": "c6-20",
+      "speaker": "host",
+      "delivery": "fair",
+      "text": "Not every coin mines, though. Ethereum quit in 2022, cutting its energy use an estimated 99.95%."
+    },
+    {
+      "id": "c6-21",
+      "speaker": "host",
+      "delivery": "friendly, neutral",
+      "text": "Good or bad? Not my job today. And this isn't buying advice, either way."
+    },
+    {
+      "id": "r-1",
+      "speaker": "host",
+      "delivery": "brisk",
+      "text": "So, the whole thing in three lines."
+    },
+    {
+      "id": "r-2",
+      "speaker": "host",
+      "delivery": "clear",
+      "text": "One. Money is a shared memory. Shells, stones or bank computers."
+    },
+    {
+      "id": "r-3",
+      "speaker": "host",
+      "delivery": "clear",
+      "text": "Two. Bitcoin keeps that memory in a notebook everyone checks, locked by math and hard work."
+    },
+    {
+      "id": "r-4",
+      "speaker": "host",
+      "delivery": "clear",
+      "text": "Three. Its value comes from limited supply and people's trust. And trust can rise or fall."
+    },
+    {
+      "id": "r-5",
+      "speaker": "host",
+      "delivery": "callback, dry",
+      "text": "No apple-loving barber required."
+    },
+    {
+      "id": "p-1",
+      "speaker": "host",
+      "delivery": "quiet, callback",
+      "text": "And that stone at the bottom of the sea?"
+    },
+    {
+      "id": "p-2",
+      "speaker": "host",
+      "delivery": "warm",
+      "text": "Nobody could touch it. Still a fortune, because everyone remembered."
+    },
+    {
+      "id": "p-3",
+      "speaker": "host",
+      "delivery": "the click moment",
+      "text": "Bitcoin is that same idea again. This time, computers remember."
+    },
+    {
+      "id": "p-4",
+      "speaker": "host",
+      "delivery": "slow, satisfying",
+      "text": "A coin you can't touch, kept in a memory that's very hard to erase."
+    },
+    {
+      "id": "p-5",
+      "speaker": "host",
+      "delivery": "thoughtful, open",
+      "text": "Is it worth thousands? Only as long as people keep agreeing that it is."
+    },
+    {
+      "id": "p-5b",
+      "speaker": "mia",
+      "delivery": "flat, thinking it over",
+      "text": "So your money is basically an underwater rock."
+    },
+    {
+      "id": "p-5c",
+      "speaker": "sam",
+      "delivery": "beat, then dignified",
+      "text": "...A very well-organized underwater rock."
+    },
+    {
+      "id": "p-6",
+      "speaker": "host",
+      "delivery": "friendly sign-off",
+      "text": "That's the logic behind it. See you, neighbor."
+    }
+  ]
+}

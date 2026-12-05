@@ -1,0 +1,21 @@
+{
+  "_note": "Owner-approved takes for this video, read by voice/synth.py: each line listed here is always generated from this seed, so a full re-voice reproduces the approved audio. Add a line here when a re-take is approved.",
+  "lines": {
+    "c3-26": {
+      "seed": 650002,
+      "why": "re-take: first takes said 'masks' (owner approved 2026-12-04)"
+    },
+    "c4-20": {
+      "seed": 800001,
+      "why": "original take is right; Whisper hears 'bitcoins started' as 'Bitcoin started' on every take (owner approved 2026-12-04)"
+    },
+    "c5-5": {
+      "seed": 870006,
+      "why": "re-take: first takes said 'Gold is invaluable' (owner approved 2026-12-04)"
+    },
+    "c6-3": {
+      "seed": 1010005,
+      "why": "re-take: first takes said 'Herium' (owner approved 2026-12-04)"
+    }
+  }
+}

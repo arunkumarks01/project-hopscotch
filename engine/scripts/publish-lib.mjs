@@ -1,11 +1,12 @@
 // Shared logic for the publish pack: derive everything we can from the script, channel and renders,
 // assemble the per-platform text, and run the publish checks.
+import {spawnSync} from 'node:child_process';
 import {existsSync, mkdirSync, readFileSync, renameSync, statSync, writeFileSync} from 'node:fs';
 import {join} from 'node:path';
 import {ENGINE, loadChannel} from './channel.mjs';
 
 // Platform limits as of writing — verify before relying on them (platforms change these).
-export const LIMITS = {ytTitle: 100, ytTitleDisplay: 70, ytDescription: 5000, ytTags: 500, ytHashtags: 15, igCaption: 2200, igHashtags: 30, shortsSeconds: 60};
+export const LIMITS = {ytTitle: 100, ytTitleDisplay: 70, ytDescription: 5000, ytTags: 500, ytHashtags: 15, igCaption: 2200, igHashtags: 30, shortsSeconds: 180}; // YouTube Shorts and Instagram Reels allow up to 3 min (2024-25)
 
 export const readJson = (p, fallback = null) => (existsSync(p) ? JSON.parse(readFileSync(p, 'utf8')) : fallback);
 const tag = (h) => (h.startsWith('#') ? h : `#${h.replace(/\s+/g, '')}`);
@@ -20,10 +21,11 @@ export function derive(t) {
   const pub = readJson(join(t.dir, 'publish.json'), {});
   const script = readJson(t.script, {claims: [], lines: []});
   const spec = readJson(join(t.dir, '.resolved', 'spec.json'));
-  const lib = readJson(join(ENGINE, 'public', ch.audio?.library ?? 'audio-lib/library.json'), {});
+  // A channel with audio.epidemic === false (e.g. Flex Wars: no licence) never gets the Epidemic library's credit.
+  const lib = ch.audio?.epidemic === false ? {} : readJson(join(ENGINE, 'public', ch.audio?.library ?? 'audio-lib/library.json'), {});
 
   // Sources: only claims actually spoken in the video.
-  const usedIds = uniq(script.lines.flatMap((l) => l.claims ?? []));
+  const usedIds = uniq([...script.lines.flatMap((l) => l.claims ?? []), ...(script.endCardClaims ?? [])]);
   const sources = usedIds.flatMap((id) => (script.claims.find((c) => c.id === id)?.sources ?? []).map((s) => ({claim: id, title: s.title, publisher: s.publisher, url: s.url, type: s.type})));
 
   // Audio credits (music track used, sound effects library).
@@ -31,6 +33,7 @@ export function derive(t) {
   const credits = [];
   if (track && lib.musicCredits?.[track]) credits.push(`Music: ${lib.musicCredits[track]}`);
   if (lib.credit) credits.push(lib.credit.replace(/^Music and sound effects: /, 'Sound: '));
+  if (ch.audio?.credit) credits.push(ch.audio.credit);
 
   const publish = {...ch.publish, ...pub.channelOverrides};
   const ytHashtags = uniqTags([...(ch.publish?.defaultHashtags ?? []), ...(pub.youtube?.hashtags ?? [])].map(tag));
@@ -51,15 +54,15 @@ export function derive(t) {
   const fbCaption = [pub.facebook?.caption?.trim() || pub.instagram?.caption?.trim() || '(write facebook.caption in publish.json)', ytHashtags.slice(0, 3).join(' ')].filter(Boolean).join('\n\n');
 
   const out = join(ENGINE, 'out', t.channel);
-  const renders = {
-    '16x9': existsSync(join(out, `${t.video}-16x9.mp4`)) ? join(out, `${t.video}-16x9.mp4`) : null,
-    '9x16': existsSync(join(out, `${t.video}-9x16.mp4`)) ? join(out, `${t.video}-9x16.mp4`) : null,
-  };
+  // publish.json "renders" ({"9x16": "out/..."}, relative to the project root) overrides the engine's default paths.
+  const pick = (k, def) => { const o = pub.renders?.[k] && join(ENGINE, '..', pub.renders[k]); const p = o || def; return existsSync(p) ? p : null; };
+  const renders = {'16x9': pick('16x9', join(out, `${t.video}-16x9.mp4`)), '9x16': pick('9x16', join(out, `${t.video}-9x16.mp4`))};
+  const probe = (f) => { const r = f && spawnSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f], {encoding: 'utf8'}); return r && r.status === 0 ? +r.stdout.trim() || null : null; };
 
   return {
     channel: ch,
     pub,
-    duration: spec?.audio?.total ?? null,
+    duration: spec?.audio?.total ?? probe(renders['9x16'] || renders['16x9']),
     sources,
     credits,
     ytHashtags,
@@ -227,7 +230,7 @@ ${d.sources.map((s) => `- ${s.publisher}: [${s.title}](${s.url}) _(${s.type})_`)
 ${d.credits.map((c) => `- ${c}`).join('\n') || '_none_'}
 
 ## Manual checklist
-${MANUAL_CHECKLIST.map(([k, label]) => `- ${box((pub.checklist ?? {})[k])} ${label}`).join('\n')}
+${MANUAL_CHECKLIST.filter(([k]) => !(k === 'epidemicChannelsLinked' && ch.audio?.epidemic === false)).map(([k, label]) => `- ${box((pub.checklist ?? {})[k])} ${label}`).join('\n')}
 
 (Tick items by setting them to true under \`checklist\` in publish.json.)
 

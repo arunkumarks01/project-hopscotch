@@ -34,14 +34,16 @@
     }
   },
   "voice": {
-    "config": "voice/host_voice.json"
+    "config": "voice/voices.json"
   },
   "audio": {
     "library": "audio-lib/library.json",
     "defaultMusic": "main"
   },
   "content": {
-    "tone": "Friendly neighbour explaining something over the fence. Curious, never preachy. Simple enough for a 10-year-old, never dumbed down. Get the facts right."
+    "tone": "The Funny Neighborhood Friend: a witty, well-read friend explaining things while hanging out with you. Entertaining first, educational along the way. Observational humor, playful sarcasm, callbacks, discoveries not lessons. Simple enough for a 10-year-old, never talking down. Never trades a fact for a joke. Full rules: content-rules.md.",
+    "narrator": "The Funny Neighborhood Friend",
+    "visualDirection": "VISUAL-DIRECTION.md"
   },
   "publish": {
     "aiDisclosure": true,

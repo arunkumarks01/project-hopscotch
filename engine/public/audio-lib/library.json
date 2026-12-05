@@ -7,7 +7,8 @@
   "sfx": {
     "whoosh": [
       "epidemic/sfx/whoosh-1.wav",
-      "epidemic/sfx/whoosh-2.wav"
+      "epidemic/sfx/whoosh-2.wav",
+      "epidemic/sfx/whoosh-fast-1.wav"
     ],
     "whoosh-soft": [
       "epidemic/sfx/whoosh-soft-1.wav"
@@ -29,11 +30,33 @@
     ],
     "ding": [
       "epidemic/sfx/ding-1.wav"
+    ],
+    "pop-lid": [
+      "epidemic/sfx/pop-lid-1.wav"
+    ],
+    "boing": [
+      "epidemic/sfx/boing-1.wav"
+    ],
+    "twinkle": [
+      "epidemic/sfx/twinkle-1.wav"
+    ],
+    "gull": [
+      "epidemic/sfx/gull-1.wav"
+    ],
+    "underwater": [
+      "epidemic/sfx/underwater-1.wav"
+    ],
+    "crab": [
+      "epidemic/sfx/crab-1.wav"
     ]
   },
   "musicCredits": {
     "main": "Backwards Walk by Stationary Sign",
     "sparse": "Backwards Walk (instruments stem) by Stationary Sign"
   },
-  "credit": "Music and sound effects: Epidemic Sound"
+  "credit": "Music and sound effects: Epidemic Sound",
+  "ambience": {
+    "classroom": "epidemic/amb/amb-classroom-1.mp3",
+    "sea": "epidemic/amb/amb-sea-1.mp3"
+  }
 }

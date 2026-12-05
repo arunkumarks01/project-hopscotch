@@ -1,7 +1,7 @@
 import React from 'react';
 import {palette, shade} from '../brand/palette';
 
-export type OutfitName = 'suit' | 'hoodie' | 'tshirt' | 'labcoat' | 'sweater';
+export type OutfitName = 'suit' | 'hoodie' | 'tshirt' | 'labcoat' | 'sweater' | 'apron' | 'barber';
 
 type Box = {cx: number; l: number; r: number; top: number; bottom: number};
 
@@ -23,6 +23,9 @@ const hoodieColor = palette.insightTeal;
 const teeColor = palette.signalCoral;
 const coatColor = palette.snow;
 const sweaterColor = palette.logicAmber;
+const shirtColor = '#EFE4CC'; // undyed linen shirt (story characters)
+const leather = '#8A5A36';
+const smockColor = '#F3EEE4';
 
 export const OUTFITS: Record<OutfitName, Outfit> = {
   suit: {
@@ -103,6 +106,45 @@ export const OUTFITS: Record<OutfitName, Outfit> = {
         <path d={`M ${cx - 26} ${top - 2} L ${cx - 4} ${top + 14} L ${cx - 30} ${top + 24} Z`} fill={palette.snow} />
         <path d={`M ${cx + 26} ${top - 2} L ${cx + 4} ${top + 14} L ${cx + 30} ${top + 24} Z`} fill={palette.snow} />
         <rect x={l} y={bottom - 24} width={r - l} height={24} rx={10} fill={shade(sweaterColor, -0.15)} />
+      </g>
+    ),
+  },
+  // Craftsperson (e.g. a shoemaker): rolled-sleeve linen shirt under a leather work apron with a tool pocket.
+  apron: {
+    torso: shirtColor,
+    sleeve: shade(shirtColor, SLEEVE_SHADE),
+    longSleeve: false,
+    pants: shade(palette.slate, -0.25),
+    shoes: shade(leather, -0.35),
+    detail: ({cx, l, r, top, bottom}) => (
+      <g>
+        <path d={`M ${cx - 30} ${top + 1} Q ${cx} ${top + 30} ${cx + 30} ${top + 1}`} stroke={shade(shirtColor, -0.2)} strokeWidth={8} fill="none" strokeLinecap="round" />
+        <path d={`M ${cx - 44} ${top + 2} L ${cx - 38} ${top + 62} M ${cx + 44} ${top + 2} L ${cx + 38} ${top + 62}`} stroke={shade(leather, -0.3)} strokeWidth={7} strokeLinecap="round" />
+        <path d={`M ${cx - 42} ${top + 58} L ${cx + 42} ${top + 58} L ${r - 6} ${bottom + 34} Q ${cx} ${bottom + 44} ${l + 6} ${bottom + 34} Z`} fill={leather} />
+        <path d={`M ${cx - 42} ${top + 58} L ${cx + 42} ${top + 58}`} stroke={shade(leather, -0.3)} strokeWidth={5} />
+        <rect x={cx - 34} y={top + 120} width={68} height={46} rx={6} fill={shade(leather, -0.14)} />
+        <rect x={cx - 18} y={top + 92} width={8} height={40} rx={3} fill={'#C9A26B'} />
+        <rect x={cx + 6} y={top + 100} width={6} height={30} rx={3} fill={palette.slate} />
+        <path d={`M ${cx - 36} ${top + 116} L ${cx + 36} ${top + 116}`} stroke={shade(leather, 0.25)} strokeWidth={3} strokeDasharray="6 6" />
+      </g>
+    ),
+  },
+  // Barber: white smock with a side-buttoned collar and a red-and-white striped hem (echoes the pole).
+  barber: {
+    torso: smockColor,
+    sleeve: shade(smockColor, SLEEVE_SHADE),
+    longSleeve: false,
+    pants: shade(palette.inkNavy, 0.25),
+    shoes: palette.deepInk,
+    detail: ({cx, l, r, top, bottom}) => (
+      <g>
+        <rect x={cx - 34} y={top - 2} width={68} height={20} rx={8} fill={shade(smockColor, -0.1)} />
+        {[0, 1, 2].map((i) => <circle key={i} cx={cx + 28} cy={top + 46 + i * 34} r={5} fill={shade(smockColor, -0.35)} />)}
+        <line x1={cx + 18} y1={top + 18} x2={cx + 18} y2={bottom - 30} stroke={shade(smockColor, -0.14)} strokeWidth={3} />
+        <rect x={l + 22} y={top + 64} width={36} height={30} rx={4} fill={shade(smockColor, -0.06)} />
+        <rect x={l + 28} y={top + 52} width={7} height={26} rx={2} fill={palette.inkNavy} />
+        <rect x={l} y={bottom - 30} width={r - l} height={30} fill={palette.signalCoral} />
+        {Array.from({length: 8}, (_, i) => <path key={i} d={`M ${l + i * ((r - l) / 7) - 6} ${bottom} L ${l + i * ((r - l) / 7) + 6} ${bottom} L ${l + i * ((r - l) / 7) + 18} ${bottom - 30} L ${l + i * ((r - l) / 7) + 6} ${bottom - 30} Z`} fill={smockColor} />)}
       </g>
     ),
   },

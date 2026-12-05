@@ -1,0 +1,9350 @@
+{
+  "lines": {
+    "h-1": {
+      "duration": 3.12,
+      "text": "Guess what. I'm rich. I own bitcoin.",
+      "words": [
+        {
+          "word": "Guess",
+          "start": 0.0,
+          "end": 0.42
+        },
+        {
+          "word": "what",
+          "start": 0.42,
+          "end": 0.74
+        },
+        {
+          "word": "I'm",
+          "start": 1.18,
+          "end": 1.32
+        },
+        {
+          "word": "rich",
+          "start": 1.32,
+          "end": 1.52
+        },
+        {
+          "word": "I",
+          "start": 1.98,
+          "end": 2.12
+        },
+        {
+          "word": "own",
+          "start": 2.12,
+          "end": 2.34
+        },
+        {
+          "word": "bitcoin",
+          "start": 2.34,
+          "end": 2.66
+        }
+      ]
+    },
+    "h-2": {
+      "duration": 1.76,
+      "text": "Cool. Show me.",
+      "words": [
+        {
+          "word": "Cool",
+          "start": 0.0,
+          "end": 0.72
+        },
+        {
+          "word": "Show",
+          "start": 1.3,
+          "end": 1.4
+        },
+        {
+          "word": "me",
+          "start": 1.4,
+          "end": 1.6
+        }
+      ]
+    },
+    "h-3": {
+      "duration": 1.84,
+      "text": "I can't. It's... on the internet.",
+      "words": [
+        {
+          "word": "I",
+          "start": 0.0,
+          "end": 0.26
+        },
+        {
+          "word": "can't",
+          "start": 0.26,
+          "end": 0.64
+        },
+        {
+          "word": "It's",
+          "start": 0.96,
+          "end": 1.08
+        },
+        {
+          "word": "on",
+          "start": 1.08,
+          "end": 1.2
+        },
+        {
+          "word": "the",
+          "start": 1.2,
+          "end": 1.34
+        },
+        {
+          "word": "internet",
+          "start": 1.34,
+          "end": 1.56
+        }
+      ]
+    },
+    "h-4": {
+      "duration": 2.72,
+      "text": "And honestly? Mia has a point.",
+      "words": [
+        {
+          "word": "And",
+          "start": 0.0,
+          "end": 0.64
+        },
+        {
+          "word": "honestly",
+          "start": 0.64,
+          "end": 1.14
+        },
+        {
+          "word": "Mia",
+          "start": 1.66,
+          "end": 1.72
+        },
+        {
+          "word": "has",
+          "start": 1.72,
+          "end": 2.0
+        },
+        {
+          "word": "a",
+          "start": 2.0,
+          "end": 2.16
+        },
+        {
+          "word": "point",
+          "start": 2.16,
+          "end": 2.4
+        }
+      ]
+    },
+    "h-5": {
+      "duration": 3.52,
+      "text": "How can something you can't even touch be worth thousands of dollars?",
+      "words": [
+        {
+          "word": "How",
+          "start": 0.0,
+          "end": 0.5
+        },
+        {
+          "word": "can",
+          "start": 0.5,
+          "end": 0.7
+        },
+        {
+          "word": "something",
+          "start": 0.7,
+          "end": 0.96
+        },
+        {
+          "word": "you",
+          "start": 0.96,
+          "end": 1.14
+        },
+        {
+          "word": "can't",
+          "start": 1.14,
+          "end": 1.42
+        },
+        {
+          "word": "even",
+          "start": 1.42,
+          "end": 1.54
+        },
+        {
+          "word": "touch",
+          "start": 1.54,
+          "end": 1.8
+        },
+        {
+          "word": "be",
+          "start": 1.8,
+          "end": 2.02
+        },
+        {
+          "word": "worth",
+          "start": 2.02,
+          "end": 2.22
+        },
+        {
+          "word": "thousands",
+          "start": 2.22,
+          "end": 2.54
+        },
+        {
+          "word": "of",
+          "start": 2.54,
+          "end": 2.78
+        },
+        {
+          "word": "dollars",
+          "start": 2.78,
+          "end": 2.98
+        }
+      ]
+    },
+    "h-6": {
+      "duration": 5.2,
+      "text": "Funny thing is, people have done this before. Over a hundred years ago, on a tiny island.",
+      "words": [
+        {
+          "word": "Funny",
+          "start": 0.0,
+          "end": 0.6
+        },
+        {
+          "word": "thing",
+          "start": 0.6,
+          "end": 0.84
+        },
+        {
+          "word": "is",
+          "start": 0.84,
+          "end": 1.08
+        },
+        {
+          "word": "people",
+          "start": 1.3,
+          "end": 1.42
+        },
+        {
+          "word": "have",
+          "start": 1.42,
+          "end": 1.64
+        },
+        {
+          "word": "done",
+          "start": 1.64,
+          "end": 1.78
+        },
+        {
+          "word": "this",
+          "start": 1.78,
+          "end": 1.96
+        },
+        {
+          "word": "before",
+          "start": 1.96,
+          "end": 2.38
+        },
+        {
+          "word": "Over",
+          "start": 3.0,
+          "end": 3.22
+        },
+        {
+          "word": "a",
+          "start": 3.22,
+          "end": 3.36
+        },
+        {
+          "word": "hundred",
+          "start": 3.36,
+          "end": 3.62
+        },
+        {
+          "word": "years",
+          "start": 3.62,
+          "end": 3.88
+        },
+        {
+          "word": "ago",
+          "start": 3.88,
+          "end": 4.14
+        },
+        {
+          "word": "on",
+          "start": 4.14,
+          "end": 4.34
+        },
+        {
+          "word": "a",
+          "start": 4.34,
+          "end": 4.44
+        },
+        {
+          "word": "tiny",
+          "start": 4.44,
+          "end": 4.68
+        },
+        {
+          "word": "island",
+          "start": 4.68,
+          "end": 5.04
+        }
+      ]
+    },
+    "h-7": {
+      "duration": 5.68,
+      "text": "One family there was rich because of a giant stone coin. Nobody alive had ever seen it.",
+      "words": [
+        {
+          "word": "One",
+          "start": 0.0,
+          "end": 0.82
+        },
+        {
+          "word": "family",
+          "start": 0.82,
+          "end": 1.08
+        },
+        {
+          "word": "there",
+          "start": 1.08,
+          "end": 1.32
+        },
+        {
+          "word": "was",
+          "start": 1.32,
+          "end": 1.5
+        },
+        {
+          "word": "rich",
+          "start": 1.5,
+          "end": 1.76
+        },
+        {
+          "word": "because",
+          "start": 1.76,
+          "end": 2.08
+        },
+        {
+          "word": "of",
+          "start": 2.08,
+          "end": 2.22
+        },
+        {
+          "word": "a",
+          "start": 2.22,
+          "end": 2.36
+        },
+        {
+          "word": "giant",
+          "start": 2.36,
+          "end": 2.6
+        },
+        {
+          "word": "stone",
+          "start": 2.6,
+          "end": 3.0
+        },
+        {
+          "word": "coin",
+          "start": 3.0,
+          "end": 3.38
+        },
+        {
+          "word": "Nobody",
+          "start": 4.14,
+          "end": 4.32
+        },
+        {
+          "word": "alive",
+          "start": 4.32,
+          "end": 4.74
+        },
+        {
+          "word": "had",
+          "start": 4.74,
+          "end": 4.94
+        },
+        {
+          "word": "ever",
+          "start": 4.94,
+          "end": 5.2
+        },
+        {
+          "word": "seen",
+          "start": 5.2,
+          "end": 5.42
+        },
+        {
+          "word": "it",
+          "start": 5.42,
+          "end": 5.66
+        }
+      ]
+    },
+    "h-8": {
+      "duration": 2.16,
+      "text": "It was at the bottom of the sea.",
+      "words": [
+        {
+          "word": "It",
+          "start": 0.0,
+          "end": 0.6
+        },
+        {
+          "word": "was",
+          "start": 0.6,
+          "end": 0.72
+        },
+        {
+          "word": "at",
+          "start": 0.72,
+          "end": 0.86
+        },
+        {
+          "word": "the",
+          "start": 0.86,
+          "end": 1.0
+        },
+        {
+          "word": "bottom",
+          "start": 1.0,
+          "end": 1.24
+        },
+        {
+          "word": "of",
+          "start": 1.24,
+          "end": 1.44
+        },
+        {
+          "word": "the",
+          "start": 1.44,
+          "end": 1.56
+        },
+        {
+          "word": "sea",
+          "start": 1.56,
+          "end": 1.88
+        }
+      ]
+    },
+    "h-9": {
+      "duration": 4.0,
+      "text": "And everyone agreed it still counted. So Sam's in good company.",
+      "words": [
+        {
+          "word": "And",
+          "start": 0.0,
+          "end": 0.42
+        },
+        {
+          "word": "everyone",
+          "start": 0.42,
+          "end": 0.82
+        },
+        {
+          "word": "agreed",
+          "start": 0.82,
+          "end": 1.2
+        },
+        {
+          "word": "it",
+          "start": 1.2,
+          "end": 1.36
+        },
+        {
+          "word": "still",
+          "start": 1.36,
+          "end": 1.62
+        },
+        {
+          "word": "counted",
+          "start": 1.62,
+          "end": 2.06
+        },
+        {
+          "word": "So",
+          "start": 2.56,
+          "end": 2.82
+        },
+        {
+          "word": "Sam's",
+          "start": 2.82,
+          "end": 3.2
+        },
+        {
+          "word": "in",
+          "start": 3.2,
+          "end": 3.3
+        },
+        {
+          "word": "good",
+          "start": 3.3,
+          "end": 3.46
+        },
+        {
+          "word": "company",
+          "start": 3.46,
+          "end": 3.8
+        }
+      ]
+    },
+    "c1-2": {
+      "duration": 4.16,
+      "text": "Picture a world with no money. You've got apples. You need shoes.",
+      "words": [
+        {
+          "word": "Picture",
+          "start": 0.0,
+          "end": 0.58
+        },
+        {
+          "word": "a",
+          "start": 0.58,
+          "end": 0.84
+        },
+        {
+          "word": "world",
+          "start": 0.84,
+          "end": 1.08
+        },
+        {
+          "word": "with",
+          "start": 1.08,
+          "end": 1.32
+        },
+        {
+          "word": "no",
+          "start": 1.32,
+          "end": 1.54
+        },
+        {
+          "word": "money",
+          "start": 1.54,
+          "end": 1.82
+        },
+        {
+          "word": "You've",
+          "start": 2.16,
+          "end": 2.28
+        },
+        {
+          "word": "got",
+          "start": 2.28,
+          "end": 2.46
+        },
+        {
+          "word": "apples",
+          "start": 2.46,
+          "end": 2.86
+        },
+        {
+          "word": "You",
+          "start": 3.4,
+          "end": 3.42
+        },
+        {
+          "word": "need",
+          "start": 3.42,
+          "end": 3.56
+        },
+        {
+          "word": "shoes",
+          "start": 3.56,
+          "end": 3.9
+        }
+      ]
+    },
+    "c1-3": {
+      "duration": 3.36,
+      "text": "Hi! One pair of shoes, please. I'll pay in apples.",
+      "words": [
+        {
+          "word": "Hi",
+          "start": 0.0,
+          "end": 0.68
+        },
+        {
+          "word": "One",
+          "start": 0.68,
+          "end": 1.18
+        },
+        {
+          "word": "pair",
+          "start": 1.18,
+          "end": 1.36
+        },
+        {
+          "word": "of",
+          "start": 1.36,
+          "end": 1.48
+        },
+        {
+          "word": "shoes",
+          "start": 1.48,
+          "end": 1.66
+        },
+        {
+          "word": "please",
+          "start": 1.66,
+          "end": 2.08
+        },
+        {
+          "word": "I'll",
+          "start": 2.24,
+          "end": 2.6
+        },
+        {
+          "word": "pay",
+          "start": 2.6,
+          "end": 2.76
+        },
+        {
+          "word": "in",
+          "start": 2.76,
+          "end": 2.88
+        },
+        {
+          "word": "apples",
+          "start": 2.88,
+          "end": 3.16
+        }
+      ]
+    },
+    "c1-4": {
+      "duration": 2.32,
+      "text": "I don't need apples. I need a haircut.",
+      "words": [
+        {
+          "word": "I",
+          "start": 0.0,
+          "end": 0.18
+        },
+        {
+          "word": "don't",
+          "start": 0.18,
+          "end": 0.4
+        },
+        {
+          "word": "need",
+          "start": 0.4,
+          "end": 0.54
+        },
+        {
+          "word": "apples",
+          "start": 0.54,
+          "end": 0.92
+        },
+        {
+          "word": "I",
+          "start": 1.36,
+          "end": 1.44
+        },
+        {
+          "word": "need",
+          "start": 1.44,
+          "end": 1.6
+        },
+        {
+          "word": "a",
+          "start": 1.6,
+          "end": 1.76
+        },
+        {
+          "word": "haircut",
+          "start": 1.76,
+          "end": 2.12
+        }
+      ]
+    },
+    "c1-6": {
+      "duration": 3.44,
+      "text": "So now you're hunting for a barber who's really into apples.",
+      "words": [
+        {
+          "word": "So",
+          "start": 0.0,
+          "end": 0.7
+        },
+        {
+          "word": "now",
+          "start": 0.7,
+          "end": 0.88
+        },
+        {
+          "word": "you're",
+          "start": 0.88,
+          "end": 1.1
+        },
+        {
+          "word": "hunting",
+          "start": 1.1,
+          "end": 1.28
+        },
+        {
+          "word": "for",
+          "start": 1.28,
+          "end": 1.52
+        },
+        {
+          "word": "a",
+          "start": 1.52,
+          "end": 1.66
+        },
+        {
+          "word": "barber",
+          "start": 1.66,
+          "end": 2.0
+        },
+        {
+          "word": "who's",
+          "start": 2.0,
+          "end": 2.24
+        },
+        {
+          "word": "really",
+          "start": 2.24,
+          "end": 2.5
+        },
+        {
+          "word": "into",
+          "start": 2.5,
+          "end": 2.76
+        },
+        {
+          "word": "apples",
+          "start": 2.76,
+          "end": 3.12
+        }
+      ]
+    },
+    "c1-1": {
+      "duration": 3.6,
+      "text": "To get Sam's invisible money, let's go back to before money.",
+      "words": [
+        {
+          "word": "To",
+          "start": 0.0,
+          "end": 0.36
+        },
+        {
+          "word": "get",
+          "start": 0.36,
+          "end": 0.54
+        },
+        {
+          "word": "Sam's",
+          "start": 0.54,
+          "end": 1.0
+        },
+        {
+          "word": "invisible",
+          "start": 1.0,
+          "end": 1.22
+        },
+        {
+          "word": "money",
+          "start": 1.22,
+          "end": 1.68
+        },
+        {
+          "word": "let's",
+          "start": 2.32,
+          "end": 2.48
+        },
+        {
+          "word": "go",
+          "start": 2.48,
+          "end": 2.6
+        },
+        {
+          "word": "back",
+          "start": 2.6,
+          "end": 2.8
+        },
+        {
+          "word": "to",
+          "start": 2.8,
+          "end": 2.96
+        },
+        {
+          "word": "before",
+          "start": 2.96,
+          "end": 3.24
+        },
+        {
+          "word": "money",
+          "start": 3.24,
+          "end": 3.5
+        }
+      ]
+    },
+    "c1-7": {
+      "duration": 3.12,
+      "text": "That's barter, and it wears everybody out fast.",
+      "words": [
+        {
+          "word": "That's",
+          "start": 0.0,
+          "end": 0.6
+        },
+        {
+          "word": "barter",
+          "start": 0.6,
+          "end": 1.0
+        },
+        {
+          "word": "and",
+          "start": 1.3,
+          "end": 1.34
+        },
+        {
+          "word": "it",
+          "start": 1.34,
+          "end": 1.44
+        },
+        {
+          "word": "wears",
+          "start": 1.44,
+          "end": 1.68
+        },
+        {
+          "word": "everybody",
+          "start": 1.68,
+          "end": 2.24
+        },
+        {
+          "word": "out",
+          "start": 2.24,
+          "end": 2.5
+        },
+        {
+          "word": "fast",
+          "start": 2.5,
+          "end": 2.82
+        }
+      ]
+    },
+    "c1-8": {
+      "duration": 5.84,
+      "text": "So people picked one thing everyone would take. Shells. Peppercorns. Shiny metal.",
+      "words": [
+        {
+          "word": "So",
+          "start": 0.0,
+          "end": 0.52
+        },
+        {
+          "word": "people",
+          "start": 0.52,
+          "end": 0.8
+        },
+        {
+          "word": "picked",
+          "start": 0.8,
+          "end": 1.06
+        },
+        {
+          "word": "one",
+          "start": 1.06,
+          "end": 1.4
+        },
+        {
+          "word": "thing",
+          "start": 1.4,
+          "end": 1.64
+        },
+        {
+          "word": "everyone",
+          "start": 1.64,
+          "end": 1.94
+        },
+        {
+          "word": "would",
+          "start": 1.94,
+          "end": 2.2
+        },
+        {
+          "word": "take",
+          "start": 2.2,
+          "end": 2.54
+        },
+        {
+          "word": "Shells",
+          "start": 2.54,
+          "end": 3.44
+        },
+        {
+          "word": "Peppercorns",
+          "start": 3.44,
+          "end": 4.7
+        },
+        {
+          "word": "Shiny",
+          "start": 4.7,
+          "end": 5.38
+        },
+        {
+          "word": "metal",
+          "start": 5.38,
+          "end": 5.7
+        }
+      ]
+    },
+    "c1-9": {
+      "duration": 4.08,
+      "text": "The shells weren't special. What mattered was that everybody agreed to take them.",
+      "words": [
+        {
+          "word": "The",
+          "start": 0.0,
+          "end": 0.44
+        },
+        {
+          "word": "shells",
+          "start": 0.44,
+          "end": 0.72
+        },
+        {
+          "word": "weren't",
+          "start": 0.72,
+          "end": 1.12
+        },
+        {
+          "word": "special",
+          "start": 1.12,
+          "end": 1.52
+        },
+        {
+          "word": "What",
+          "start": 1.82,
+          "end": 1.92
+        },
+        {
+          "word": "mattered",
+          "start": 1.92,
+          "end": 2.14
+        },
+        {
+          "word": "was",
+          "start": 2.14,
+          "end": 2.36
+        },
+        {
+          "word": "that",
+          "start": 2.36,
+          "end": 2.52
+        },
+        {
+          "word": "everybody",
+          "start": 2.52,
+          "end": 2.94
+        },
+        {
+          "word": "agreed",
+          "start": 2.94,
+          "end": 3.38
+        },
+        {
+          "word": "to",
+          "start": 3.38,
+          "end": 3.6
+        },
+        {
+          "word": "take",
+          "start": 3.6,
+          "end": 3.8
+        },
+        {
+          "word": "them",
+          "start": 3.8,
+          "end": 4.02
+        }
+      ]
+    },
+    "c1-10": {
+      "duration": 4.56,
+      "text": "Now, about that island. It's called Yap, and it's out in the Pacific.",
+      "words": [
+        {
+          "word": "Now",
+          "start": 0.0,
+          "end": 0.72
+        },
+        {
+          "word": "about",
+          "start": 0.98,
+          "end": 1.18
+        },
+        {
+          "word": "that",
+          "start": 1.18,
+          "end": 1.38
+        },
+        {
+          "word": "island",
+          "start": 1.38,
+          "end": 1.68
+        },
+        {
+          "word": "It's",
+          "start": 2.26,
+          "end": 2.46
+        },
+        {
+          "word": "called",
+          "start": 2.46,
+          "end": 2.64
+        },
+        {
+          "word": "Yap",
+          "start": 2.64,
+          "end": 3.02
+        },
+        {
+          "word": "and",
+          "start": 3.42,
+          "end": 3.46
+        },
+        {
+          "word": "it's",
+          "start": 3.46,
+          "end": 3.6
+        },
+        {
+          "word": "out",
+          "start": 3.6,
+          "end": 3.78
+        },
+        {
+          "word": "in",
+          "start": 3.78,
+          "end": 3.9
+        },
+        {
+          "word": "the",
+          "start": 3.9,
+          "end": 4.0
+        },
+        {
+          "word": "Pacific",
+          "start": 4.0,
+          "end": 4.26
+        }
+      ]
+    },
+    "c1-12": {
+      "duration": 4.32,
+      "text": "Some stones were up to twelve feet wide. That's taller than your ceiling.",
+      "words": [
+        {
+          "word": "Some",
+          "start": 0.0,
+          "end": 0.56
+        },
+        {
+          "word": "stones",
+          "start": 0.56,
+          "end": 0.92
+        },
+        {
+          "word": "were",
+          "start": 0.92,
+          "end": 1.16
+        },
+        {
+          "word": "up",
+          "start": 1.16,
+          "end": 1.28
+        },
+        {
+          "word": "to",
+          "start": 1.28,
+          "end": 1.44
+        },
+        {
+          "word": "twelve",
+          "start": 1.44,
+          "end": 1.7
+        },
+        {
+          "word": "feet",
+          "start": 1.7,
+          "end": 1.96
+        },
+        {
+          "word": "wide",
+          "start": 1.96,
+          "end": 2.42
+        },
+        {
+          "word": "That's",
+          "start": 2.94,
+          "end": 3.18
+        },
+        {
+          "word": "taller",
+          "start": 3.18,
+          "end": 3.44
+        },
+        {
+          "word": "than",
+          "start": 3.44,
+          "end": 3.66
+        },
+        {
+          "word": "your",
+          "start": 3.66,
+          "end": 3.8
+        },
+        {
+          "word": "ceiling",
+          "start": 3.8,
+          "end": 4.06
+        }
+      ]
+    },
+    "c1-13": {
+      "duration": 4.56,
+      "text": "Carved on islands hundreds of miles away, so getting one home was an adventure.",
+      "words": [
+        {
+          "word": "Carved",
+          "start": 0.0,
+          "end": 0.54
+        },
+        {
+          "word": "on",
+          "start": 0.54,
+          "end": 0.66
+        },
+        {
+          "word": "islands",
+          "start": 0.66,
+          "end": 1.1
+        },
+        {
+          "word": "hundreds",
+          "start": 1.1,
+          "end": 1.4
+        },
+        {
+          "word": "of",
+          "start": 1.4,
+          "end": 1.62
+        },
+        {
+          "word": "miles",
+          "start": 1.62,
+          "end": 1.86
+        },
+        {
+          "word": "away",
+          "start": 1.86,
+          "end": 2.28
+        },
+        {
+          "word": "so",
+          "start": 2.6,
+          "end": 2.82
+        },
+        {
+          "word": "getting",
+          "start": 2.82,
+          "end": 3.0
+        },
+        {
+          "word": "one",
+          "start": 3.0,
+          "end": 3.28
+        },
+        {
+          "word": "home",
+          "start": 3.28,
+          "end": 3.58
+        },
+        {
+          "word": "was",
+          "start": 3.58,
+          "end": 3.78
+        },
+        {
+          "word": "an",
+          "start": 3.78,
+          "end": 3.88
+        },
+        {
+          "word": "adventure",
+          "start": 3.88,
+          "end": 4.28
+        }
+      ]
+    },
+    "c1-14": {
+      "duration": 2.24,
+      "text": "Which is a big part of why they were precious.",
+      "words": [
+        {
+          "word": "Which",
+          "start": 0.0,
+          "end": 0.24
+        },
+        {
+          "word": "is",
+          "start": 0.24,
+          "end": 0.36
+        },
+        {
+          "word": "a",
+          "start": 0.36,
+          "end": 0.48
+        },
+        {
+          "word": "big",
+          "start": 0.48,
+          "end": 0.62
+        },
+        {
+          "word": "part",
+          "start": 0.62,
+          "end": 0.9
+        },
+        {
+          "word": "of",
+          "start": 0.9,
+          "end": 1.04
+        },
+        {
+          "word": "why",
+          "start": 1.04,
+          "end": 1.24
+        },
+        {
+          "word": "they",
+          "start": 1.24,
+          "end": 1.4
+        },
+        {
+          "word": "were",
+          "start": 1.4,
+          "end": 1.54
+        },
+        {
+          "word": "precious",
+          "start": 1.54,
+          "end": 1.9
+        }
+      ]
+    },
+    "c1-15": {
+      "duration": 3.84,
+      "text": "The big ones were too heavy to move. So when one was sold...",
+      "words": [
+        {
+          "word": "The",
+          "start": 0.0,
+          "end": 0.52
+        },
+        {
+          "word": "big",
+          "start": 0.52,
+          "end": 0.7
+        },
+        {
+          "word": "ones",
+          "start": 0.7,
+          "end": 0.94
+        },
+        {
+          "word": "were",
+          "start": 0.94,
+          "end": 1.12
+        },
+        {
+          "word": "too",
+          "start": 1.12,
+          "end": 1.38
+        },
+        {
+          "word": "heavy",
+          "start": 1.38,
+          "end": 1.62
+        },
+        {
+          "word": "to",
+          "start": 1.62,
+          "end": 1.84
+        },
+        {
+          "word": "move",
+          "start": 1.84,
+          "end": 2.24
+        },
+        {
+          "word": "So",
+          "start": 2.68,
+          "end": 2.88
+        },
+        {
+          "word": "when",
+          "start": 2.88,
+          "end": 3.06
+        },
+        {
+          "word": "one",
+          "start": 3.06,
+          "end": 3.22
+        },
+        {
+          "word": "was",
+          "start": 3.22,
+          "end": 3.4
+        },
+        {
+          "word": "sold",
+          "start": 3.4,
+          "end": 3.68
+        }
+      ]
+    },
+    "c1-16": {
+      "duration": 5.2,
+      "text": "...it just stayed put. No receipt. No paperwork. The whole island just remembered.",
+      "words": [
+        {
+          "word": "it",
+          "start": 0.0,
+          "end": 0.48
+        },
+        {
+          "word": "just",
+          "start": 0.48,
+          "end": 0.7
+        },
+        {
+          "word": "stayed",
+          "start": 0.7,
+          "end": 1.0
+        },
+        {
+          "word": "put",
+          "start": 1.0,
+          "end": 1.28
+        },
+        {
+          "word": "No",
+          "start": 1.72,
+          "end": 1.86
+        },
+        {
+          "word": "receipt",
+          "start": 1.86,
+          "end": 2.2
+        },
+        {
+          "word": "No",
+          "start": 2.62,
+          "end": 2.72
+        },
+        {
+          "word": "paperwork",
+          "start": 2.72,
+          "end": 3.12
+        },
+        {
+          "word": "The",
+          "start": 3.56,
+          "end": 3.66
+        },
+        {
+          "word": "whole",
+          "start": 3.66,
+          "end": 3.92
+        },
+        {
+          "word": "island",
+          "start": 3.92,
+          "end": 4.26
+        },
+        {
+          "word": "just",
+          "start": 4.26,
+          "end": 4.52
+        },
+        {
+          "word": "remembered",
+          "start": 4.52,
+          "end": 4.9
+        }
+      ]
+    },
+    "c1-17": {
+      "duration": 4.56,
+      "text": "Including the one at the bottom of the sea. Still counted. Still a fortune.",
+      "words": [
+        {
+          "word": "Including",
+          "start": 0.0,
+          "end": 0.72
+        },
+        {
+          "word": "the",
+          "start": 0.72,
+          "end": 0.96
+        },
+        {
+          "word": "one",
+          "start": 0.96,
+          "end": 1.12
+        },
+        {
+          "word": "at",
+          "start": 1.12,
+          "end": 1.24
+        },
+        {
+          "word": "the",
+          "start": 1.24,
+          "end": 1.38
+        },
+        {
+          "word": "bottom",
+          "start": 1.38,
+          "end": 1.6
+        },
+        {
+          "word": "of",
+          "start": 1.6,
+          "end": 1.8
+        },
+        {
+          "word": "the",
+          "start": 1.8,
+          "end": 1.92
+        },
+        {
+          "word": "sea",
+          "start": 1.92,
+          "end": 2.2
+        },
+        {
+          "word": "Still",
+          "start": 2.88,
+          "end": 2.94
+        },
+        {
+          "word": "counted",
+          "start": 2.94,
+          "end": 3.42
+        },
+        {
+          "word": "Still",
+          "start": 3.86,
+          "end": 3.94
+        },
+        {
+          "word": "a",
+          "start": 3.94,
+          "end": 4.08
+        },
+        {
+          "word": "fortune",
+          "start": 4.08,
+          "end": 4.34
+        }
+      ]
+    },
+    "c1-18": {
+      "duration": 5.2,
+      "text": "So money doesn't have to be something you hold. It can be something everyone remembers.",
+      "words": [
+        {
+          "word": "So",
+          "start": 0.0,
+          "end": 0.6
+        },
+        {
+          "word": "money",
+          "start": 0.6,
+          "end": 0.84
+        },
+        {
+          "word": "doesn't",
+          "start": 0.84,
+          "end": 1.18
+        },
+        {
+          "word": "have",
+          "start": 1.18,
+          "end": 1.32
+        },
+        {
+          "word": "to",
+          "start": 1.32,
+          "end": 1.42
+        },
+        {
+          "word": "be",
+          "start": 1.42,
+          "end": 1.54
+        },
+        {
+          "word": "something",
+          "start": 1.54,
+          "end": 1.74
+        },
+        {
+          "word": "you",
+          "start": 1.74,
+          "end": 1.94
+        },
+        {
+          "word": "hold",
+          "start": 1.94,
+          "end": 2.26
+        },
+        {
+          "word": "It",
+          "start": 2.8,
+          "end": 2.92
+        },
+        {
+          "word": "can",
+          "start": 2.92,
+          "end": 3.02
+        },
+        {
+          "word": "be",
+          "start": 3.02,
+          "end": 3.22
+        },
+        {
+          "word": "something",
+          "start": 3.22,
+          "end": 3.74
+        },
+        {
+          "word": "everyone",
+          "start": 3.74,
+          "end": 4.3
+        },
+        {
+          "word": "remembers",
+          "start": 4.3,
+          "end": 4.76
+        }
+      ]
+    },
+    "c2-1": {
+      "duration": 4.24,
+      "text": "Sounds like an island thing, right? So where's your money right now?",
+      "words": [
+        {
+          "word": "Sounds",
+          "start": 0.0,
+          "end": 0.7
+        },
+        {
+          "word": "like",
+          "start": 0.7,
+          "end": 0.92
+        },
+        {
+          "word": "an",
+          "start": 0.92,
+          "end": 1.06
+        },
+        {
+          "word": "island",
+          "start": 1.06,
+          "end": 1.36
+        },
+        {
+          "word": "thing",
+          "start": 1.36,
+          "end": 1.66
+        },
+        {
+          "word": "right",
+          "start": 1.72,
+          "end": 1.92
+        },
+        {
+          "word": "So",
+          "start": 2.44,
+          "end": 2.62
+        },
+        {
+          "word": "where's",
+          "start": 2.62,
+          "end": 3.08
+        },
+        {
+          "word": "your",
+          "start": 3.08,
+          "end": 3.16
+        },
+        {
+          "word": "money",
+          "start": 3.16,
+          "end": 3.34
+        },
+        {
+          "word": "right",
+          "start": 3.34,
+          "end": 3.6
+        },
+        {
+          "word": "now",
+          "start": 3.6,
+          "end": 3.96
+        }
+      ]
+    },
+    "c2-2": {
+      "duration": 2.88,
+      "text": "If you said 'in my wallet'... I have news.",
+      "words": [
+        {
+          "word": "If",
+          "start": 0.0,
+          "end": 0.48
+        },
+        {
+          "word": "you",
+          "start": 0.48,
+          "end": 0.6
+        },
+        {
+          "word": "said",
+          "start": 0.6,
+          "end": 0.8
+        },
+        {
+          "word": "'in",
+          "start": 0.8,
+          "end": 0.92
+        },
+        {
+          "word": "my",
+          "start": 0.92,
+          "end": 1.1
+        },
+        {
+          "word": "wallet'",
+          "start": 1.1,
+          "end": 1.86
+        },
+        {
+          "word": "I",
+          "start": 1.86,
+          "end": 2.0
+        },
+        {
+          "word": "have",
+          "start": 2.0,
+          "end": 2.18
+        },
+        {
+          "word": "news",
+          "start": 2.18,
+          "end": 2.46
+        }
+      ]
+    },
+    "c2-3": {
+      "duration": 5.2,
+      "text": "In the UK, for example, notes and coins are only about 3% of all money.",
+      "words": [
+        {
+          "word": "In",
+          "start": 0.0,
+          "end": 0.48
+        },
+        {
+          "word": "the",
+          "start": 0.48,
+          "end": 0.6
+        },
+        {
+          "word": "UK",
+          "start": 0.6,
+          "end": 1.0
+        },
+        {
+          "word": "for",
+          "start": 1.26,
+          "end": 1.28
+        },
+        {
+          "word": "example",
+          "start": 1.28,
+          "end": 1.7
+        },
+        {
+          "word": "notes",
+          "start": 2.34,
+          "end": 2.42
+        },
+        {
+          "word": "and",
+          "start": 2.42,
+          "end": 2.64
+        },
+        {
+          "word": "coins",
+          "start": 2.64,
+          "end": 2.94
+        },
+        {
+          "word": "are",
+          "start": 2.94,
+          "end": 3.24
+        },
+        {
+          "word": "only",
+          "start": 3.24,
+          "end": 3.52
+        },
+        {
+          "word": "about",
+          "start": 3.52,
+          "end": 3.76
+        },
+        {
+          "word": "3",
+          "start": 3.76,
+          "end": 4.1
+        },
+        {
+          "word": "of",
+          "start": 4.48,
+          "end": 4.66
+        },
+        {
+          "word": "all",
+          "start": 4.66,
+          "end": 4.82
+        },
+        {
+          "word": "money",
+          "start": 4.82,
+          "end": 5.02
+        }
+      ]
+    },
+    "c2-4": {
+      "duration": 3.52,
+      "text": "The rest? Numbers. In bank computers. That's it.",
+      "words": [
+        {
+          "word": "The",
+          "start": 0.0,
+          "end": 0.18
+        },
+        {
+          "word": "rest",
+          "start": 0.18,
+          "end": 0.52
+        },
+        {
+          "word": "Numbers",
+          "start": 1.12,
+          "end": 1.12
+        },
+        {
+          "word": "In",
+          "start": 1.5,
+          "end": 1.58
+        },
+        {
+          "word": "bank",
+          "start": 1.58,
+          "end": 1.9
+        },
+        {
+          "word": "computers",
+          "start": 1.9,
+          "end": 2.4
+        },
+        {
+          "word": "That's",
+          "start": 2.86,
+          "end": 3.08
+        },
+        {
+          "word": "it",
+          "start": 3.08,
+          "end": 3.26
+        }
+      ]
+    },
+    "c2-6": {
+      "duration": 3.44,
+      "text": "So your bank is basically a giant notebook of who owns what.",
+      "words": [
+        {
+          "word": "So",
+          "start": 0.0,
+          "end": 0.34
+        },
+        {
+          "word": "your",
+          "start": 0.34,
+          "end": 0.5
+        },
+        {
+          "word": "bank",
+          "start": 0.5,
+          "end": 0.7
+        },
+        {
+          "word": "is",
+          "start": 0.7,
+          "end": 0.9
+        },
+        {
+          "word": "basically",
+          "start": 0.9,
+          "end": 1.28
+        },
+        {
+          "word": "a",
+          "start": 1.28,
+          "end": 1.56
+        },
+        {
+          "word": "giant",
+          "start": 1.56,
+          "end": 1.82
+        },
+        {
+          "word": "notebook",
+          "start": 1.82,
+          "end": 2.26
+        },
+        {
+          "word": "of",
+          "start": 2.26,
+          "end": 2.48
+        },
+        {
+          "word": "who",
+          "start": 2.48,
+          "end": 2.66
+        },
+        {
+          "word": "owns",
+          "start": 2.66,
+          "end": 2.94
+        },
+        {
+          "word": "what",
+          "start": 2.94,
+          "end": 3.28
+        }
+      ]
+    },
+    "c2-8": {
+      "duration": 4.08,
+      "text": "And that works fine... as long as you trust whoever keeps the notebook.",
+      "words": [
+        {
+          "word": "And",
+          "start": 0.0,
+          "end": 0.56
+        },
+        {
+          "word": "that",
+          "start": 0.56,
+          "end": 0.72
+        },
+        {
+          "word": "works",
+          "start": 0.72,
+          "end": 0.92
+        },
+        {
+          "word": "fine",
+          "start": 0.92,
+          "end": 1.36
+        },
+        {
+          "word": "as",
+          "start": 1.84,
+          "end": 2.0
+        },
+        {
+          "word": "long",
+          "start": 2.0,
+          "end": 2.18
+        },
+        {
+          "word": "as",
+          "start": 2.18,
+          "end": 2.32
+        },
+        {
+          "word": "you",
+          "start": 2.32,
+          "end": 2.42
+        },
+        {
+          "word": "trust",
+          "start": 2.42,
+          "end": 2.64
+        },
+        {
+          "word": "whoever",
+          "start": 2.64,
+          "end": 2.86
+        },
+        {
+          "word": "keeps",
+          "start": 2.86,
+          "end": 3.2
+        },
+        {
+          "word": "the",
+          "start": 3.2,
+          "end": 3.4
+        },
+        {
+          "word": "notebook",
+          "start": 3.4,
+          "end": 3.68
+        }
+      ]
+    },
+    "c2-10": {
+      "duration": 5.68,
+      "text": "In 2008, big banks got into serious trouble. Some governments had to rescue them.",
+      "words": [
+        {
+          "word": "In",
+          "start": 0.0,
+          "end": 0.52
+        },
+        {
+          "word": "2008",
+          "start": 0.52,
+          "end": 1.22
+        },
+        {
+          "word": "big",
+          "start": 1.8,
+          "end": 1.86
+        },
+        {
+          "word": "banks",
+          "start": 1.86,
+          "end": 2.22
+        },
+        {
+          "word": "got",
+          "start": 2.22,
+          "end": 2.46
+        },
+        {
+          "word": "into",
+          "start": 2.46,
+          "end": 2.68
+        },
+        {
+          "word": "serious",
+          "start": 2.68,
+          "end": 3.08
+        },
+        {
+          "word": "trouble",
+          "start": 3.08,
+          "end": 3.54
+        },
+        {
+          "word": "Some",
+          "start": 4.14,
+          "end": 4.3
+        },
+        {
+          "word": "governments",
+          "start": 4.3,
+          "end": 4.6
+        },
+        {
+          "word": "had",
+          "start": 4.6,
+          "end": 4.88
+        },
+        {
+          "word": "to",
+          "start": 4.88,
+          "end": 5.02
+        },
+        {
+          "word": "rescue",
+          "start": 5.02,
+          "end": 5.3
+        },
+        {
+          "word": "them",
+          "start": 5.3,
+          "end": 5.54
+        }
+      ]
+    },
+    "c2-11": {
+      "duration": 5.28,
+      "text": "That same year, someone called Satoshi Nakamoto posted a nine-page paper online.",
+      "words": [
+        {
+          "word": "That",
+          "start": 0.0,
+          "end": 0.52
+        },
+        {
+          "word": "same",
+          "start": 0.52,
+          "end": 0.8
+        },
+        {
+          "word": "year",
+          "start": 0.8,
+          "end": 1.2
+        },
+        {
+          "word": "someone",
+          "start": 1.58,
+          "end": 1.88
+        },
+        {
+          "word": "called",
+          "start": 1.88,
+          "end": 2.2
+        },
+        {
+          "word": "Satoshi",
+          "start": 2.2,
+          "end": 2.66
+        },
+        {
+          "word": "Nakamoto",
+          "start": 2.66,
+          "end": 3.24
+        },
+        {
+          "word": "posted",
+          "start": 3.24,
+          "end": 3.68
+        },
+        {
+          "word": "a",
+          "start": 3.68,
+          "end": 3.92
+        },
+        {
+          "word": "nine",
+          "start": 3.92,
+          "end": 4.2
+        },
+        {
+          "word": "page",
+          "start": 4.2,
+          "end": 4.42
+        },
+        {
+          "word": "paper",
+          "start": 4.42,
+          "end": 4.76
+        },
+        {
+          "word": "online",
+          "start": 4.76,
+          "end": 5.1
+        }
+      ]
+    },
+    "c2-12": {
+      "duration": 2.96,
+      "text": "And who's Satoshi? Nobody knows for sure. Still.",
+      "words": [
+        {
+          "word": "And",
+          "start": 0.0,
+          "end": 0.22
+        },
+        {
+          "word": "who's",
+          "start": 0.22,
+          "end": 0.52
+        },
+        {
+          "word": "Satoshi",
+          "start": 0.52,
+          "end": 0.88
+        },
+        {
+          "word": "Nobody",
+          "start": 1.38,
+          "end": 1.52
+        },
+        {
+          "word": "knows",
+          "start": 1.52,
+          "end": 1.76
+        },
+        {
+          "word": "for",
+          "start": 1.76,
+          "end": 1.98
+        },
+        {
+          "word": "sure",
+          "start": 1.98,
+          "end": 2.24
+        },
+        {
+          "word": "Still",
+          "start": 2.62,
+          "end": 2.74
+        }
+      ]
+    },
+    "c2-13": {
+      "duration": 4.48,
+      "text": "The idea: money you send straight to anyone online, with no bank in the middle.",
+      "words": [
+        {
+          "word": "The",
+          "start": 0.0,
+          "end": 0.48
+        },
+        {
+          "word": "idea",
+          "start": 0.48,
+          "end": 0.84
+        },
+        {
+          "word": "money",
+          "start": 0.84,
+          "end": 1.46
+        },
+        {
+          "word": "you",
+          "start": 1.46,
+          "end": 1.68
+        },
+        {
+          "word": "send",
+          "start": 1.68,
+          "end": 1.92
+        },
+        {
+          "word": "straight",
+          "start": 1.92,
+          "end": 2.24
+        },
+        {
+          "word": "to",
+          "start": 2.24,
+          "end": 2.4
+        },
+        {
+          "word": "anyone",
+          "start": 2.4,
+          "end": 2.72
+        },
+        {
+          "word": "online",
+          "start": 2.72,
+          "end": 3.14
+        },
+        {
+          "word": "with",
+          "start": 3.14,
+          "end": 3.46
+        },
+        {
+          "word": "no",
+          "start": 3.46,
+          "end": 3.72
+        },
+        {
+          "word": "bank",
+          "start": 3.72,
+          "end": 3.94
+        },
+        {
+          "word": "in",
+          "start": 3.94,
+          "end": 4.08
+        },
+        {
+          "word": "the",
+          "start": 4.08,
+          "end": 4.16
+        },
+        {
+          "word": "middle",
+          "start": 4.16,
+          "end": 4.36
+        }
+      ]
+    },
+    "c2-15": {
+      "duration": 3.68,
+      "text": "Which runs straight into a problem. Digital stuff can be copied.",
+      "words": [
+        {
+          "word": "Which",
+          "start": 0.0,
+          "end": 0.52
+        },
+        {
+          "word": "runs",
+          "start": 0.52,
+          "end": 0.78
+        },
+        {
+          "word": "straight",
+          "start": 0.78,
+          "end": 1.14
+        },
+        {
+          "word": "into",
+          "start": 1.14,
+          "end": 1.36
+        },
+        {
+          "word": "a",
+          "start": 1.36,
+          "end": 1.54
+        },
+        {
+          "word": "problem",
+          "start": 1.54,
+          "end": 1.94
+        },
+        {
+          "word": "Digital",
+          "start": 1.94,
+          "end": 2.48
+        },
+        {
+          "word": "stuff",
+          "start": 2.48,
+          "end": 2.82
+        },
+        {
+          "word": "can",
+          "start": 2.82,
+          "end": 2.98
+        },
+        {
+          "word": "be",
+          "start": 2.98,
+          "end": 3.12
+        },
+        {
+          "word": "copied",
+          "start": 3.12,
+          "end": 3.5
+        }
+      ]
+    },
+    "c2-17": {
+      "duration": 5.2,
+      "text": "Sam would love that. Buy candy. Copy the coin. Buy more candy.",
+      "words": [
+        {
+          "word": "Sam",
+          "start": 0.0,
+          "end": 0.7
+        },
+        {
+          "word": "would",
+          "start": 0.7,
+          "end": 0.84
+        },
+        {
+          "word": "love",
+          "start": 0.84,
+          "end": 1.04
+        },
+        {
+          "word": "that",
+          "start": 1.04,
+          "end": 1.42
+        },
+        {
+          "word": "Buy",
+          "start": 1.88,
+          "end": 2.02
+        },
+        {
+          "word": "candy",
+          "start": 2.02,
+          "end": 2.46
+        },
+        {
+          "word": "Copy",
+          "start": 3.28,
+          "end": 3.36
+        },
+        {
+          "word": "the",
+          "start": 3.36,
+          "end": 3.56
+        },
+        {
+          "word": "coin",
+          "start": 3.56,
+          "end": 3.84
+        },
+        {
+          "word": "Buy",
+          "start": 4.26,
+          "end": 4.38
+        },
+        {
+          "word": "more",
+          "start": 4.38,
+          "end": 4.62
+        },
+        {
+          "word": "candy",
+          "start": 4.62,
+          "end": 4.98
+        }
+      ]
+    },
+    "c2-18": {
+      "duration": 3.92,
+      "text": "That's called double spending, and it's why digital money is tricky.",
+      "words": [
+        {
+          "word": "That's",
+          "start": 0.0,
+          "end": 0.72
+        },
+        {
+          "word": "called",
+          "start": 0.72,
+          "end": 0.88
+        },
+        {
+          "word": "double",
+          "start": 0.88,
+          "end": 1.18
+        },
+        {
+          "word": "spending",
+          "start": 1.18,
+          "end": 1.56
+        },
+        {
+          "word": "and",
+          "start": 2.1,
+          "end": 2.32
+        },
+        {
+          "word": "it's",
+          "start": 2.32,
+          "end": 2.46
+        },
+        {
+          "word": "why",
+          "start": 2.46,
+          "end": 2.66
+        },
+        {
+          "word": "digital",
+          "start": 2.66,
+          "end": 2.98
+        },
+        {
+          "word": "money",
+          "start": 2.98,
+          "end": 3.22
+        },
+        {
+          "word": "is",
+          "start": 3.22,
+          "end": 3.44
+        },
+        {
+          "word": "tricky",
+          "start": 3.44,
+          "end": 3.7
+        }
+      ]
+    },
+    "c2-19": {
+      "duration": 4.64,
+      "text": "Banks stop that by checking their notebook. No bank? Then who checks?",
+      "words": [
+        {
+          "word": "Banks",
+          "start": 0.0,
+          "end": 0.58
+        },
+        {
+          "word": "stop",
+          "start": 0.58,
+          "end": 0.9
+        },
+        {
+          "word": "that",
+          "start": 0.9,
+          "end": 1.16
+        },
+        {
+          "word": "by",
+          "start": 1.16,
+          "end": 1.34
+        },
+        {
+          "word": "checking",
+          "start": 1.34,
+          "end": 1.62
+        },
+        {
+          "word": "their",
+          "start": 1.62,
+          "end": 1.84
+        },
+        {
+          "word": "notebook",
+          "start": 1.84,
+          "end": 2.22
+        },
+        {
+          "word": "No",
+          "start": 2.88,
+          "end": 3.0
+        },
+        {
+          "word": "bank",
+          "start": 3.0,
+          "end": 3.26
+        },
+        {
+          "word": "Then",
+          "start": 3.76,
+          "end": 3.92
+        },
+        {
+          "word": "who",
+          "start": 3.92,
+          "end": 4.1
+        },
+        {
+          "word": "checks",
+          "start": 4.1,
+          "end": 4.34
+        }
+      ]
+    },
+    "c2-20": {
+      "duration": 2.48,
+      "text": "Satoshi's answer: everybody.",
+      "words": [
+        {
+          "word": "Satoshi's",
+          "start": 0.0,
+          "end": 1.06
+        },
+        {
+          "word": "answer",
+          "start": 1.06,
+          "end": 1.3
+        },
+        {
+          "word": "everybody",
+          "start": 1.86,
+          "end": 2.14
+        }
+      ]
+    },
+    "c3-1": {
+      "duration": 4.48,
+      "text": "Everybody? Okay, but how do strangers keep one honest notebook?",
+      "words": [
+        {
+          "word": "Everybody",
+          "start": 0.0,
+          "end": 0.76
+        },
+        {
+          "word": "Okay",
+          "start": 1.18,
+          "end": 1.58
+        },
+        {
+          "word": "but",
+          "start": 2.14,
+          "end": 2.22
+        },
+        {
+          "word": "how",
+          "start": 2.22,
+          "end": 2.38
+        },
+        {
+          "word": "do",
+          "start": 2.38,
+          "end": 2.52
+        },
+        {
+          "word": "strangers",
+          "start": 2.52,
+          "end": 2.86
+        },
+        {
+          "word": "keep",
+          "start": 2.86,
+          "end": 3.18
+        },
+        {
+          "word": "one",
+          "start": 3.18,
+          "end": 3.48
+        },
+        {
+          "word": "honest",
+          "start": 3.48,
+          "end": 3.8
+        },
+        {
+          "word": "notebook",
+          "start": 3.8,
+          "end": 4.16
+        }
+      ]
+    },
+    "c3-2": {
+      "duration": 4.0,
+      "text": "Let's try it in Sam's class. They have a snack fund.",
+      "words": [
+        {
+          "word": "Let's",
+          "start": 0.0,
+          "end": 0.8
+        },
+        {
+          "word": "try",
+          "start": 0.8,
+          "end": 1.02
+        },
+        {
+          "word": "it",
+          "start": 1.02,
+          "end": 1.16
+        },
+        {
+          "word": "in",
+          "start": 1.16,
+          "end": 1.32
+        },
+        {
+          "word": "Sam's",
+          "start": 1.32,
+          "end": 1.7
+        },
+        {
+          "word": "class",
+          "start": 1.7,
+          "end": 1.98
+        },
+        {
+          "word": "They",
+          "start": 2.74,
+          "end": 2.84
+        },
+        {
+          "word": "have",
+          "start": 2.84,
+          "end": 3.0
+        },
+        {
+          "word": "a",
+          "start": 3.0,
+          "end": 3.12
+        },
+        {
+          "word": "snack",
+          "start": 3.12,
+          "end": 3.44
+        },
+        {
+          "word": "fund",
+          "start": 3.44,
+          "end": 3.76
+        }
+      ]
+    },
+    "c3-3": {
+      "duration": 4.48,
+      "text": "No treasurer. Every kid keeps their own copy of the money notebook.",
+      "words": [
+        {
+          "word": "No",
+          "start": 0.0,
+          "end": 0.7
+        },
+        {
+          "word": "treasurer",
+          "start": 0.8,
+          "end": 1.18
+        },
+        {
+          "word": "Every",
+          "start": 1.94,
+          "end": 2.1
+        },
+        {
+          "word": "kid",
+          "start": 2.1,
+          "end": 2.36
+        },
+        {
+          "word": "keeps",
+          "start": 2.36,
+          "end": 2.58
+        },
+        {
+          "word": "their",
+          "start": 2.58,
+          "end": 2.8
+        },
+        {
+          "word": "own",
+          "start": 2.8,
+          "end": 3.04
+        },
+        {
+          "word": "copy",
+          "start": 3.04,
+          "end": 3.38
+        },
+        {
+          "word": "of",
+          "start": 3.38,
+          "end": 3.58
+        },
+        {
+          "word": "the",
+          "start": 3.58,
+          "end": 3.7
+        },
+        {
+          "word": "money",
+          "start": 3.7,
+          "end": 3.88
+        },
+        {
+          "word": "notebook",
+          "start": 3.88,
+          "end": 4.32
+        }
+      ]
+    },
+    "c3-4": {
+      "duration": 4.96,
+      "text": "Mia pays Sam two coins. She says it out loud. Everyone writes it down.",
+      "words": [
+        {
+          "word": "Mia",
+          "start": 0.0,
+          "end": 0.68
+        },
+        {
+          "word": "pays",
+          "start": 0.68,
+          "end": 1.04
+        },
+        {
+          "word": "Sam",
+          "start": 1.04,
+          "end": 1.34
+        },
+        {
+          "word": "two",
+          "start": 1.34,
+          "end": 1.68
+        },
+        {
+          "word": "coins",
+          "start": 1.68,
+          "end": 2.1
+        },
+        {
+          "word": "She",
+          "start": 2.62,
+          "end": 2.64
+        },
+        {
+          "word": "says",
+          "start": 2.64,
+          "end": 2.84
+        },
+        {
+          "word": "it",
+          "start": 2.84,
+          "end": 2.96
+        },
+        {
+          "word": "out",
+          "start": 2.96,
+          "end": 3.08
+        },
+        {
+          "word": "loud",
+          "start": 3.08,
+          "end": 3.4
+        },
+        {
+          "word": "Everyone",
+          "start": 3.96,
+          "end": 4.16
+        },
+        {
+          "word": "writes",
+          "start": 4.16,
+          "end": 4.44
+        },
+        {
+          "word": "it",
+          "start": 4.44,
+          "end": 4.6
+        },
+        {
+          "word": "down",
+          "start": 4.6,
+          "end": 4.84
+        }
+      ]
+    },
+    "c3-5": {
+      "duration": 2.24,
+      "text": "Simple. Until Sam has an idea.",
+      "words": [
+        {
+          "word": "Simple",
+          "start": 0.0,
+          "end": 0.5
+        },
+        {
+          "word": "Until",
+          "start": 0.84,
+          "end": 1.06
+        },
+        {
+          "word": "Sam",
+          "start": 1.06,
+          "end": 1.38
+        },
+        {
+          "word": "has",
+          "start": 1.38,
+          "end": 1.62
+        },
+        {
+          "word": "an",
+          "start": 1.62,
+          "end": 1.76
+        },
+        {
+          "word": "idea",
+          "start": 1.76,
+          "end": 2.04
+        }
+      ]
+    },
+    "c3-6": {
+      "duration": 2.32,
+      "text": "I'm writing down that I have a hundred coins.",
+      "words": [
+        {
+          "word": "I'm",
+          "start": 0.0,
+          "end": 0.3
+        },
+        {
+          "word": "writing",
+          "start": 0.3,
+          "end": 0.5
+        },
+        {
+          "word": "down",
+          "start": 0.5,
+          "end": 0.82
+        },
+        {
+          "word": "that",
+          "start": 0.82,
+          "end": 0.94
+        },
+        {
+          "word": "I",
+          "start": 0.94,
+          "end": 1.06
+        },
+        {
+          "word": "have",
+          "start": 1.06,
+          "end": 1.22
+        },
+        {
+          "word": "a",
+          "start": 1.22,
+          "end": 1.32
+        },
+        {
+          "word": "hundred",
+          "start": 1.32,
+          "end": 1.54
+        },
+        {
+          "word": "coins",
+          "start": 1.54,
+          "end": 1.9
+        }
+      ]
+    },
+    "c3-7": {
+      "duration": 1.04,
+      "text": "From who?",
+      "words": [
+        {
+          "word": "From",
+          "start": 0.0,
+          "end": 0.48
+        },
+        {
+          "word": "who",
+          "start": 0.48,
+          "end": 0.74
+        }
+      ]
+    },
+    "c3-8": {
+      "duration": 1.36,
+      "text": "From... the universe.",
+      "words": [
+        {
+          "word": "From",
+          "start": 0.0,
+          "end": 0.4
+        },
+        {
+          "word": "the",
+          "start": 0.4,
+          "end": 0.6
+        },
+        {
+          "word": "universe",
+          "start": 0.6,
+          "end": 1.0
+        }
+      ]
+    },
+    "c3-9": {
+      "duration": 3.52,
+      "text": "Nobody has to argue. Every kid just checks the rules.",
+      "words": [
+        {
+          "word": "Nobody",
+          "start": 0.0,
+          "end": 0.64
+        },
+        {
+          "word": "has",
+          "start": 0.64,
+          "end": 0.9
+        },
+        {
+          "word": "to",
+          "start": 0.9,
+          "end": 1.08
+        },
+        {
+          "word": "argue",
+          "start": 1.08,
+          "end": 1.4
+        },
+        {
+          "word": "Every",
+          "start": 1.94,
+          "end": 2.1
+        },
+        {
+          "word": "kid",
+          "start": 2.1,
+          "end": 2.3
+        },
+        {
+          "word": "just",
+          "start": 2.3,
+          "end": 2.48
+        },
+        {
+          "word": "checks",
+          "start": 2.48,
+          "end": 2.74
+        },
+        {
+          "word": "the",
+          "start": 2.74,
+          "end": 2.92
+        },
+        {
+          "word": "rules",
+          "start": 2.92,
+          "end": 3.18
+        }
+      ]
+    },
+    "c3-10": {
+      "duration": 4.32,
+      "text": "Every coin needs a real history, and every move needs its owner's signature.",
+      "words": [
+        {
+          "word": "Every",
+          "start": 0.0,
+          "end": 0.3
+        },
+        {
+          "word": "coin",
+          "start": 0.3,
+          "end": 0.56
+        },
+        {
+          "word": "needs",
+          "start": 0.56,
+          "end": 0.78
+        },
+        {
+          "word": "a",
+          "start": 0.78,
+          "end": 0.92
+        },
+        {
+          "word": "real",
+          "start": 0.92,
+          "end": 1.16
+        },
+        {
+          "word": "history",
+          "start": 1.16,
+          "end": 1.62
+        },
+        {
+          "word": "and",
+          "start": 2.1,
+          "end": 2.28
+        },
+        {
+          "word": "every",
+          "start": 2.28,
+          "end": 2.6
+        },
+        {
+          "word": "move",
+          "start": 2.6,
+          "end": 2.92
+        },
+        {
+          "word": "needs",
+          "start": 2.92,
+          "end": 3.16
+        },
+        {
+          "word": "its",
+          "start": 3.16,
+          "end": 3.36
+        },
+        {
+          "word": "owner's",
+          "start": 3.36,
+          "end": 3.72
+        },
+        {
+          "word": "signature",
+          "start": 3.72,
+          "end": 4.0
+        }
+      ]
+    },
+    "c3-11": {
+      "duration": 4.64,
+      "text": "Sam's coins came from nowhere. So every single notebook says no.",
+      "words": [
+        {
+          "word": "Sam's",
+          "start": 0.0,
+          "end": 0.88
+        },
+        {
+          "word": "coins",
+          "start": 0.88,
+          "end": 1.04
+        },
+        {
+          "word": "came",
+          "start": 1.04,
+          "end": 1.34
+        },
+        {
+          "word": "from",
+          "start": 1.34,
+          "end": 1.54
+        },
+        {
+          "word": "nowhere",
+          "start": 1.54,
+          "end": 1.92
+        },
+        {
+          "word": "So",
+          "start": 2.44,
+          "end": 2.76
+        },
+        {
+          "word": "every",
+          "start": 2.76,
+          "end": 3.14
+        },
+        {
+          "word": "single",
+          "start": 3.14,
+          "end": 3.44
+        },
+        {
+          "word": "notebook",
+          "start": 3.44,
+          "end": 3.8
+        },
+        {
+          "word": "says",
+          "start": 3.8,
+          "end": 4.08
+        },
+        {
+          "word": "no",
+          "start": 4.08,
+          "end": 4.38
+        }
+      ]
+    },
+    "c3-12": {
+      "duration": 6.0,
+      "text": "No boss, no treasurer, everybody checking everything. That's what decentralized means.",
+      "words": [
+        {
+          "word": "No",
+          "start": 0.0,
+          "end": 0.58
+        },
+        {
+          "word": "boss",
+          "start": 0.58,
+          "end": 0.9
+        },
+        {
+          "word": "no",
+          "start": 1.3,
+          "end": 1.5
+        },
+        {
+          "word": "treasurer",
+          "start": 1.5,
+          "end": 1.9
+        },
+        {
+          "word": "everybody",
+          "start": 2.34,
+          "end": 2.56
+        },
+        {
+          "word": "checking",
+          "start": 2.56,
+          "end": 3.0
+        },
+        {
+          "word": "everything",
+          "start": 3.0,
+          "end": 3.66
+        },
+        {
+          "word": "That's",
+          "start": 4.3,
+          "end": 4.7
+        },
+        {
+          "word": "what",
+          "start": 4.7,
+          "end": 4.8
+        },
+        {
+          "word": "decentralized",
+          "start": 4.8,
+          "end": 5.28
+        },
+        {
+          "word": "means",
+          "start": 5.28,
+          "end": 5.78
+        }
+      ]
+    },
+    "c3-13": {
+      "duration": 5.52,
+      "text": "Bitcoin does this with computers worldwide. Each keeps a copy. Each one checks.",
+      "words": [
+        {
+          "word": "Bitcoin",
+          "start": 0.0,
+          "end": 0.62
+        },
+        {
+          "word": "does",
+          "start": 0.62,
+          "end": 0.96
+        },
+        {
+          "word": "this",
+          "start": 0.96,
+          "end": 1.16
+        },
+        {
+          "word": "with",
+          "start": 1.16,
+          "end": 1.36
+        },
+        {
+          "word": "computers",
+          "start": 1.36,
+          "end": 1.7
+        },
+        {
+          "word": "worldwide",
+          "start": 1.7,
+          "end": 2.34
+        },
+        {
+          "word": "Each",
+          "start": 2.34,
+          "end": 3.18
+        },
+        {
+          "word": "keeps",
+          "start": 3.18,
+          "end": 3.48
+        },
+        {
+          "word": "a",
+          "start": 3.48,
+          "end": 3.64
+        },
+        {
+          "word": "copy",
+          "start": 3.64,
+          "end": 4.0
+        },
+        {
+          "word": "Each",
+          "start": 4.0,
+          "end": 4.58
+        },
+        {
+          "word": "one",
+          "start": 4.58,
+          "end": 4.82
+        },
+        {
+          "word": "checks",
+          "start": 4.82,
+          "end": 5.16
+        }
+      ]
+    },
+    "c3-14": {
+      "duration": 4.0,
+      "text": "Payments get bundled into pages. Bitcoin calls them blocks.",
+      "words": [
+        {
+          "word": "Payments",
+          "start": 0.0,
+          "end": 0.66
+        },
+        {
+          "word": "get",
+          "start": 0.66,
+          "end": 0.88
+        },
+        {
+          "word": "bundled",
+          "start": 0.88,
+          "end": 1.26
+        },
+        {
+          "word": "into",
+          "start": 1.26,
+          "end": 1.54
+        },
+        {
+          "word": "pages",
+          "start": 1.54,
+          "end": 2.04
+        },
+        {
+          "word": "Bitcoin",
+          "start": 2.74,
+          "end": 2.8
+        },
+        {
+          "word": "calls",
+          "start": 2.8,
+          "end": 3.14
+        },
+        {
+          "word": "them",
+          "start": 3.14,
+          "end": 3.36
+        },
+        {
+          "word": "blocks",
+          "start": 3.36,
+          "end": 3.7
+        }
+      ]
+    },
+    "c3-15": {
+      "duration": 2.96,
+      "text": "And each page carries a fingerprint of the page before it.",
+      "words": [
+        {
+          "word": "And",
+          "start": 0.0,
+          "end": 0.2
+        },
+        {
+          "word": "each",
+          "start": 0.2,
+          "end": 0.44
+        },
+        {
+          "word": "page",
+          "start": 0.44,
+          "end": 0.78
+        },
+        {
+          "word": "carries",
+          "start": 0.78,
+          "end": 1.2
+        },
+        {
+          "word": "a",
+          "start": 1.2,
+          "end": 1.4
+        },
+        {
+          "word": "fingerprint",
+          "start": 1.4,
+          "end": 1.72
+        },
+        {
+          "word": "of",
+          "start": 1.72,
+          "end": 2.0
+        },
+        {
+          "word": "the",
+          "start": 2.0,
+          "end": 2.12
+        },
+        {
+          "word": "page",
+          "start": 2.12,
+          "end": 2.34
+        },
+        {
+          "word": "before",
+          "start": 2.34,
+          "end": 2.64
+        },
+        {
+          "word": "it",
+          "start": 2.64,
+          "end": 2.84
+        }
+      ]
+    },
+    "c3-16": {
+      "duration": 2.32,
+      "text": "A short code made from everything on it.",
+      "words": [
+        {
+          "word": "A",
+          "start": 0.0,
+          "end": 0.18
+        },
+        {
+          "word": "short",
+          "start": 0.18,
+          "end": 0.5
+        },
+        {
+          "word": "code",
+          "start": 0.5,
+          "end": 0.86
+        },
+        {
+          "word": "made",
+          "start": 0.86,
+          "end": 1.1
+        },
+        {
+          "word": "from",
+          "start": 1.1,
+          "end": 1.36
+        },
+        {
+          "word": "everything",
+          "start": 1.36,
+          "end": 1.7
+        },
+        {
+          "word": "on",
+          "start": 1.7,
+          "end": 2.02
+        },
+        {
+          "word": "it",
+          "start": 2.02,
+          "end": 2.2
+        }
+      ]
+    },
+    "c3-17": {
+      "duration": 4.8,
+      "text": "So if Sam sneaks back and changes one old page, its fingerprint changes.",
+      "words": [
+        {
+          "word": "So",
+          "start": 0.0,
+          "end": 0.54
+        },
+        {
+          "word": "if",
+          "start": 0.54,
+          "end": 0.7
+        },
+        {
+          "word": "Sam",
+          "start": 0.7,
+          "end": 0.94
+        },
+        {
+          "word": "sneaks",
+          "start": 0.94,
+          "end": 1.36
+        },
+        {
+          "word": "back",
+          "start": 1.36,
+          "end": 1.64
+        },
+        {
+          "word": "and",
+          "start": 1.64,
+          "end": 1.84
+        },
+        {
+          "word": "changes",
+          "start": 1.84,
+          "end": 2.16
+        },
+        {
+          "word": "one",
+          "start": 2.16,
+          "end": 2.54
+        },
+        {
+          "word": "old",
+          "start": 2.54,
+          "end": 2.82
+        },
+        {
+          "word": "page",
+          "start": 2.82,
+          "end": 3.12
+        },
+        {
+          "word": "its",
+          "start": 3.12,
+          "end": 3.64
+        },
+        {
+          "word": "fingerprint",
+          "start": 3.64,
+          "end": 3.98
+        },
+        {
+          "word": "changes",
+          "start": 3.98,
+          "end": 4.52
+        }
+      ]
+    },
+    "c3-18": {
+      "duration": 4.0,
+      "text": "Then the next page stops matching. And the next. Busted.",
+      "words": [
+        {
+          "word": "Then",
+          "start": 0.0,
+          "end": 0.68
+        },
+        {
+          "word": "the",
+          "start": 0.68,
+          "end": 0.82
+        },
+        {
+          "word": "next",
+          "start": 0.82,
+          "end": 1.04
+        },
+        {
+          "word": "page",
+          "start": 1.04,
+          "end": 1.3
+        },
+        {
+          "word": "stops",
+          "start": 1.3,
+          "end": 1.58
+        },
+        {
+          "word": "matching",
+          "start": 1.58,
+          "end": 2.08
+        },
+        {
+          "word": "And",
+          "start": 2.4,
+          "end": 2.48
+        },
+        {
+          "word": "the",
+          "start": 2.48,
+          "end": 2.6
+        },
+        {
+          "word": "next",
+          "start": 2.6,
+          "end": 2.98
+        },
+        {
+          "word": "Busted",
+          "start": 3.5,
+          "end": 3.78
+        }
+      ]
+    },
+    "c3-19": {
+      "duration": 4.88,
+      "text": "That's a blockchain: pages chained together, so nobody can quietly swap one out.",
+      "words": [
+        {
+          "word": "That's",
+          "start": 0.0,
+          "end": 0.66
+        },
+        {
+          "word": "a",
+          "start": 0.66,
+          "end": 0.76
+        },
+        {
+          "word": "blockchain",
+          "start": 0.76,
+          "end": 1.24
+        },
+        {
+          "word": "pages",
+          "start": 1.74,
+          "end": 1.88
+        },
+        {
+          "word": "chained",
+          "start": 1.88,
+          "end": 2.24
+        },
+        {
+          "word": "together",
+          "start": 2.24,
+          "end": 2.64
+        },
+        {
+          "word": "so",
+          "start": 2.64,
+          "end": 3.12
+        },
+        {
+          "word": "nobody",
+          "start": 3.12,
+          "end": 3.38
+        },
+        {
+          "word": "can",
+          "start": 3.38,
+          "end": 3.62
+        },
+        {
+          "word": "quietly",
+          "start": 3.62,
+          "end": 3.96
+        },
+        {
+          "word": "swap",
+          "start": 3.96,
+          "end": 4.3
+        },
+        {
+          "word": "one",
+          "start": 4.3,
+          "end": 4.5
+        },
+        {
+          "word": "out",
+          "start": 4.5,
+          "end": 4.76
+        }
+      ]
+    },
+    "c3-20": {
+      "duration": 3.76,
+      "text": "Oh, and crypto wallets? There are no coins in them.",
+      "words": [
+        {
+          "word": "Oh",
+          "start": 0.0,
+          "end": 0.7
+        },
+        {
+          "word": "and",
+          "start": 1.08,
+          "end": 1.26
+        },
+        {
+          "word": "crypto",
+          "start": 1.26,
+          "end": 1.54
+        },
+        {
+          "word": "wallets",
+          "start": 1.54,
+          "end": 1.94
+        },
+        {
+          "word": "There",
+          "start": 2.56,
+          "end": 2.66
+        },
+        {
+          "word": "are",
+          "start": 2.66,
+          "end": 2.78
+        },
+        {
+          "word": "no",
+          "start": 2.78,
+          "end": 2.96
+        },
+        {
+          "word": "coins",
+          "start": 2.96,
+          "end": 3.22
+        },
+        {
+          "word": "in",
+          "start": 3.22,
+          "end": 3.48
+        },
+        {
+          "word": "them",
+          "start": 3.48,
+          "end": 3.64
+        }
+      ]
+    },
+    "c3-21": {
+      "duration": 4.4,
+      "text": "The coins live in the shared notebook. Your wallet holds the key that signs for them.",
+      "words": [
+        {
+          "word": "The",
+          "start": 0.0,
+          "end": 0.18
+        },
+        {
+          "word": "coins",
+          "start": 0.18,
+          "end": 0.44
+        },
+        {
+          "word": "live",
+          "start": 0.44,
+          "end": 0.78
+        },
+        {
+          "word": "in",
+          "start": 0.78,
+          "end": 0.96
+        },
+        {
+          "word": "the",
+          "start": 0.96,
+          "end": 1.08
+        },
+        {
+          "word": "shared",
+          "start": 1.08,
+          "end": 1.32
+        },
+        {
+          "word": "notebook",
+          "start": 1.32,
+          "end": 1.76
+        },
+        {
+          "word": "Your",
+          "start": 2.18,
+          "end": 2.26
+        },
+        {
+          "word": "wallet",
+          "start": 2.26,
+          "end": 2.58
+        },
+        {
+          "word": "holds",
+          "start": 2.58,
+          "end": 2.9
+        },
+        {
+          "word": "the",
+          "start": 2.9,
+          "end": 3.12
+        },
+        {
+          "word": "key",
+          "start": 3.12,
+          "end": 3.28
+        },
+        {
+          "word": "that",
+          "start": 3.28,
+          "end": 3.46
+        },
+        {
+          "word": "signs",
+          "start": 3.46,
+          "end": 3.74
+        },
+        {
+          "word": "for",
+          "start": 3.74,
+          "end": 4.0
+        },
+        {
+          "word": "them",
+          "start": 4.0,
+          "end": 4.22
+        }
+      ]
+    },
+    "c3-23": {
+      "duration": 6.16,
+      "text": "And anyone can read the notebook. Every payment, ever. Just codes, no names.",
+      "words": [
+        {
+          "word": "And",
+          "start": 0.0,
+          "end": 0.38
+        },
+        {
+          "word": "anyone",
+          "start": 0.38,
+          "end": 0.7
+        },
+        {
+          "word": "can",
+          "start": 0.7,
+          "end": 0.94
+        },
+        {
+          "word": "read",
+          "start": 0.94,
+          "end": 1.16
+        },
+        {
+          "word": "the",
+          "start": 1.16,
+          "end": 1.3
+        },
+        {
+          "word": "notebook",
+          "start": 1.3,
+          "end": 1.64
+        },
+        {
+          "word": "Every",
+          "start": 2.24,
+          "end": 2.38
+        },
+        {
+          "word": "payment",
+          "start": 2.38,
+          "end": 2.72
+        },
+        {
+          "word": "ever",
+          "start": 3.24,
+          "end": 3.44
+        },
+        {
+          "word": "Just",
+          "start": 4.2,
+          "end": 4.4
+        },
+        {
+          "word": "codes",
+          "start": 4.4,
+          "end": 4.84
+        },
+        {
+          "word": "no",
+          "start": 5.32,
+          "end": 5.56
+        },
+        {
+          "word": "names",
+          "start": 5.56,
+          "end": 5.88
+        }
+      ]
+    },
+    "c3-24": {
+      "duration": 1.84,
+      "text": "So it's private... ish.",
+      "words": [
+        {
+          "word": "So",
+          "start": 0.0,
+          "end": 0.36
+        },
+        {
+          "word": "it's",
+          "start": 0.36,
+          "end": 0.68
+        },
+        {
+          "word": "private",
+          "start": 0.68,
+          "end": 1.04
+        },
+        {
+          "word": "ish",
+          "start": 1.04,
+          "end": 1.54
+        }
+      ]
+    },
+    "c3-25": {
+      "duration": 3.92,
+      "text": "If someone links a code to you, they can trace its whole history.",
+      "words": [
+        {
+          "word": "If",
+          "start": 0.0,
+          "end": 0.52
+        },
+        {
+          "word": "someone",
+          "start": 0.52,
+          "end": 0.8
+        },
+        {
+          "word": "links",
+          "start": 0.8,
+          "end": 1.06
+        },
+        {
+          "word": "a",
+          "start": 1.06,
+          "end": 1.24
+        },
+        {
+          "word": "code",
+          "start": 1.24,
+          "end": 1.42
+        },
+        {
+          "word": "to",
+          "start": 1.42,
+          "end": 1.64
+        },
+        {
+          "word": "you",
+          "start": 1.64,
+          "end": 1.94
+        },
+        {
+          "word": "they",
+          "start": 2.16,
+          "end": 2.3
+        },
+        {
+          "word": "can",
+          "start": 2.3,
+          "end": 2.44
+        },
+        {
+          "word": "trace",
+          "start": 2.44,
+          "end": 2.76
+        },
+        {
+          "word": "its",
+          "start": 2.76,
+          "end": 2.96
+        },
+        {
+          "word": "whole",
+          "start": 2.96,
+          "end": 3.26
+        },
+        {
+          "word": "history",
+          "start": 3.26,
+          "end": 3.64
+        }
+      ]
+    },
+    "c3-26": {
+      "duration": 3.76,
+      "text": "Less invisibility cloak. More mask in your own neighborhood.",
+      "words": [
+        {
+          "word": "Less",
+          "start": 0.0,
+          "end": 0.38
+        },
+        {
+          "word": "invisibility",
+          "start": 0.38,
+          "end": 1.26
+        },
+        {
+          "word": "cloak",
+          "start": 1.26,
+          "end": 1.58
+        },
+        {
+          "word": "More",
+          "start": 1.96,
+          "end": 2.2
+        },
+        {
+          "word": "mask",
+          "start": 2.2,
+          "end": 2.56
+        },
+        {
+          "word": "in",
+          "start": 2.56,
+          "end": 2.76
+        },
+        {
+          "word": "your",
+          "start": 2.76,
+          "end": 2.86
+        },
+        {
+          "word": "own",
+          "start": 2.86,
+          "end": 3.04
+        },
+        {
+          "word": "neighborhood",
+          "start": 3.04,
+          "end": 3.38
+        }
+      ]
+    },
+    "c4-1": {
+      "duration": 4.24,
+      "text": "Okay, but if everybody has a copy, who gets to write the next page?",
+      "words": [
+        {
+          "word": "Okay",
+          "start": 0.0,
+          "end": 0.54
+        },
+        {
+          "word": "but",
+          "start": 0.82,
+          "end": 0.96
+        },
+        {
+          "word": "if",
+          "start": 0.96,
+          "end": 1.1
+        },
+        {
+          "word": "everybody",
+          "start": 1.1,
+          "end": 1.46
+        },
+        {
+          "word": "has",
+          "start": 1.46,
+          "end": 1.78
+        },
+        {
+          "word": "a",
+          "start": 1.78,
+          "end": 1.92
+        },
+        {
+          "word": "copy",
+          "start": 1.92,
+          "end": 2.24
+        },
+        {
+          "word": "who",
+          "start": 2.66,
+          "end": 2.76
+        },
+        {
+          "word": "gets",
+          "start": 2.76,
+          "end": 2.94
+        },
+        {
+          "word": "to",
+          "start": 2.94,
+          "end": 3.16
+        },
+        {
+          "word": "write",
+          "start": 3.16,
+          "end": 3.32
+        },
+        {
+          "word": "the",
+          "start": 3.32,
+          "end": 3.48
+        },
+        {
+          "word": "next",
+          "start": 3.48,
+          "end": 3.72
+        },
+        {
+          "word": "page",
+          "start": 3.72,
+          "end": 3.98
+        }
+      ]
+    },
+    "c4-2": {
+      "duration": 3.6,
+      "text": "Bitcoin turns it into a race. A ridiculous guessing game.",
+      "words": [
+        {
+          "word": "Bitcoin",
+          "start": 0.0,
+          "end": 0.52
+        },
+        {
+          "word": "turns",
+          "start": 0.52,
+          "end": 0.82
+        },
+        {
+          "word": "it",
+          "start": 0.82,
+          "end": 0.98
+        },
+        {
+          "word": "into",
+          "start": 0.98,
+          "end": 1.18
+        },
+        {
+          "word": "a",
+          "start": 1.18,
+          "end": 1.38
+        },
+        {
+          "word": "race",
+          "start": 1.38,
+          "end": 1.64
+        },
+        {
+          "word": "A",
+          "start": 2.2,
+          "end": 2.26
+        },
+        {
+          "word": "ridiculous",
+          "start": 2.26,
+          "end": 2.64
+        },
+        {
+          "word": "guessing",
+          "start": 2.64,
+          "end": 3.12
+        },
+        {
+          "word": "game",
+          "start": 3.12,
+          "end": 3.5
+        }
+      ]
+    },
+    "c4-3": {
+      "duration": 4.0,
+      "text": "Computers hunt for a winning number. No shortcut, just guessing.",
+      "words": [
+        {
+          "word": "Computers",
+          "start": 0.0,
+          "end": 0.8
+        },
+        {
+          "word": "hunt",
+          "start": 0.8,
+          "end": 0.96
+        },
+        {
+          "word": "for",
+          "start": 0.96,
+          "end": 1.2
+        },
+        {
+          "word": "a",
+          "start": 1.2,
+          "end": 1.36
+        },
+        {
+          "word": "winning",
+          "start": 1.36,
+          "end": 1.52
+        },
+        {
+          "word": "number",
+          "start": 1.52,
+          "end": 1.92
+        },
+        {
+          "word": "No",
+          "start": 2.36,
+          "end": 2.54
+        },
+        {
+          "word": "shortcut",
+          "start": 2.54,
+          "end": 2.94
+        },
+        {
+          "word": "just",
+          "start": 3.36,
+          "end": 3.52
+        },
+        {
+          "word": "guessing",
+          "start": 3.52,
+          "end": 3.82
+        }
+      ]
+    },
+    "c4-4": {
+      "duration": 5.44,
+      "text": "And guess. And guess. Over and over, absurdly fast.",
+      "words": [
+        {
+          "word": "And",
+          "start": 0.0,
+          "end": 0.56
+        },
+        {
+          "word": "guess",
+          "start": 0.56,
+          "end": 0.88
+        },
+        {
+          "word": "And",
+          "start": 1.62,
+          "end": 1.78
+        },
+        {
+          "word": "guess",
+          "start": 1.78,
+          "end": 2.32
+        },
+        {
+          "word": "Over",
+          "start": 2.88,
+          "end": 3.24
+        },
+        {
+          "word": "and",
+          "start": 3.24,
+          "end": 3.48
+        },
+        {
+          "word": "over",
+          "start": 3.48,
+          "end": 3.84
+        },
+        {
+          "word": "absurdly",
+          "start": 4.22,
+          "end": 4.94
+        },
+        {
+          "word": "fast",
+          "start": 4.94,
+          "end": 5.22
+        }
+      ]
+    },
+    "c4-5": {
+      "duration": 5.2,
+      "text": "Whoever finds one first adds the page, and earns new bitcoins plus sending fees.",
+      "words": [
+        {
+          "word": "Whoever",
+          "start": 0.0,
+          "end": 0.5
+        },
+        {
+          "word": "finds",
+          "start": 0.5,
+          "end": 0.84
+        },
+        {
+          "word": "one",
+          "start": 0.84,
+          "end": 1.1
+        },
+        {
+          "word": "first",
+          "start": 1.1,
+          "end": 1.44
+        },
+        {
+          "word": "adds",
+          "start": 1.44,
+          "end": 1.84
+        },
+        {
+          "word": "the",
+          "start": 1.84,
+          "end": 2.02
+        },
+        {
+          "word": "page",
+          "start": 2.02,
+          "end": 2.38
+        },
+        {
+          "word": "and",
+          "start": 2.38,
+          "end": 2.94
+        },
+        {
+          "word": "earns",
+          "start": 2.94,
+          "end": 3.16
+        },
+        {
+          "word": "new",
+          "start": 3.16,
+          "end": 3.46
+        },
+        {
+          "word": "bitcoins",
+          "start": 3.46,
+          "end": 3.86
+        },
+        {
+          "word": "plus",
+          "start": 3.86,
+          "end": 4.26
+        },
+        {
+          "word": "sending",
+          "start": 4.26,
+          "end": 4.62
+        },
+        {
+          "word": "fees",
+          "start": 4.62,
+          "end": 4.9
+        }
+      ]
+    },
+    "c4-6": {
+      "duration": 6.0,
+      "text": "That's mining. Satoshi compared it to digging for gold, except the shovel is electricity.",
+      "words": [
+        {
+          "word": "That's",
+          "start": 0.0,
+          "end": 0.76
+        },
+        {
+          "word": "mining",
+          "start": 0.76,
+          "end": 1.14
+        },
+        {
+          "word": "Satoshi",
+          "start": 2.04,
+          "end": 2.16
+        },
+        {
+          "word": "compared",
+          "start": 2.16,
+          "end": 2.68
+        },
+        {
+          "word": "it",
+          "start": 2.68,
+          "end": 2.86
+        },
+        {
+          "word": "to",
+          "start": 2.86,
+          "end": 3.0
+        },
+        {
+          "word": "digging",
+          "start": 3.0,
+          "end": 3.24
+        },
+        {
+          "word": "for",
+          "start": 3.24,
+          "end": 3.54
+        },
+        {
+          "word": "gold",
+          "start": 3.54,
+          "end": 3.96
+        },
+        {
+          "word": "except",
+          "start": 4.2,
+          "end": 4.5
+        },
+        {
+          "word": "the",
+          "start": 4.5,
+          "end": 4.66
+        },
+        {
+          "word": "shovel",
+          "start": 4.66,
+          "end": 4.96
+        },
+        {
+          "word": "is",
+          "start": 4.96,
+          "end": 5.16
+        },
+        {
+          "word": "electricity",
+          "start": 5.16,
+          "end": 5.62
+        }
+      ]
+    },
+    "c4-7": {
+      "duration": 5.36,
+      "text": "A new page lands about every ten minutes. If miners speed up, the puzzle gets harder.",
+      "words": [
+        {
+          "word": "A",
+          "start": 0.0,
+          "end": 0.34
+        },
+        {
+          "word": "new",
+          "start": 0.34,
+          "end": 0.54
+        },
+        {
+          "word": "page",
+          "start": 0.54,
+          "end": 0.8
+        },
+        {
+          "word": "lands",
+          "start": 0.8,
+          "end": 1.12
+        },
+        {
+          "word": "about",
+          "start": 1.12,
+          "end": 1.38
+        },
+        {
+          "word": "every",
+          "start": 1.38,
+          "end": 1.8
+        },
+        {
+          "word": "ten",
+          "start": 1.8,
+          "end": 2.12
+        },
+        {
+          "word": "minutes",
+          "start": 2.12,
+          "end": 2.48
+        },
+        {
+          "word": "If",
+          "start": 2.98,
+          "end": 3.12
+        },
+        {
+          "word": "miners",
+          "start": 3.12,
+          "end": 3.4
+        },
+        {
+          "word": "speed",
+          "start": 3.4,
+          "end": 3.76
+        },
+        {
+          "word": "up",
+          "start": 3.76,
+          "end": 3.98
+        },
+        {
+          "word": "the",
+          "start": 4.28,
+          "end": 4.38
+        },
+        {
+          "word": "puzzle",
+          "start": 4.38,
+          "end": 4.62
+        },
+        {
+          "word": "gets",
+          "start": 4.62,
+          "end": 4.84
+        },
+        {
+          "word": "harder",
+          "start": 4.84,
+          "end": 5.16
+        }
+      ]
+    },
+    "c4-12": {
+      "duration": 4.64,
+      "text": "Naturally, Sam has a new plan. Go back and rewrite an old page.",
+      "words": [
+        {
+          "word": "Naturally",
+          "start": 0.0,
+          "end": 0.84
+        },
+        {
+          "word": "Sam",
+          "start": 1.28,
+          "end": 1.3
+        },
+        {
+          "word": "has",
+          "start": 1.3,
+          "end": 1.5
+        },
+        {
+          "word": "a",
+          "start": 1.5,
+          "end": 1.66
+        },
+        {
+          "word": "new",
+          "start": 1.66,
+          "end": 1.82
+        },
+        {
+          "word": "plan",
+          "start": 1.82,
+          "end": 2.16
+        },
+        {
+          "word": "Go",
+          "start": 2.8,
+          "end": 2.9
+        },
+        {
+          "word": "back",
+          "start": 2.9,
+          "end": 3.14
+        },
+        {
+          "word": "and",
+          "start": 3.14,
+          "end": 3.3
+        },
+        {
+          "word": "rewrite",
+          "start": 3.3,
+          "end": 3.64
+        },
+        {
+          "word": "an",
+          "start": 3.64,
+          "end": 3.8
+        },
+        {
+          "word": "old",
+          "start": 3.8,
+          "end": 4.02
+        },
+        {
+          "word": "page",
+          "start": 4.02,
+          "end": 4.36
+        }
+      ]
+    },
+    "c4-13": {
+      "duration": 5.2,
+      "text": "He'd have to redo the guessing for that page, and every page after. Faster than everyone.",
+      "words": [
+        {
+          "word": "He'd",
+          "start": 0.0,
+          "end": 0.36
+        },
+        {
+          "word": "have",
+          "start": 0.36,
+          "end": 0.5
+        },
+        {
+          "word": "to",
+          "start": 0.5,
+          "end": 0.66
+        },
+        {
+          "word": "redo",
+          "start": 0.66,
+          "end": 1.02
+        },
+        {
+          "word": "the",
+          "start": 1.02,
+          "end": 1.14
+        },
+        {
+          "word": "guessing",
+          "start": 1.14,
+          "end": 1.42
+        },
+        {
+          "word": "for",
+          "start": 1.42,
+          "end": 1.66
+        },
+        {
+          "word": "that",
+          "start": 1.66,
+          "end": 1.82
+        },
+        {
+          "word": "page",
+          "start": 1.82,
+          "end": 2.16
+        },
+        {
+          "word": "and",
+          "start": 2.52,
+          "end": 2.68
+        },
+        {
+          "word": "every",
+          "start": 2.68,
+          "end": 2.94
+        },
+        {
+          "word": "page",
+          "start": 2.94,
+          "end": 3.22
+        },
+        {
+          "word": "after",
+          "start": 3.22,
+          "end": 3.6
+        },
+        {
+          "word": "Faster",
+          "start": 4.12,
+          "end": 4.36
+        },
+        {
+          "word": "than",
+          "start": 4.36,
+          "end": 4.66
+        },
+        {
+          "word": "everyone",
+          "start": 4.66,
+          "end": 5.0
+        }
+      ]
+    },
+    "c4-15": {
+      "duration": 5.36,
+      "text": "To pull that off reliably, he'd need more computer power than all the honest miners combined.",
+      "words": [
+        {
+          "word": "To",
+          "start": 0.0,
+          "end": 0.56
+        },
+        {
+          "word": "pull",
+          "start": 0.56,
+          "end": 0.74
+        },
+        {
+          "word": "that",
+          "start": 0.74,
+          "end": 0.9
+        },
+        {
+          "word": "off",
+          "start": 0.9,
+          "end": 1.08
+        },
+        {
+          "word": "reliably",
+          "start": 1.08,
+          "end": 1.56
+        },
+        {
+          "word": "he'd",
+          "start": 2.06,
+          "end": 2.16
+        },
+        {
+          "word": "need",
+          "start": 2.16,
+          "end": 2.32
+        },
+        {
+          "word": "more",
+          "start": 2.32,
+          "end": 2.56
+        },
+        {
+          "word": "computer",
+          "start": 2.56,
+          "end": 2.94
+        },
+        {
+          "word": "power",
+          "start": 2.94,
+          "end": 3.28
+        },
+        {
+          "word": "than",
+          "start": 3.28,
+          "end": 3.52
+        },
+        {
+          "word": "all",
+          "start": 3.52,
+          "end": 3.78
+        },
+        {
+          "word": "the",
+          "start": 3.78,
+          "end": 3.92
+        },
+        {
+          "word": "honest",
+          "start": 3.92,
+          "end": 4.3
+        },
+        {
+          "word": "miners",
+          "start": 4.3,
+          "end": 4.58
+        },
+        {
+          "word": "combined",
+          "start": 4.58,
+          "end": 5.1
+        }
+      ]
+    },
+    "c4-16": {
+      "duration": 6.64,
+      "text": "And even then, he couldn't take your coins. At most, he could try to undo his own recent payment.",
+      "words": [
+        {
+          "word": "And",
+          "start": 0.0,
+          "end": 0.56
+        },
+        {
+          "word": "even",
+          "start": 0.56,
+          "end": 0.84
+        },
+        {
+          "word": "then",
+          "start": 0.84,
+          "end": 1.2
+        },
+        {
+          "word": "he",
+          "start": 1.46,
+          "end": 1.74
+        },
+        {
+          "word": "couldn't",
+          "start": 1.74,
+          "end": 2.1
+        },
+        {
+          "word": "take",
+          "start": 2.1,
+          "end": 2.28
+        },
+        {
+          "word": "your",
+          "start": 2.28,
+          "end": 2.44
+        },
+        {
+          "word": "coins",
+          "start": 2.44,
+          "end": 2.84
+        },
+        {
+          "word": "At",
+          "start": 3.4,
+          "end": 3.56
+        },
+        {
+          "word": "most",
+          "start": 3.56,
+          "end": 3.82
+        },
+        {
+          "word": "he",
+          "start": 4.24,
+          "end": 4.42
+        },
+        {
+          "word": "could",
+          "start": 4.42,
+          "end": 4.58
+        },
+        {
+          "word": "try",
+          "start": 4.58,
+          "end": 4.8
+        },
+        {
+          "word": "to",
+          "start": 4.8,
+          "end": 4.92
+        },
+        {
+          "word": "undo",
+          "start": 4.92,
+          "end": 5.2
+        },
+        {
+          "word": "his",
+          "start": 5.2,
+          "end": 5.44
+        },
+        {
+          "word": "own",
+          "start": 5.44,
+          "end": 5.68
+        },
+        {
+          "word": "recent",
+          "start": 5.68,
+          "end": 6.04
+        },
+        {
+          "word": "payment",
+          "start": 6.04,
+          "end": 6.38
+        }
+      ]
+    },
+    "c4-17": {
+      "duration": 4.48,
+      "text": "Sam, buddy. With that much power, playing fair would probably pay you more.",
+      "words": [
+        {
+          "word": "Sam",
+          "start": 0.0,
+          "end": 0.7
+        },
+        {
+          "word": "buddy",
+          "start": 0.7,
+          "end": 0.94
+        },
+        {
+          "word": "With",
+          "start": 1.38,
+          "end": 1.56
+        },
+        {
+          "word": "that",
+          "start": 1.56,
+          "end": 1.72
+        },
+        {
+          "word": "much",
+          "start": 1.72,
+          "end": 1.92
+        },
+        {
+          "word": "power",
+          "start": 1.92,
+          "end": 2.32
+        },
+        {
+          "word": "playing",
+          "start": 2.6,
+          "end": 2.74
+        },
+        {
+          "word": "fair",
+          "start": 2.74,
+          "end": 3.04
+        },
+        {
+          "word": "would",
+          "start": 3.04,
+          "end": 3.26
+        },
+        {
+          "word": "probably",
+          "start": 3.26,
+          "end": 3.6
+        },
+        {
+          "word": "pay",
+          "start": 3.6,
+          "end": 3.94
+        },
+        {
+          "word": "you",
+          "start": 3.94,
+          "end": 4.1
+        },
+        {
+          "word": "more",
+          "start": 4.1,
+          "end": 4.34
+        }
+      ]
+    },
+    "c4-18": {
+      "duration": 3.92,
+      "text": "Being hard to get is something Bitcoin shares with Yap's stones.",
+      "words": [
+        {
+          "word": "Being",
+          "start": 0.0,
+          "end": 0.56
+        },
+        {
+          "word": "hard",
+          "start": 0.56,
+          "end": 0.8
+        },
+        {
+          "word": "to",
+          "start": 0.8,
+          "end": 0.96
+        },
+        {
+          "word": "get",
+          "start": 0.96,
+          "end": 1.16
+        },
+        {
+          "word": "is",
+          "start": 1.16,
+          "end": 1.36
+        },
+        {
+          "word": "something",
+          "start": 1.36,
+          "end": 1.7
+        },
+        {
+          "word": "Bitcoin",
+          "start": 1.7,
+          "end": 2.16
+        },
+        {
+          "word": "shares",
+          "start": 2.16,
+          "end": 2.58
+        },
+        {
+          "word": "with",
+          "start": 2.58,
+          "end": 2.88
+        },
+        {
+          "word": "Yap's",
+          "start": 2.88,
+          "end": 3.32
+        },
+        {
+          "word": "stones",
+          "start": 3.32,
+          "end": 3.58
+        }
+      ]
+    },
+    "c4-19": {
+      "duration": 4.0,
+      "text": "The rules say there will never be more than 21 million bitcoins.",
+      "words": [
+        {
+          "word": "The",
+          "start": 0.0,
+          "end": 0.54
+        },
+        {
+          "word": "rules",
+          "start": 0.54,
+          "end": 0.78
+        },
+        {
+          "word": "say",
+          "start": 0.78,
+          "end": 1.06
+        },
+        {
+          "word": "there",
+          "start": 1.06,
+          "end": 1.24
+        },
+        {
+          "word": "will",
+          "start": 1.24,
+          "end": 1.38
+        },
+        {
+          "word": "never",
+          "start": 1.38,
+          "end": 1.64
+        },
+        {
+          "word": "be",
+          "start": 1.64,
+          "end": 1.86
+        },
+        {
+          "word": "more",
+          "start": 1.86,
+          "end": 2.06
+        },
+        {
+          "word": "than",
+          "start": 2.06,
+          "end": 2.26
+        },
+        {
+          "word": "21",
+          "start": 2.26,
+          "end": 2.66
+        },
+        {
+          "word": "million",
+          "start": 2.66,
+          "end": 3.22
+        },
+        {
+          "word": "bitcoins",
+          "start": 3.22,
+          "end": 3.66
+        }
+      ]
+    },
+    "c4-20": {
+      "duration": 4.96,
+      "text": "The new bitcoins started at 50 a page. About every four years, it's cut in half.",
+      "words": [
+        {
+          "word": "The",
+          "start": 0.0,
+          "end": 0.46
+        },
+        {
+          "word": "new",
+          "start": 0.46,
+          "end": 0.62
+        },
+        {
+          "word": "bitcoins",
+          "start": 0.62,
+          "end": 1.0
+        },
+        {
+          "word": "started",
+          "start": 1.0,
+          "end": 1.4
+        },
+        {
+          "word": "at",
+          "start": 1.4,
+          "end": 1.6
+        },
+        {
+          "word": "50",
+          "start": 1.6,
+          "end": 1.94
+        },
+        {
+          "word": "a",
+          "start": 1.94,
+          "end": 2.06
+        },
+        {
+          "word": "page",
+          "start": 2.06,
+          "end": 2.44
+        },
+        {
+          "word": "About",
+          "start": 2.86,
+          "end": 3.02
+        },
+        {
+          "word": "every",
+          "start": 3.02,
+          "end": 3.3
+        },
+        {
+          "word": "four",
+          "start": 3.3,
+          "end": 3.54
+        },
+        {
+          "word": "years",
+          "start": 3.54,
+          "end": 3.82
+        },
+        {
+          "word": "it's",
+          "start": 4.1,
+          "end": 4.24
+        },
+        {
+          "word": "cut",
+          "start": 4.24,
+          "end": 4.4
+        },
+        {
+          "word": "in",
+          "start": 4.4,
+          "end": 4.56
+        },
+        {
+          "word": "half",
+          "start": 4.56,
+          "end": 4.82
+        }
+      ]
+    },
+    "c4-21": {
+      "duration": 4.72,
+      "text": "It's called the halving. The last bitcoin should arrive around the year 2140.",
+      "words": [
+        {
+          "word": "It's",
+          "start": 0.0,
+          "end": 0.56
+        },
+        {
+          "word": "called",
+          "start": 0.56,
+          "end": 0.76
+        },
+        {
+          "word": "the",
+          "start": 0.76,
+          "end": 0.92
+        },
+        {
+          "word": "halving",
+          "start": 0.92,
+          "end": 1.42
+        },
+        {
+          "word": "The",
+          "start": 1.42,
+          "end": 1.96
+        },
+        {
+          "word": "last",
+          "start": 1.96,
+          "end": 2.22
+        },
+        {
+          "word": "bitcoin",
+          "start": 2.22,
+          "end": 2.58
+        },
+        {
+          "word": "should",
+          "start": 2.58,
+          "end": 2.8
+        },
+        {
+          "word": "arrive",
+          "start": 2.8,
+          "end": 3.1
+        },
+        {
+          "word": "around",
+          "start": 3.1,
+          "end": 3.36
+        },
+        {
+          "word": "the",
+          "start": 3.36,
+          "end": 3.5
+        },
+        {
+          "word": "year",
+          "start": 3.5,
+          "end": 3.64
+        },
+        {
+          "word": "2140",
+          "start": 3.64,
+          "end": 4.34
+        }
+      ]
+    },
+    "c4-22": {
+      "duration": 2.48,
+      "text": "So. Not a problem for this week.",
+      "words": [
+        {
+          "word": "So",
+          "start": 0.0,
+          "end": 0.46
+        },
+        {
+          "word": "Not",
+          "start": 0.96,
+          "end": 1.16
+        },
+        {
+          "word": "a",
+          "start": 1.16,
+          "end": 1.3
+        },
+        {
+          "word": "problem",
+          "start": 1.3,
+          "end": 1.52
+        },
+        {
+          "word": "for",
+          "start": 1.52,
+          "end": 1.78
+        },
+        {
+          "word": "this",
+          "start": 1.78,
+          "end": 1.96
+        },
+        {
+          "word": "week",
+          "start": 1.96,
+          "end": 2.22
+        }
+      ]
+    },
+    "c5-1": {
+      "duration": 4.08,
+      "text": "So now you know how it works. But why would anyone pay real money for it?",
+      "words": [
+        {
+          "word": "So",
+          "start": 0.0,
+          "end": 0.36
+        },
+        {
+          "word": "now",
+          "start": 0.36,
+          "end": 0.54
+        },
+        {
+          "word": "you",
+          "start": 0.54,
+          "end": 0.7
+        },
+        {
+          "word": "know",
+          "start": 0.7,
+          "end": 0.84
+        },
+        {
+          "word": "how",
+          "start": 0.84,
+          "end": 1.02
+        },
+        {
+          "word": "it",
+          "start": 1.02,
+          "end": 1.18
+        },
+        {
+          "word": "works",
+          "start": 1.18,
+          "end": 1.52
+        },
+        {
+          "word": "But",
+          "start": 1.86,
+          "end": 2.06
+        },
+        {
+          "word": "why",
+          "start": 2.06,
+          "end": 2.32
+        },
+        {
+          "word": "would",
+          "start": 2.32,
+          "end": 2.5
+        },
+        {
+          "word": "anyone",
+          "start": 2.5,
+          "end": 2.82
+        },
+        {
+          "word": "pay",
+          "start": 2.82,
+          "end": 3.12
+        },
+        {
+          "word": "real",
+          "start": 3.12,
+          "end": 3.38
+        },
+        {
+          "word": "money",
+          "start": 3.38,
+          "end": 3.56
+        },
+        {
+          "word": "for",
+          "start": 3.56,
+          "end": 3.84
+        },
+        {
+          "word": "it",
+          "start": 3.84,
+          "end": 3.98
+        }
+      ]
+    },
+    "c5-2": {
+      "duration": 4.32,
+      "text": "Same reason the underwater stone worked. People agree it's valuable.",
+      "words": [
+        {
+          "word": "Same",
+          "start": 0.0,
+          "end": 0.74
+        },
+        {
+          "word": "reason",
+          "start": 0.74,
+          "end": 1.02
+        },
+        {
+          "word": "the",
+          "start": 1.02,
+          "end": 1.26
+        },
+        {
+          "word": "underwater",
+          "start": 1.26,
+          "end": 1.68
+        },
+        {
+          "word": "stone",
+          "start": 1.68,
+          "end": 2.06
+        },
+        {
+          "word": "worked",
+          "start": 2.06,
+          "end": 2.5
+        },
+        {
+          "word": "People",
+          "start": 3.0,
+          "end": 3.16
+        },
+        {
+          "word": "agree",
+          "start": 3.16,
+          "end": 3.46
+        },
+        {
+          "word": "it's",
+          "start": 3.46,
+          "end": 3.72
+        },
+        {
+          "word": "valuable",
+          "start": 3.72,
+          "end": 4.1
+        }
+      ]
+    },
+    "c5-3": {
+      "duration": 4.96,
+      "text": "And they've got reasons. Nobody can just decide to print more. It's very hard to fake.",
+      "words": [
+        {
+          "word": "And",
+          "start": 0.0,
+          "end": 0.18
+        },
+        {
+          "word": "they've",
+          "start": 0.18,
+          "end": 0.38
+        },
+        {
+          "word": "got",
+          "start": 0.38,
+          "end": 0.52
+        },
+        {
+          "word": "reasons",
+          "start": 0.52,
+          "end": 0.94
+        },
+        {
+          "word": "Nobody",
+          "start": 1.58,
+          "end": 1.74
+        },
+        {
+          "word": "can",
+          "start": 1.74,
+          "end": 2.02
+        },
+        {
+          "word": "just",
+          "start": 2.02,
+          "end": 2.18
+        },
+        {
+          "word": "decide",
+          "start": 2.18,
+          "end": 2.52
+        },
+        {
+          "word": "to",
+          "start": 2.52,
+          "end": 2.7
+        },
+        {
+          "word": "print",
+          "start": 2.7,
+          "end": 2.88
+        },
+        {
+          "word": "more",
+          "start": 2.88,
+          "end": 3.16
+        },
+        {
+          "word": "It's",
+          "start": 3.68,
+          "end": 3.84
+        },
+        {
+          "word": "very",
+          "start": 3.84,
+          "end": 4.14
+        },
+        {
+          "word": "hard",
+          "start": 4.14,
+          "end": 4.4
+        },
+        {
+          "word": "to",
+          "start": 4.4,
+          "end": 4.58
+        },
+        {
+          "word": "fake",
+          "start": 4.58,
+          "end": 4.8
+        }
+      ]
+    },
+    "c5-4": {
+      "duration": 3.12,
+      "text": "And it crosses the world, no bank required.",
+      "words": [
+        {
+          "word": "And",
+          "start": 0.0,
+          "end": 0.32
+        },
+        {
+          "word": "it",
+          "start": 0.32,
+          "end": 0.42
+        },
+        {
+          "word": "crosses",
+          "start": 0.42,
+          "end": 0.74
+        },
+        {
+          "word": "the",
+          "start": 0.74,
+          "end": 0.98
+        },
+        {
+          "word": "world",
+          "start": 0.98,
+          "end": 1.34
+        },
+        {
+          "word": "no",
+          "start": 1.88,
+          "end": 2.08
+        },
+        {
+          "word": "bank",
+          "start": 2.08,
+          "end": 2.32
+        },
+        {
+          "word": "required",
+          "start": 2.32,
+          "end": 2.84
+        }
+      ]
+    },
+    "c5-5": {
+      "duration": 3.76,
+      "text": "It's a bit like gold. Gold isn't valuable because it's shiny.",
+      "words": [
+        {
+          "word": "It's",
+          "start": 0.0,
+          "end": 0.56
+        },
+        {
+          "word": "a",
+          "start": 0.56,
+          "end": 0.62
+        },
+        {
+          "word": "bit",
+          "start": 0.62,
+          "end": 0.74
+        },
+        {
+          "word": "like",
+          "start": 0.74,
+          "end": 0.96
+        },
+        {
+          "word": "gold",
+          "start": 0.96,
+          "end": 1.32
+        },
+        {
+          "word": "Gold",
+          "start": 2.06,
+          "end": 2.06
+        },
+        {
+          "word": "isn't",
+          "start": 2.06,
+          "end": 2.4
+        },
+        {
+          "word": "valuable",
+          "start": 2.4,
+          "end": 2.68
+        },
+        {
+          "word": "because",
+          "start": 2.68,
+          "end": 3.04
+        },
+        {
+          "word": "it's",
+          "start": 3.04,
+          "end": 3.3
+        },
+        {
+          "word": "shiny",
+          "start": 3.3,
+          "end": 3.52
+        }
+      ]
+    },
+    "c5-6": {
+      "duration": 5.2,
+      "text": "Okay, partly because it's shiny. But also because it's rare, and it lasts.",
+      "words": [
+        {
+          "word": "Okay",
+          "start": 0.0,
+          "end": 0.5
+        },
+        {
+          "word": "partly",
+          "start": 0.86,
+          "end": 1.22
+        },
+        {
+          "word": "because",
+          "start": 1.22,
+          "end": 1.58
+        },
+        {
+          "word": "it's",
+          "start": 1.58,
+          "end": 1.82
+        },
+        {
+          "word": "shiny",
+          "start": 1.82,
+          "end": 2.1
+        },
+        {
+          "word": "But",
+          "start": 2.1,
+          "end": 2.66
+        },
+        {
+          "word": "also",
+          "start": 2.66,
+          "end": 3.02
+        },
+        {
+          "word": "because",
+          "start": 3.02,
+          "end": 3.34
+        },
+        {
+          "word": "it's",
+          "start": 3.34,
+          "end": 3.54
+        },
+        {
+          "word": "rare",
+          "start": 3.54,
+          "end": 3.8
+        },
+        {
+          "word": "and",
+          "start": 3.8,
+          "end": 4.34
+        },
+        {
+          "word": "it",
+          "start": 4.34,
+          "end": 4.44
+        },
+        {
+          "word": "lasts",
+          "start": 4.44,
+          "end": 4.8
+        }
+      ]
+    },
+    "c5-7": {
+      "duration": 5.76,
+      "text": "But it didn't start out valuable. In 2010, bitcoins were worth almost nothing.",
+      "words": [
+        {
+          "word": "But",
+          "start": 0.0,
+          "end": 0.48
+        },
+        {
+          "word": "it",
+          "start": 0.48,
+          "end": 0.6
+        },
+        {
+          "word": "didn't",
+          "start": 0.6,
+          "end": 1.0
+        },
+        {
+          "word": "start",
+          "start": 1.0,
+          "end": 1.18
+        },
+        {
+          "word": "out",
+          "start": 1.18,
+          "end": 1.4
+        },
+        {
+          "word": "valuable",
+          "start": 1.4,
+          "end": 1.9
+        },
+        {
+          "word": "In",
+          "start": 1.9,
+          "end": 2.56
+        },
+        {
+          "word": "2010",
+          "start": 2.56,
+          "end": 3.3
+        },
+        {
+          "word": "bitcoins",
+          "start": 3.3,
+          "end": 4.12
+        },
+        {
+          "word": "were",
+          "start": 4.12,
+          "end": 4.42
+        },
+        {
+          "word": "worth",
+          "start": 4.42,
+          "end": 4.66
+        },
+        {
+          "word": "almost",
+          "start": 4.66,
+          "end": 4.98
+        },
+        {
+          "word": "nothing",
+          "start": 4.98,
+          "end": 5.48
+        }
+      ]
+    },
+    "c5-8": {
+      "duration": 5.2,
+      "text": "A man in Florida posted an offer. 10,000 bitcoins for two large pizzas.",
+      "words": [
+        {
+          "word": "A",
+          "start": 0.0,
+          "end": 0.52
+        },
+        {
+          "word": "man",
+          "start": 0.52,
+          "end": 0.76
+        },
+        {
+          "word": "in",
+          "start": 0.76,
+          "end": 0.94
+        },
+        {
+          "word": "Florida",
+          "start": 0.94,
+          "end": 1.24
+        },
+        {
+          "word": "posted",
+          "start": 1.24,
+          "end": 1.64
+        },
+        {
+          "word": "an",
+          "start": 1.64,
+          "end": 1.86
+        },
+        {
+          "word": "offer",
+          "start": 1.86,
+          "end": 2.22
+        },
+        {
+          "word": "10",
+          "start": 2.7,
+          "end": 2.9
+        },
+        {
+          "word": "000",
+          "start": 2.9,
+          "end": 3.32
+        },
+        {
+          "word": "bitcoins",
+          "start": 3.32,
+          "end": 3.68
+        },
+        {
+          "word": "for",
+          "start": 3.68,
+          "end": 3.96
+        },
+        {
+          "word": "two",
+          "start": 3.96,
+          "end": 4.22
+        },
+        {
+          "word": "large",
+          "start": 4.22,
+          "end": 4.56
+        },
+        {
+          "word": "pizzas",
+          "start": 4.56,
+          "end": 5.02
+        }
+      ]
+    },
+    "c5-9": {
+      "duration": 2.64,
+      "text": "Someone took the deal. Everyone was happy.",
+      "words": [
+        {
+          "word": "Someone",
+          "start": 0.0,
+          "end": 0.56
+        },
+        {
+          "word": "took",
+          "start": 0.56,
+          "end": 0.8
+        },
+        {
+          "word": "the",
+          "start": 0.8,
+          "end": 0.98
+        },
+        {
+          "word": "deal",
+          "start": 0.98,
+          "end": 1.28
+        },
+        {
+          "word": "Everyone",
+          "start": 1.74,
+          "end": 1.88
+        },
+        {
+          "word": "was",
+          "start": 1.88,
+          "end": 2.14
+        },
+        {
+          "word": "happy",
+          "start": 2.14,
+          "end": 2.48
+        }
+      ]
+    },
+    "c5-11": {
+      "duration": 6.24,
+      "text": "Years later? Many millions. For two pizzas. I really hope they were good pizzas.",
+      "words": [
+        {
+          "word": "Years",
+          "start": 0.0,
+          "end": 0.66
+        },
+        {
+          "word": "later",
+          "start": 0.66,
+          "end": 1.08
+        },
+        {
+          "word": "Many",
+          "start": 1.08,
+          "end": 1.9
+        },
+        {
+          "word": "millions",
+          "start": 1.9,
+          "end": 2.4
+        },
+        {
+          "word": "For",
+          "start": 2.4,
+          "end": 2.96
+        },
+        {
+          "word": "two",
+          "start": 2.96,
+          "end": 3.32
+        },
+        {
+          "word": "pizzas",
+          "start": 3.32,
+          "end": 4.0
+        },
+        {
+          "word": "I",
+          "start": 4.0,
+          "end": 4.46
+        },
+        {
+          "word": "really",
+          "start": 4.46,
+          "end": 4.76
+        },
+        {
+          "word": "hope",
+          "start": 4.76,
+          "end": 5.04
+        },
+        {
+          "word": "they",
+          "start": 5.04,
+          "end": 5.24
+        },
+        {
+          "word": "were",
+          "start": 5.24,
+          "end": 5.36
+        },
+        {
+          "word": "good",
+          "start": 5.36,
+          "end": 5.58
+        },
+        {
+          "word": "pizzas",
+          "start": 5.58,
+          "end": 6.12
+        }
+      ]
+    },
+    "c5-12": {
+      "duration": 3.68,
+      "text": "And that brings us to Sam's favorite hobby: checking the price.",
+      "words": [
+        {
+          "word": "And",
+          "start": 0.0,
+          "end": 0.22
+        },
+        {
+          "word": "that",
+          "start": 0.22,
+          "end": 0.42
+        },
+        {
+          "word": "brings",
+          "start": 0.42,
+          "end": 0.66
+        },
+        {
+          "word": "us",
+          "start": 0.66,
+          "end": 0.88
+        },
+        {
+          "word": "to",
+          "start": 0.88,
+          "end": 1.1
+        },
+        {
+          "word": "Sam's",
+          "start": 1.1,
+          "end": 1.82
+        },
+        {
+          "word": "favorite",
+          "start": 1.82,
+          "end": 1.82
+        },
+        {
+          "word": "hobby",
+          "start": 1.82,
+          "end": 2.2
+        },
+        {
+          "word": "checking",
+          "start": 2.72,
+          "end": 2.84
+        },
+        {
+          "word": "the",
+          "start": 2.84,
+          "end": 3.08
+        },
+        {
+          "word": "price",
+          "start": 3.08,
+          "end": 3.34
+        }
+      ]
+    },
+    "c5-12b": {
+      "duration": 6.08,
+      "text": "At breakfast, Sam's rich. By lunch, a bit less rich. By dinner, he's not talking about it.",
+      "words": [
+        {
+          "word": "At",
+          "start": 0.0,
+          "end": 0.5
+        },
+        {
+          "word": "breakfast",
+          "start": 0.5,
+          "end": 0.96
+        },
+        {
+          "word": "Sam's",
+          "start": 1.58,
+          "end": 1.76
+        },
+        {
+          "word": "rich",
+          "start": 1.76,
+          "end": 2.0
+        },
+        {
+          "word": "By",
+          "start": 2.6,
+          "end": 2.68
+        },
+        {
+          "word": "lunch",
+          "start": 2.68,
+          "end": 2.9
+        },
+        {
+          "word": "a",
+          "start": 3.2,
+          "end": 3.2
+        },
+        {
+          "word": "bit",
+          "start": 3.2,
+          "end": 3.32
+        },
+        {
+          "word": "less",
+          "start": 3.32,
+          "end": 3.56
+        },
+        {
+          "word": "rich",
+          "start": 3.56,
+          "end": 3.84
+        },
+        {
+          "word": "By",
+          "start": 4.18,
+          "end": 4.32
+        },
+        {
+          "word": "dinner",
+          "start": 4.32,
+          "end": 4.52
+        },
+        {
+          "word": "he's",
+          "start": 4.92,
+          "end": 5.08
+        },
+        {
+          "word": "not",
+          "start": 5.08,
+          "end": 5.26
+        },
+        {
+          "word": "talking",
+          "start": 5.26,
+          "end": 5.62
+        },
+        {
+          "word": "about",
+          "start": 5.62,
+          "end": 5.88
+        },
+        {
+          "word": "it",
+          "start": 5.88,
+          "end": 6.02
+        }
+      ]
+    },
+    "c5-13": {
+      "duration": 4.8,
+      "text": "A price is just what buyers and sellers agree on. Picture a lemonade stand.",
+      "words": [
+        {
+          "word": "A",
+          "start": 0.0,
+          "end": 0.48
+        },
+        {
+          "word": "price",
+          "start": 0.48,
+          "end": 0.8
+        },
+        {
+          "word": "is",
+          "start": 0.8,
+          "end": 1.1
+        },
+        {
+          "word": "just",
+          "start": 1.1,
+          "end": 1.3
+        },
+        {
+          "word": "what",
+          "start": 1.3,
+          "end": 1.52
+        },
+        {
+          "word": "buyers",
+          "start": 1.52,
+          "end": 1.84
+        },
+        {
+          "word": "and",
+          "start": 1.84,
+          "end": 2.04
+        },
+        {
+          "word": "sellers",
+          "start": 2.04,
+          "end": 2.4
+        },
+        {
+          "word": "agree",
+          "start": 2.4,
+          "end": 2.68
+        },
+        {
+          "word": "on",
+          "start": 2.68,
+          "end": 3.06
+        },
+        {
+          "word": "Picture",
+          "start": 3.72,
+          "end": 3.72
+        },
+        {
+          "word": "a",
+          "start": 3.72,
+          "end": 3.9
+        },
+        {
+          "word": "lemonade",
+          "start": 3.9,
+          "end": 4.24
+        },
+        {
+          "word": "stand",
+          "start": 4.24,
+          "end": 4.56
+        }
+      ]
+    },
+    "c5-14": {
+      "duration": 8.08,
+      "text": "Hottest day of the year? Everyone wants lemonade. Price goes up. It rains? Price goes down.",
+      "words": [
+        {
+          "word": "Hottest",
+          "start": 0.0,
+          "end": 0.7
+        },
+        {
+          "word": "day",
+          "start": 0.7,
+          "end": 0.92
+        },
+        {
+          "word": "of",
+          "start": 0.92,
+          "end": 1.06
+        },
+        {
+          "word": "the",
+          "start": 1.06,
+          "end": 1.18
+        },
+        {
+          "word": "year",
+          "start": 1.18,
+          "end": 1.5
+        },
+        {
+          "word": "Everyone",
+          "start": 2.2,
+          "end": 2.44
+        },
+        {
+          "word": "wants",
+          "start": 2.44,
+          "end": 2.84
+        },
+        {
+          "word": "lemonade",
+          "start": 2.84,
+          "end": 3.44
+        },
+        {
+          "word": "Price",
+          "start": 4.22,
+          "end": 4.34
+        },
+        {
+          "word": "goes",
+          "start": 4.34,
+          "end": 4.62
+        },
+        {
+          "word": "up",
+          "start": 4.62,
+          "end": 4.9
+        },
+        {
+          "word": "It",
+          "start": 5.44,
+          "end": 5.5
+        },
+        {
+          "word": "rains",
+          "start": 5.5,
+          "end": 5.86
+        },
+        {
+          "word": "Price",
+          "start": 6.96,
+          "end": 7.12
+        },
+        {
+          "word": "goes",
+          "start": 7.12,
+          "end": 7.44
+        },
+        {
+          "word": "down",
+          "start": 7.44,
+          "end": 7.88
+        }
+      ]
+    },
+    "c5-15": {
+      "duration": 7.04,
+      "text": "Bitcoin's supply follows fixed rules. So the price moves when buyers rush in, or sellers rush out.",
+      "words": [
+        {
+          "word": "Bitcoin's",
+          "start": 0.0,
+          "end": 0.92
+        },
+        {
+          "word": "supply",
+          "start": 0.92,
+          "end": 1.26
+        },
+        {
+          "word": "follows",
+          "start": 1.26,
+          "end": 1.72
+        },
+        {
+          "word": "fixed",
+          "start": 1.72,
+          "end": 2.04
+        },
+        {
+          "word": "rules",
+          "start": 2.04,
+          "end": 2.52
+        },
+        {
+          "word": "So",
+          "start": 3.0,
+          "end": 3.24
+        },
+        {
+          "word": "the",
+          "start": 3.24,
+          "end": 3.38
+        },
+        {
+          "word": "price",
+          "start": 3.38,
+          "end": 3.6
+        },
+        {
+          "word": "moves",
+          "start": 3.6,
+          "end": 3.98
+        },
+        {
+          "word": "when",
+          "start": 3.98,
+          "end": 4.22
+        },
+        {
+          "word": "buyers",
+          "start": 4.22,
+          "end": 4.64
+        },
+        {
+          "word": "rush",
+          "start": 4.64,
+          "end": 4.92
+        },
+        {
+          "word": "in",
+          "start": 4.92,
+          "end": 5.22
+        },
+        {
+          "word": "or",
+          "start": 5.22,
+          "end": 5.6
+        },
+        {
+          "word": "sellers",
+          "start": 5.6,
+          "end": 5.98
+        },
+        {
+          "word": "rush",
+          "start": 5.98,
+          "end": 6.5
+        },
+        {
+          "word": "out",
+          "start": 6.5,
+          "end": 6.84
+        }
+      ]
+    },
+    "c5-17": {
+      "duration": 5.36,
+      "text": "Plus, next to the world's big money markets, it's still small. Easy to push around.",
+      "words": [
+        {
+          "word": "Plus",
+          "start": 0.0,
+          "end": 0.72
+        },
+        {
+          "word": "next",
+          "start": 1.16,
+          "end": 1.32
+        },
+        {
+          "word": "to",
+          "start": 1.32,
+          "end": 1.52
+        },
+        {
+          "word": "the",
+          "start": 1.52,
+          "end": 1.62
+        },
+        {
+          "word": "world's",
+          "start": 1.62,
+          "end": 2.02
+        },
+        {
+          "word": "big",
+          "start": 2.02,
+          "end": 2.18
+        },
+        {
+          "word": "money",
+          "start": 2.18,
+          "end": 2.42
+        },
+        {
+          "word": "markets",
+          "start": 2.42,
+          "end": 2.82
+        },
+        {
+          "word": "it's",
+          "start": 3.06,
+          "end": 3.2
+        },
+        {
+          "word": "still",
+          "start": 3.2,
+          "end": 3.4
+        },
+        {
+          "word": "small",
+          "start": 3.4,
+          "end": 3.82
+        },
+        {
+          "word": "Easy",
+          "start": 4.28,
+          "end": 4.42
+        },
+        {
+          "word": "to",
+          "start": 4.42,
+          "end": 4.66
+        },
+        {
+          "word": "push",
+          "start": 4.66,
+          "end": 4.84
+        },
+        {
+          "word": "around",
+          "start": 4.84,
+          "end": 5.14
+        }
+      ]
+    },
+    "c6-1": {
+      "duration": 4.72,
+      "text": "And Bitcoin's not alone anymore. There are thousands of other cryptocurrencies.",
+      "words": [
+        {
+          "word": "And",
+          "start": 0.0,
+          "end": 0.24
+        },
+        {
+          "word": "Bitcoin's",
+          "start": 0.24,
+          "end": 0.84
+        },
+        {
+          "word": "not",
+          "start": 0.84,
+          "end": 1.02
+        },
+        {
+          "word": "alone",
+          "start": 1.02,
+          "end": 1.36
+        },
+        {
+          "word": "anymore",
+          "start": 1.36,
+          "end": 1.76
+        },
+        {
+          "word": "There",
+          "start": 2.56,
+          "end": 2.64
+        },
+        {
+          "word": "are",
+          "start": 2.64,
+          "end": 2.8
+        },
+        {
+          "word": "thousands",
+          "start": 2.8,
+          "end": 3.16
+        },
+        {
+          "word": "of",
+          "start": 3.16,
+          "end": 3.4
+        },
+        {
+          "word": "other",
+          "start": 3.4,
+          "end": 3.62
+        },
+        {
+          "word": "cryptocurrencies",
+          "start": 3.62,
+          "end": 4.1
+        }
+      ]
+    },
+    "c6-2": {
+      "duration": 4.4,
+      "text": "Bitcoin's often called digital gold. It's mostly for holding and sending.",
+      "words": [
+        {
+          "word": "Bitcoin's",
+          "start": 0.0,
+          "end": 0.92
+        },
+        {
+          "word": "often",
+          "start": 0.92,
+          "end": 1.14
+        },
+        {
+          "word": "called",
+          "start": 1.14,
+          "end": 1.48
+        },
+        {
+          "word": "digital",
+          "start": 1.48,
+          "end": 1.8
+        },
+        {
+          "word": "gold",
+          "start": 1.8,
+          "end": 2.24
+        },
+        {
+          "word": "It's",
+          "start": 2.82,
+          "end": 2.9
+        },
+        {
+          "word": "mostly",
+          "start": 2.9,
+          "end": 3.14
+        },
+        {
+          "word": "for",
+          "start": 3.14,
+          "end": 3.42
+        },
+        {
+          "word": "holding",
+          "start": 3.42,
+          "end": 3.68
+        },
+        {
+          "word": "and",
+          "start": 3.68,
+          "end": 3.86
+        },
+        {
+          "word": "sending",
+          "start": 3.86,
+          "end": 4.16
+        }
+      ]
+    },
+    "c6-3": {
+      "duration": 6.16,
+      "text": "Ethereum, launched in 2015, went bigger. Its notebook can run little programs.",
+      "words": [
+        {
+          "word": "Ethereum",
+          "start": 0.0,
+          "end": 1.0
+        },
+        {
+          "word": "launched",
+          "start": 1.5,
+          "end": 1.74
+        },
+        {
+          "word": "in",
+          "start": 1.74,
+          "end": 2.0
+        },
+        {
+          "word": "2015",
+          "start": 2.0,
+          "end": 2.58
+        },
+        {
+          "word": "went",
+          "start": 3.12,
+          "end": 3.32
+        },
+        {
+          "word": "bigger",
+          "start": 3.32,
+          "end": 3.62
+        },
+        {
+          "word": "Its",
+          "start": 4.26,
+          "end": 4.36
+        },
+        {
+          "word": "notebook",
+          "start": 4.36,
+          "end": 4.74
+        },
+        {
+          "word": "can",
+          "start": 4.74,
+          "end": 5.0
+        },
+        {
+          "word": "run",
+          "start": 5.0,
+          "end": 5.2
+        },
+        {
+          "word": "little",
+          "start": 5.2,
+          "end": 5.4
+        },
+        {
+          "word": "programs",
+          "start": 5.4,
+          "end": 5.86
+        }
+      ]
+    },
+    "c6-4": {
+      "duration": 5.44,
+      "text": "They're called smart contracts. Think vending machine. Coins in, snack out.",
+      "words": [
+        {
+          "word": "They're",
+          "start": 0.0,
+          "end": 0.68
+        },
+        {
+          "word": "called",
+          "start": 0.68,
+          "end": 0.88
+        },
+        {
+          "word": "smart",
+          "start": 0.88,
+          "end": 1.24
+        },
+        {
+          "word": "contracts",
+          "start": 1.24,
+          "end": 1.84
+        },
+        {
+          "word": "Think",
+          "start": 2.64,
+          "end": 2.64
+        },
+        {
+          "word": "vending",
+          "start": 2.64,
+          "end": 2.98
+        },
+        {
+          "word": "machine",
+          "start": 2.98,
+          "end": 3.46
+        },
+        {
+          "word": "Coins",
+          "start": 4.12,
+          "end": 4.2
+        },
+        {
+          "word": "in",
+          "start": 4.2,
+          "end": 4.5
+        },
+        {
+          "word": "snack",
+          "start": 4.78,
+          "end": 5.04
+        },
+        {
+          "word": "out",
+          "start": 5.04,
+          "end": 5.32
+        }
+      ]
+    },
+    "c6-7": {
+      "duration": 5.28,
+      "text": "Then there are stablecoins. Most are designed to stay worth about one US dollar.",
+      "words": [
+        {
+          "word": "Then",
+          "start": 0.0,
+          "end": 0.64
+        },
+        {
+          "word": "there",
+          "start": 0.64,
+          "end": 0.84
+        },
+        {
+          "word": "are",
+          "start": 0.84,
+          "end": 1.06
+        },
+        {
+          "word": "stablecoins",
+          "start": 1.06,
+          "end": 1.92
+        },
+        {
+          "word": "Most",
+          "start": 2.48,
+          "end": 2.62
+        },
+        {
+          "word": "are",
+          "start": 2.62,
+          "end": 2.82
+        },
+        {
+          "word": "designed",
+          "start": 2.82,
+          "end": 3.14
+        },
+        {
+          "word": "to",
+          "start": 3.14,
+          "end": 3.32
+        },
+        {
+          "word": "stay",
+          "start": 3.32,
+          "end": 3.58
+        },
+        {
+          "word": "worth",
+          "start": 3.58,
+          "end": 3.82
+        },
+        {
+          "word": "about",
+          "start": 3.82,
+          "end": 4.1
+        },
+        {
+          "word": "one",
+          "start": 4.1,
+          "end": 4.4
+        },
+        {
+          "word": "US",
+          "start": 4.4,
+          "end": 4.7
+        },
+        {
+          "word": "dollar",
+          "start": 4.7,
+          "end": 5.0
+        }
+      ]
+    },
+    "c6-8": {
+      "duration": 4.32,
+      "text": "Many come from a company that promises you can swap each coin back for a dollar.",
+      "words": [
+        {
+          "word": "Many",
+          "start": 0.0,
+          "end": 0.56
+        },
+        {
+          "word": "come",
+          "start": 0.56,
+          "end": 0.8
+        },
+        {
+          "word": "from",
+          "start": 0.8,
+          "end": 0.98
+        },
+        {
+          "word": "a",
+          "start": 0.98,
+          "end": 1.08
+        },
+        {
+          "word": "company",
+          "start": 1.08,
+          "end": 1.26
+        },
+        {
+          "word": "that",
+          "start": 1.26,
+          "end": 1.52
+        },
+        {
+          "word": "promises",
+          "start": 1.52,
+          "end": 1.84
+        },
+        {
+          "word": "you",
+          "start": 1.84,
+          "end": 2.1
+        },
+        {
+          "word": "can",
+          "start": 2.1,
+          "end": 2.26
+        },
+        {
+          "word": "swap",
+          "start": 2.26,
+          "end": 2.6
+        },
+        {
+          "word": "each",
+          "start": 2.6,
+          "end": 2.96
+        },
+        {
+          "word": "coin",
+          "start": 2.96,
+          "end": 3.26
+        },
+        {
+          "word": "back",
+          "start": 3.26,
+          "end": 3.52
+        },
+        {
+          "word": "for",
+          "start": 3.52,
+          "end": 3.76
+        },
+        {
+          "word": "a",
+          "start": 3.76,
+          "end": 3.86
+        },
+        {
+          "word": "dollar",
+          "start": 3.86,
+          "end": 4.04
+        }
+      ]
+    },
+    "c6-9": {
+      "duration": 6.32,
+      "text": "So it only works if its reserves, cash plus other investments, cover that. Hello again, notebook keeper.",
+      "words": [
+        {
+          "word": "So",
+          "start": 0.0,
+          "end": 0.66
+        },
+        {
+          "word": "it",
+          "start": 0.78,
+          "end": 0.8
+        },
+        {
+          "word": "only",
+          "start": 0.8,
+          "end": 1.0
+        },
+        {
+          "word": "works",
+          "start": 1.0,
+          "end": 1.24
+        },
+        {
+          "word": "if",
+          "start": 1.24,
+          "end": 1.44
+        },
+        {
+          "word": "its",
+          "start": 1.44,
+          "end": 1.58
+        },
+        {
+          "word": "reserves",
+          "start": 1.58,
+          "end": 1.94
+        },
+        {
+          "word": "cash",
+          "start": 2.26,
+          "end": 2.44
+        },
+        {
+          "word": "plus",
+          "start": 2.66,
+          "end": 2.72
+        },
+        {
+          "word": "other",
+          "start": 2.72,
+          "end": 3.0
+        },
+        {
+          "word": "investments",
+          "start": 3.0,
+          "end": 3.42
+        },
+        {
+          "word": "cover",
+          "start": 3.42,
+          "end": 3.76
+        },
+        {
+          "word": "that",
+          "start": 3.76,
+          "end": 4.1
+        },
+        {
+          "word": "Hello",
+          "start": 4.54,
+          "end": 4.74
+        },
+        {
+          "word": "again",
+          "start": 4.74,
+          "end": 5.1
+        },
+        {
+          "word": "notebook",
+          "start": 5.1,
+          "end": 5.59
+        },
+        {
+          "word": "keeper",
+          "start": 5.59,
+          "end": 6.08
+        }
+      ]
+    },
+    "c6-12": {
+      "duration": 1.44,
+      "text": "Now, the fine print.",
+      "words": [
+        {
+          "word": "Now",
+          "start": 0.0,
+          "end": 0.38
+        },
+        {
+          "word": "the",
+          "start": 0.6,
+          "end": 0.68
+        },
+        {
+          "word": "fine",
+          "start": 0.68,
+          "end": 0.94
+        },
+        {
+          "word": "print",
+          "start": 0.94,
+          "end": 1.22
+        }
+      ]
+    },
+    "c6-13": {
+      "duration": 6.64,
+      "text": "One. There's no 'forgot password' button. Sam wrote his key on a sticky note. Then lost the sticky note.",
+      "words": [
+        {
+          "word": "One",
+          "start": 0.0,
+          "end": 1.32
+        },
+        {
+          "word": "There's",
+          "start": 1.32,
+          "end": 1.52
+        },
+        {
+          "word": "no",
+          "start": 1.52,
+          "end": 1.72
+        },
+        {
+          "word": "'forgot",
+          "start": 1.72,
+          "end": 2.09
+        },
+        {
+          "word": "password'",
+          "start": 2.09,
+          "end": 2.46
+        },
+        {
+          "word": "button",
+          "start": 2.46,
+          "end": 2.84
+        },
+        {
+          "word": "Sam",
+          "start": 3.54,
+          "end": 3.64
+        },
+        {
+          "word": "wrote",
+          "start": 3.64,
+          "end": 3.84
+        },
+        {
+          "word": "his",
+          "start": 3.84,
+          "end": 4.04
+        },
+        {
+          "word": "key",
+          "start": 4.04,
+          "end": 4.26
+        },
+        {
+          "word": "on",
+          "start": 4.26,
+          "end": 4.44
+        },
+        {
+          "word": "a",
+          "start": 4.44,
+          "end": 4.58
+        },
+        {
+          "word": "sticky",
+          "start": 4.58,
+          "end": 4.76
+        },
+        {
+          "word": "note",
+          "start": 4.76,
+          "end": 5.08
+        },
+        {
+          "word": "Then",
+          "start": 5.42,
+          "end": 5.64
+        },
+        {
+          "word": "lost",
+          "start": 5.64,
+          "end": 5.94
+        },
+        {
+          "word": "the",
+          "start": 5.94,
+          "end": 6.18
+        },
+        {
+          "word": "sticky",
+          "start": 6.18,
+          "end": 6.4
+        },
+        {
+          "word": "note",
+          "start": 6.4,
+          "end": 6.62
+        }
+      ]
+    },
+    "c6-13b": {
+      "duration": 3.28,
+      "text": "With no backup copy, those coins are stuck for good.",
+      "words": [
+        {
+          "word": "With",
+          "start": 0.0,
+          "end": 0.32
+        },
+        {
+          "word": "no",
+          "start": 0.32,
+          "end": 0.68
+        },
+        {
+          "word": "backup",
+          "start": 0.68,
+          "end": 1.02
+        },
+        {
+          "word": "copy",
+          "start": 1.02,
+          "end": 1.46
+        },
+        {
+          "word": "those",
+          "start": 1.72,
+          "end": 1.92
+        },
+        {
+          "word": "coins",
+          "start": 1.92,
+          "end": 2.22
+        },
+        {
+          "word": "are",
+          "start": 2.22,
+          "end": 2.38
+        },
+        {
+          "word": "stuck",
+          "start": 2.38,
+          "end": 2.64
+        },
+        {
+          "word": "for",
+          "start": 2.64,
+          "end": 2.86
+        },
+        {
+          "word": "good",
+          "start": 2.86,
+          "end": 3.08
+        }
+      ]
+    },
+    "c6-14": {
+      "duration": 4.64,
+      "text": "It's the sea stone again. Except this time, nobody can ever trade it.",
+      "words": [
+        {
+          "word": "It's",
+          "start": 0.0,
+          "end": 0.54
+        },
+        {
+          "word": "the",
+          "start": 0.54,
+          "end": 0.66
+        },
+        {
+          "word": "sea",
+          "start": 0.66,
+          "end": 0.9
+        },
+        {
+          "word": "stone",
+          "start": 0.9,
+          "end": 1.18
+        },
+        {
+          "word": "again",
+          "start": 1.18,
+          "end": 1.7
+        },
+        {
+          "word": "Except",
+          "start": 1.82,
+          "end": 2.08
+        },
+        {
+          "word": "this",
+          "start": 2.08,
+          "end": 2.3
+        },
+        {
+          "word": "time",
+          "start": 2.3,
+          "end": 2.62
+        },
+        {
+          "word": "nobody",
+          "start": 3.2,
+          "end": 3.38
+        },
+        {
+          "word": "can",
+          "start": 3.38,
+          "end": 3.66
+        },
+        {
+          "word": "ever",
+          "start": 3.66,
+          "end": 3.98
+        },
+        {
+          "word": "trade",
+          "start": 3.98,
+          "end": 4.3
+        },
+        {
+          "word": "it",
+          "start": 4.3,
+          "end": 4.5
+        }
+      ]
+    },
+    "c6-15": {
+      "duration": 4.48,
+      "text": "Two. Once a payment's confirmed, there's no undo button.",
+      "words": [
+        {
+          "word": "Two",
+          "start": 0.0,
+          "end": 1.46
+        },
+        {
+          "word": "Once",
+          "start": 1.46,
+          "end": 1.64
+        },
+        {
+          "word": "a",
+          "start": 1.64,
+          "end": 1.78
+        },
+        {
+          "word": "payment's",
+          "start": 1.78,
+          "end": 2.2
+        },
+        {
+          "word": "confirmed",
+          "start": 2.2,
+          "end": 2.62
+        },
+        {
+          "word": "there's",
+          "start": 3.16,
+          "end": 3.34
+        },
+        {
+          "word": "no",
+          "start": 3.34,
+          "end": 3.6
+        },
+        {
+          "word": "undo",
+          "start": 3.6,
+          "end": 3.94
+        },
+        {
+          "word": "button",
+          "start": 3.94,
+          "end": 4.28
+        }
+      ]
+    },
+    "c6-15b": {
+      "duration": 5.28,
+      "text": "Only the person who got the coins can send them back. Scammers, oddly, don't.",
+      "words": [
+        {
+          "word": "Only",
+          "start": 0.0,
+          "end": 0.58
+        },
+        {
+          "word": "the",
+          "start": 0.58,
+          "end": 0.8
+        },
+        {
+          "word": "person",
+          "start": 0.8,
+          "end": 1.02
+        },
+        {
+          "word": "who",
+          "start": 1.02,
+          "end": 1.3
+        },
+        {
+          "word": "got",
+          "start": 1.3,
+          "end": 1.44
+        },
+        {
+          "word": "the",
+          "start": 1.44,
+          "end": 1.62
+        },
+        {
+          "word": "coins",
+          "start": 1.62,
+          "end": 1.92
+        },
+        {
+          "word": "can",
+          "start": 1.92,
+          "end": 2.18
+        },
+        {
+          "word": "send",
+          "start": 2.18,
+          "end": 2.42
+        },
+        {
+          "word": "them",
+          "start": 2.42,
+          "end": 2.58
+        },
+        {
+          "word": "back",
+          "start": 2.58,
+          "end": 2.96
+        },
+        {
+          "word": "Scammers",
+          "start": 3.72,
+          "end": 3.96
+        },
+        {
+          "word": "oddly",
+          "start": 4.28,
+          "end": 4.64
+        },
+        {
+          "word": "don't",
+          "start": 4.82,
+          "end": 5.26
+        }
+      ]
+    },
+    "c6-16": {
+      "duration": 5.68,
+      "text": "Three. The blockchain is very hard to cheat. Some apps and websites around it got hacked.",
+      "words": [
+        {
+          "word": "Three",
+          "start": 0.0,
+          "end": 1.32
+        },
+        {
+          "word": "The",
+          "start": 1.32,
+          "end": 1.42
+        },
+        {
+          "word": "blockchain",
+          "start": 1.42,
+          "end": 1.76
+        },
+        {
+          "word": "is",
+          "start": 1.76,
+          "end": 2.02
+        },
+        {
+          "word": "very",
+          "start": 2.02,
+          "end": 2.32
+        },
+        {
+          "word": "hard",
+          "start": 2.32,
+          "end": 2.6
+        },
+        {
+          "word": "to",
+          "start": 2.6,
+          "end": 2.78
+        },
+        {
+          "word": "cheat",
+          "start": 2.78,
+          "end": 3.12
+        },
+        {
+          "word": "Some",
+          "start": 3.7,
+          "end": 3.84
+        },
+        {
+          "word": "apps",
+          "start": 3.84,
+          "end": 4.08
+        },
+        {
+          "word": "and",
+          "start": 4.08,
+          "end": 4.34
+        },
+        {
+          "word": "websites",
+          "start": 4.34,
+          "end": 4.6
+        },
+        {
+          "word": "around",
+          "start": 4.6,
+          "end": 4.98
+        },
+        {
+          "word": "it",
+          "start": 4.98,
+          "end": 5.14
+        },
+        {
+          "word": "got",
+          "start": 5.14,
+          "end": 5.26
+        },
+        {
+          "word": "hacked",
+          "start": 5.26,
+          "end": 5.56
+        }
+      ]
+    },
+    "c6-17": {
+      "duration": 3.92,
+      "text": "Four. The price swings. Ask Sam at dinnertime.",
+      "words": [
+        {
+          "word": "Four",
+          "start": 0.0,
+          "end": 1.1
+        },
+        {
+          "word": "The",
+          "start": 1.1,
+          "end": 1.2
+        },
+        {
+          "word": "price",
+          "start": 1.2,
+          "end": 1.44
+        },
+        {
+          "word": "swings",
+          "start": 1.44,
+          "end": 1.9
+        },
+        {
+          "word": "Ask",
+          "start": 2.54,
+          "end": 2.72
+        },
+        {
+          "word": "Sam",
+          "start": 2.72,
+          "end": 3.1
+        },
+        {
+          "word": "at",
+          "start": 3.1,
+          "end": 3.32
+        },
+        {
+          "word": "dinnertime",
+          "start": 3.32,
+          "end": 3.84
+        }
+      ]
+    },
+    "c6-18": {
+      "duration": 3.44,
+      "text": "Five. Bitcoin mining uses a lot of electricity.",
+      "words": [
+        {
+          "word": "Five",
+          "start": 0.0,
+          "end": 1.48
+        },
+        {
+          "word": "Bitcoin",
+          "start": 1.48,
+          "end": 1.5
+        },
+        {
+          "word": "mining",
+          "start": 1.5,
+          "end": 1.82
+        },
+        {
+          "word": "uses",
+          "start": 1.82,
+          "end": 2.12
+        },
+        {
+          "word": "a",
+          "start": 2.12,
+          "end": 2.34
+        },
+        {
+          "word": "lot",
+          "start": 2.34,
+          "end": 2.56
+        },
+        {
+          "word": "of",
+          "start": 2.56,
+          "end": 2.7
+        },
+        {
+          "word": "electricity",
+          "start": 2.7,
+          "end": 3.12
+        }
+      ]
+    },
+    "c6-19": {
+      "duration": 5.12,
+      "text": "One US estimate put its 2023 use near Greece's. Maybe Australia's.",
+      "words": [
+        {
+          "word": "One",
+          "start": 0.0,
+          "end": 0.7
+        },
+        {
+          "word": "US",
+          "start": 0.7,
+          "end": 1.32
+        },
+        {
+          "word": "estimate",
+          "start": 1.32,
+          "end": 1.48
+        },
+        {
+          "word": "put",
+          "start": 1.48,
+          "end": 1.72
+        },
+        {
+          "word": "its",
+          "start": 1.72,
+          "end": 1.9
+        },
+        {
+          "word": "2023",
+          "start": 1.9,
+          "end": 2.66
+        },
+        {
+          "word": "use",
+          "start": 2.66,
+          "end": 3.02
+        },
+        {
+          "word": "near",
+          "start": 3.02,
+          "end": 3.28
+        },
+        {
+          "word": "Greece's",
+          "start": 3.28,
+          "end": 3.88
+        },
+        {
+          "word": "Maybe",
+          "start": 4.12,
+          "end": 4.4
+        },
+        {
+          "word": "Australia's",
+          "start": 4.4,
+          "end": 5.1
+        }
+      ]
+    },
+    "c6-20": {
+      "duration": 7.68,
+      "text": "Not every coin mines, though. Ethereum quit in 2022, cutting its energy use an estimated 99.95%.",
+      "words": [
+        {
+          "word": "Not",
+          "start": 0.0,
+          "end": 0.6
+        },
+        {
+          "word": "every",
+          "start": 0.6,
+          "end": 0.92
+        },
+        {
+          "word": "coin",
+          "start": 0.92,
+          "end": 1.14
+        },
+        {
+          "word": "mines",
+          "start": 1.14,
+          "end": 1.46
+        },
+        {
+          "word": "though",
+          "start": 1.86,
+          "end": 1.86
+        },
+        {
+          "word": "Ethereum",
+          "start": 2.28,
+          "end": 2.52
+        },
+        {
+          "word": "quit",
+          "start": 2.52,
+          "end": 2.8
+        },
+        {
+          "word": "in",
+          "start": 2.8,
+          "end": 2.96
+        },
+        {
+          "word": "2022",
+          "start": 2.96,
+          "end": 3.52
+        },
+        {
+          "word": "cutting",
+          "start": 4.1,
+          "end": 4.24
+        },
+        {
+          "word": "its",
+          "start": 4.24,
+          "end": 4.44
+        },
+        {
+          "word": "energy",
+          "start": 4.44,
+          "end": 4.7
+        },
+        {
+          "word": "use",
+          "start": 4.7,
+          "end": 4.98
+        },
+        {
+          "word": "an",
+          "start": 4.98,
+          "end": 5.14
+        },
+        {
+          "word": "estimated",
+          "start": 5.14,
+          "end": 5.58
+        },
+        {
+          "word": "99",
+          "start": 5.58,
+          "end": 6.12
+        },
+        {
+          "word": "95",
+          "start": 6.12,
+          "end": 7.46
+        }
+      ]
+    },
+    "c6-21": {
+      "duration": 5.2,
+      "text": "Good or bad? Not my job today. And this isn't buying advice, either way.",
+      "words": [
+        {
+          "word": "Good",
+          "start": 0.0,
+          "end": 0.4
+        },
+        {
+          "word": "or",
+          "start": 0.4,
+          "end": 0.6
+        },
+        {
+          "word": "bad",
+          "start": 0.6,
+          "end": 0.92
+        },
+        {
+          "word": "Not",
+          "start": 1.44,
+          "end": 1.66
+        },
+        {
+          "word": "my",
+          "start": 1.66,
+          "end": 1.84
+        },
+        {
+          "word": "job",
+          "start": 1.84,
+          "end": 2.06
+        },
+        {
+          "word": "today",
+          "start": 2.06,
+          "end": 2.42
+        },
+        {
+          "word": "And",
+          "start": 3.02,
+          "end": 3.18
+        },
+        {
+          "word": "this",
+          "start": 3.18,
+          "end": 3.34
+        },
+        {
+          "word": "isn't",
+          "start": 3.34,
+          "end": 3.66
+        },
+        {
+          "word": "buying",
+          "start": 3.66,
+          "end": 3.88
+        },
+        {
+          "word": "advice",
+          "start": 3.88,
+          "end": 4.36
+        },
+        {
+          "word": "either",
+          "start": 4.36,
+          "end": 4.8
+        },
+        {
+          "word": "way",
+          "start": 4.8,
+          "end": 5.1
+        }
+      ]
+    },
+    "r-1": {
+      "duration": 2.64,
+      "text": "So, the whole thing in three lines.",
+      "words": [
+        {
+          "word": "So",
+          "start": 0.0,
+          "end": 0.78
+        },
+        {
+          "word": "the",
+          "start": 1.08,
+          "end": 1.2
+        },
+        {
+          "word": "whole",
+          "start": 1.2,
+          "end": 1.42
+        },
+        {
+          "word": "thing",
+          "start": 1.42,
+          "end": 1.66
+        },
+        {
+          "word": "in",
+          "start": 1.66,
+          "end": 1.86
+        },
+        {
+          "word": "three",
+          "start": 1.86,
+          "end": 2.08
+        },
+        {
+          "word": "lines",
+          "start": 2.08,
+          "end": 2.4
+        }
+      ]
+    },
+    "r-2": {
+      "duration": 5.52,
+      "text": "One. Money is a shared memory. Shells, stones or bank computers.",
+      "words": [
+        {
+          "word": "One",
+          "start": 0.0,
+          "end": 1.46
+        },
+        {
+          "word": "Money",
+          "start": 1.46,
+          "end": 1.58
+        },
+        {
+          "word": "is",
+          "start": 1.58,
+          "end": 1.86
+        },
+        {
+          "word": "a",
+          "start": 1.86,
+          "end": 2.04
+        },
+        {
+          "word": "shared",
+          "start": 2.04,
+          "end": 2.26
+        },
+        {
+          "word": "memory",
+          "start": 2.26,
+          "end": 2.7
+        },
+        {
+          "word": "Shells",
+          "start": 3.46,
+          "end": 3.72
+        },
+        {
+          "word": "stones",
+          "start": 4.14,
+          "end": 4.2
+        },
+        {
+          "word": "or",
+          "start": 4.2,
+          "end": 4.44
+        },
+        {
+          "word": "bank",
+          "start": 4.44,
+          "end": 4.66
+        },
+        {
+          "word": "computers",
+          "start": 4.66,
+          "end": 5.06
+        }
+      ]
+    },
+    "r-3": {
+      "duration": 6.32,
+      "text": "Two. Bitcoin keeps that memory in a notebook everyone checks, locked by math and hard work.",
+      "words": [
+        {
+          "word": "Two",
+          "start": 0.0,
+          "end": 1.4
+        },
+        {
+          "word": "Bitcoin",
+          "start": 1.4,
+          "end": 1.68
+        },
+        {
+          "word": "keeps",
+          "start": 1.68,
+          "end": 1.96
+        },
+        {
+          "word": "that",
+          "start": 1.96,
+          "end": 2.2
+        },
+        {
+          "word": "memory",
+          "start": 2.2,
+          "end": 2.4
+        },
+        {
+          "word": "in",
+          "start": 2.4,
+          "end": 2.74
+        },
+        {
+          "word": "a",
+          "start": 2.74,
+          "end": 2.86
+        },
+        {
+          "word": "notebook",
+          "start": 2.86,
+          "end": 3.2
+        },
+        {
+          "word": "everyone",
+          "start": 3.2,
+          "end": 3.6
+        },
+        {
+          "word": "checks",
+          "start": 3.6,
+          "end": 4.0
+        },
+        {
+          "word": "locked",
+          "start": 4.6,
+          "end": 4.86
+        },
+        {
+          "word": "by",
+          "start": 4.86,
+          "end": 5.1
+        },
+        {
+          "word": "math",
+          "start": 5.1,
+          "end": 5.42
+        },
+        {
+          "word": "and",
+          "start": 5.42,
+          "end": 5.72
+        },
+        {
+          "word": "hard",
+          "start": 5.72,
+          "end": 5.96
+        },
+        {
+          "word": "work",
+          "start": 5.96,
+          "end": 6.24
+        }
+      ]
+    },
+    "r-4": {
+      "duration": 6.24,
+      "text": "Three. Its value comes from limited supply and people's trust. And trust can rise or fall.",
+      "words": [
+        {
+          "word": "Three",
+          "start": 0.0,
+          "end": 1.46
+        },
+        {
+          "word": "Its",
+          "start": 1.46,
+          "end": 1.62
+        },
+        {
+          "word": "value",
+          "start": 1.62,
+          "end": 1.96
+        },
+        {
+          "word": "comes",
+          "start": 1.96,
+          "end": 2.24
+        },
+        {
+          "word": "from",
+          "start": 2.24,
+          "end": 2.46
+        },
+        {
+          "word": "limited",
+          "start": 2.46,
+          "end": 2.76
+        },
+        {
+          "word": "supply",
+          "start": 2.76,
+          "end": 3.3
+        },
+        {
+          "word": "and",
+          "start": 3.3,
+          "end": 3.52
+        },
+        {
+          "word": "people's",
+          "start": 3.52,
+          "end": 3.92
+        },
+        {
+          "word": "trust",
+          "start": 3.92,
+          "end": 4.2
+        },
+        {
+          "word": "And",
+          "start": 4.58,
+          "end": 4.86
+        },
+        {
+          "word": "trust",
+          "start": 4.86,
+          "end": 5.08
+        },
+        {
+          "word": "can",
+          "start": 5.08,
+          "end": 5.3
+        },
+        {
+          "word": "rise",
+          "start": 5.3,
+          "end": 5.56
+        },
+        {
+          "word": "or",
+          "start": 5.56,
+          "end": 5.78
+        },
+        {
+          "word": "fall",
+          "start": 5.78,
+          "end": 6.06
+        }
+      ]
+    },
+    "r-5": {
+      "duration": 2.24,
+      "text": "No apple-loving barber required.",
+      "words": [
+        {
+          "word": "No",
+          "start": 0.0,
+          "end": 0.46
+        },
+        {
+          "word": "apple",
+          "start": 0.46,
+          "end": 0.82
+        },
+        {
+          "word": "loving",
+          "start": 0.82,
+          "end": 1.1
+        },
+        {
+          "word": "barber",
+          "start": 1.1,
+          "end": 1.58
+        },
+        {
+          "word": "required",
+          "start": 1.58,
+          "end": 2.0
+        }
+      ]
+    },
+    "p-1": {
+      "duration": 2.08,
+      "text": "And that stone at the bottom of the sea?",
+      "words": [
+        {
+          "word": "And",
+          "start": 0.0,
+          "end": 0.38
+        },
+        {
+          "word": "that",
+          "start": 0.38,
+          "end": 0.54
+        },
+        {
+          "word": "stone",
+          "start": 0.54,
+          "end": 0.84
+        },
+        {
+          "word": "at",
+          "start": 0.84,
+          "end": 1.0
+        },
+        {
+          "word": "the",
+          "start": 1.0,
+          "end": 1.12
+        },
+        {
+          "word": "bottom",
+          "start": 1.12,
+          "end": 1.34
+        },
+        {
+          "word": "of",
+          "start": 1.34,
+          "end": 1.52
+        },
+        {
+          "word": "the",
+          "start": 1.52,
+          "end": 1.6
+        },
+        {
+          "word": "sea",
+          "start": 1.6,
+          "end": 1.88
+        }
+      ]
+    },
+    "p-2": {
+      "duration": 4.56,
+      "text": "Nobody could touch it. Still a fortune, because everyone remembered.",
+      "words": [
+        {
+          "word": "Nobody",
+          "start": 0.0,
+          "end": 0.78
+        },
+        {
+          "word": "could",
+          "start": 0.78,
+          "end": 1.06
+        },
+        {
+          "word": "touch",
+          "start": 1.06,
+          "end": 1.3
+        },
+        {
+          "word": "it",
+          "start": 1.3,
+          "end": 1.72
+        },
+        {
+          "word": "Still",
+          "start": 2.2,
+          "end": 2.28
+        },
+        {
+          "word": "a",
+          "start": 2.28,
+          "end": 2.46
+        },
+        {
+          "word": "fortune",
+          "start": 2.46,
+          "end": 2.82
+        },
+        {
+          "word": "because",
+          "start": 2.82,
+          "end": 3.26
+        },
+        {
+          "word": "everyone",
+          "start": 3.26,
+          "end": 3.7
+        },
+        {
+          "word": "remembered",
+          "start": 3.7,
+          "end": 4.22
+        }
+      ]
+    },
+    "p-3": {
+      "duration": 4.72,
+      "text": "Bitcoin is that same idea again. This time, computers remember.",
+      "words": [
+        {
+          "word": "Bitcoin",
+          "start": 0.0,
+          "end": 0.82
+        },
+        {
+          "word": "is",
+          "start": 0.82,
+          "end": 1.06
+        },
+        {
+          "word": "that",
+          "start": 1.06,
+          "end": 1.24
+        },
+        {
+          "word": "same",
+          "start": 1.24,
+          "end": 1.52
+        },
+        {
+          "word": "idea",
+          "start": 1.52,
+          "end": 1.86
+        },
+        {
+          "word": "again",
+          "start": 1.86,
+          "end": 2.2
+        },
+        {
+          "word": "This",
+          "start": 2.9,
+          "end": 2.98
+        },
+        {
+          "word": "time",
+          "start": 2.98,
+          "end": 3.32
+        },
+        {
+          "word": "computers",
+          "start": 3.74,
+          "end": 4.02
+        },
+        {
+          "word": "remember",
+          "start": 4.02,
+          "end": 4.5
+        }
+      ]
+    },
+    "p-4": {
+      "duration": 4.32,
+      "text": "A coin you can't touch, kept in a memory that's very hard to erase.",
+      "words": [
+        {
+          "word": "A",
+          "start": 0.0,
+          "end": 0.54
+        },
+        {
+          "word": "coin",
+          "start": 0.54,
+          "end": 0.8
+        },
+        {
+          "word": "you",
+          "start": 0.8,
+          "end": 0.98
+        },
+        {
+          "word": "can't",
+          "start": 0.98,
+          "end": 1.32
+        },
+        {
+          "word": "touch",
+          "start": 1.32,
+          "end": 1.64
+        },
+        {
+          "word": "kept",
+          "start": 2.0,
+          "end": 2.14
+        },
+        {
+          "word": "in",
+          "start": 2.14,
+          "end": 2.3
+        },
+        {
+          "word": "a",
+          "start": 2.3,
+          "end": 2.4
+        },
+        {
+          "word": "memory",
+          "start": 2.4,
+          "end": 2.66
+        },
+        {
+          "word": "that's",
+          "start": 2.66,
+          "end": 3.02
+        },
+        {
+          "word": "very",
+          "start": 3.02,
+          "end": 3.26
+        },
+        {
+          "word": "hard",
+          "start": 3.26,
+          "end": 3.54
+        },
+        {
+          "word": "to",
+          "start": 3.54,
+          "end": 3.72
+        },
+        {
+          "word": "erase",
+          "start": 3.72,
+          "end": 4.02
+        }
+      ]
+    },
+    "p-5": {
+      "duration": 4.24,
+      "text": "Is it worth thousands? Only as long as people keep agreeing that it is.",
+      "words": [
+        {
+          "word": "Is",
+          "start": 0.0,
+          "end": 0.58
+        },
+        {
+          "word": "it",
+          "start": 0.58,
+          "end": 0.68
+        },
+        {
+          "word": "worth",
+          "start": 0.68,
+          "end": 0.86
+        },
+        {
+          "word": "thousands",
+          "start": 0.86,
+          "end": 1.3
+        },
+        {
+          "word": "Only",
+          "start": 2.0,
+          "end": 2.16
+        },
+        {
+          "word": "as",
+          "start": 2.16,
+          "end": 2.34
+        },
+        {
+          "word": "long",
+          "start": 2.34,
+          "end": 2.5
+        },
+        {
+          "word": "as",
+          "start": 2.5,
+          "end": 2.66
+        },
+        {
+          "word": "people",
+          "start": 2.66,
+          "end": 2.82
+        },
+        {
+          "word": "keep",
+          "start": 2.82,
+          "end": 3.12
+        },
+        {
+          "word": "agreeing",
+          "start": 3.12,
+          "end": 3.5
+        },
+        {
+          "word": "that",
+          "start": 3.5,
+          "end": 3.7
+        },
+        {
+          "word": "it",
+          "start": 3.7,
+          "end": 3.8
+        },
+        {
+          "word": "is",
+          "start": 3.8,
+          "end": 4.06
+        }
+      ]
+    },
+    "p-5b": {
+      "duration": 3.2,
+      "text": "So your money is basically an underwater rock.",
+      "words": [
+        {
+          "word": "So",
+          "start": 0.0,
+          "end": 0.54
+        },
+        {
+          "word": "your",
+          "start": 0.62,
+          "end": 0.72
+        },
+        {
+          "word": "money",
+          "start": 0.72,
+          "end": 0.92
+        },
+        {
+          "word": "is",
+          "start": 0.92,
+          "end": 1.18
+        },
+        {
+          "word": "basically",
+          "start": 1.18,
+          "end": 1.56
+        },
+        {
+          "word": "an",
+          "start": 1.56,
+          "end": 1.86
+        },
+        {
+          "word": "underwater",
+          "start": 1.86,
+          "end": 2.48
+        },
+        {
+          "word": "rock",
+          "start": 2.48,
+          "end": 2.96
+        }
+      ]
+    },
+    "p-5c": {
+      "duration": 2.32,
+      "text": "...A very well-organized underwater rock.",
+      "words": [
+        {
+          "word": "A",
+          "start": 0.0,
+          "end": 0.38
+        },
+        {
+          "word": "very",
+          "start": 0.38,
+          "end": 0.62
+        },
+        {
+          "word": "well",
+          "start": 0.62,
+          "end": 0.86
+        },
+        {
+          "word": "organized",
+          "start": 0.86,
+          "end": 1.26
+        },
+        {
+          "word": "underwater",
+          "start": 1.26,
+          "end": 1.72
+        },
+        {
+          "word": "rock",
+          "start": 1.72,
+          "end": 2.14
+        }
+      ]
+    },
+    "p-6": {
+      "duration": 2.64,
+      "text": "That's the logic behind it. See you, neighbor.",
+      "words": [
+        {
+          "word": "That's",
+          "start": 0.0,
+          "end": 0.58
+        },
+        {
+          "word": "the",
+          "start": 0.58,
+          "end": 0.66
+        },
+        {
+          "word": "logic",
+          "start": 0.66,
+          "end": 0.94
+        },
+        {
+          "word": "behind",
+          "start": 0.94,
+          "end": 1.3
+        },
+        {
+          "word": "it",
+          "start": 1.3,
+          "end": 1.6
+        },
+        {
+          "word": "See",
+          "start": 1.88,
+          "end": 2.06
+        },
+        {
+          "word": "you",
+          "start": 2.06,
+          "end": 2.2
+        },
+        {
+          "word": "neighbor",
+          "start": 2.2,
+          "end": 2.34
+        }
+      ]
+    }
+  },
+  "report": [
+    {
+      "id": "h-1",
+      "scores": [
+        0.987,
+        0.984
+      ],
+      "picked": 0
+    },
+    {
+      "id": "h-3",
+      "scores": [
+        0.981,
+        0.985
+      ],
+      "picked": 1
+    },
+    {
+      "id": "h-4",
+      "scores": [
+        0.982,
+        0.977
+      ],
+      "picked": 0
+    },
+    {
+      "id": "h-5",
+      "scores": [
+        0.985,
+        0.985
+      ],
+      "picked": 0
+    },
+    {
+      "id": "h-6",
+      "scores": [
+        0.985,
+        0.986
+      ],
+      "picked": 1
+    },
+    {
+      "id": "h-7",
+      "scores": [
+        0.987,
+        0.987
+      ],
+      "picked": 0
+    },
+    {
+      "id": "h-8",
+      "scores": [
+        0.977,
+        0.977
+      ],
+      "picked": 0
+    },
+    {
+      "id": "h-9",
+      "scores": [
+        0.985,
+        0.985
+      ],
+      "picked": 1
+    },
+    {
+      "id": "c1-2",
+      "scores": [
+        0.985,
+        0.988
+      ],
+      "picked": 1
+    },
+    {
+      "id": "c1-3",
+      "scores": [
+        0.99,
+        0.99
+      ],
+      "picked": 0
+    },
+    {
+      "id": "c1-4",
+      "scores": [
+        0.986,
+        0.988
+      ],
+      "picked": 1
+    },
+    {
+      "id": "c1-6",
+      "scores": [
+        0.987,
+        0.984
+      ],
+      "picked": 0
+    },
+    {
+      "id": "h-2",
+      "scores": [
+        0.977,
+        0.972
+      ],
+      "picked": 0
+    },
+    {
+      "id": "c1-1",
+      "scores": [
+        0.984,
+        0.986
+      ],
+      "picked": 1
+    },
+    {
+      "id": "c1-7",
+      "scores": [
+        0.986,
+        0.987
+      ],
+      "picked": 1
+    },
+    {
+      "id": "c1-8",
+      "scores": [
+        0.986,
+        0.981
+      ],
+      "picked": 0
+    },
+    {
+      "id": "c1-9",
+      "scores": [
+        0.987,
+        0.989
+      ],
+      "picked": 1
+    },
+    {
+      "id": "c1-10",
+      "scores": [
+        0.984,
+        0.984
+      ],
+      "picked": 1
+    },
+    {
+      "id": "c1-12",
+      "scores": [
+        0.985,
+        0.985
+      ],
+      "picked": 1
+    },
+    {
+      "id": "c1-13",
+      "scores": [
+        0.981,
+        0.985
+      ],
+      "picked": 1
+    },
+    {
+      "id": "c1-14",
+      "scores": [
+        0.983,
+        0.982
+      ],
+      "picked": 0
+    },
+    {
+      "id": "c1-15",
+      "scores": [
+        0.986,
+        0.983
+      ],
+      "picked": 0
+    },
+    {
+      "id": "c1-16",
+      "scores": [
+        0.985,
+        0.987
+      ],
+      "picked": 1
+    },
+    {
+      "id": "c1-17",
+      "scores": [
+        0.98,
+        0.987
+      ],
+      "picked": 1
+    },
+    {
+      "id": "c1-18",
+      "scores": [
+        0.986,
+        0.986
+      ],
+      "picked": 0
+    },
+    {
+      "id": "c2-1",
+      "scores": [
+        0.983,
+        0.988
+      ],
+      "picked": 1
+    },
+    {
+      "id": "c2-2",
+      "scores": [
+        0.975,
+        0.983
+      ],
+      "picked": 1
+    },
+    {
+      "id": "c2-3",
+      "scores": [
+        0.985,
+        0.986
+      ],
+      "picked": 1
+    },
+    {
+      "id": "c2-4",
+      "scores": [
+        0.986,
+        0.984
+      ],
+      "picked": 0
+    },
+    {
+      "id": "c2-6",
+      "scores": [
+        0.987,
+        0.985
+      ],
+      "picked": 0
+    },
+    {
+      "id": "c2-8",
+      "scores": [
+        0.987,
+        0.986
+      ],
+      "picked": 0
+    },
+    {
+      "id": "c2-10",
+      "scores": [
+        0.985,
+        0.988
+      ],
+      "picked": 1
+    },
+    {
+      "id": "c2-11",
+      "scores": [
+        0.984,
+        0.985
+      ],
+      "picked": 1
+    },
+    {
+      "id": "c2-12",
+      "scores": [
+        0.98,
+        0.984
+      ],
+      "picked": 1
+    },
+    {
+      "id": "c2-13",
+      "scores": [
+        0.984,
+        0.986
+      ],
+      "picked": 1
+    },
+    {
+      "id": "c2-15",
+      "scores": [
+        0.983,
+        0.987
+      ],
+      "picked": 1
+    },
+    {
+      "id": "c2-17",
+      "scores": [
+        0.982,
+        0.984
+      ],
+      "picked": 1
+    },
+    {
+      "id": "c2-18",
+      "scores": [
+        0.984,
+        0.986
+      ],
+      "picked": 1
+    },
+    {
+      "id": "c2-19",
+      "scores": [
+        0.983,
+        0.98
+      ],
+      "picked": 0
+    },
+    {
+      "id": "c2-20",
+      "scores": [
+        0.975,
+        0.98
+      ],
+      "picked": 1
+    },
+    {
+      "id": "c3-1",
+      "scores": [
+        0.987,
+        0.988
+      ],
+      "picked": 1
+    },
+    {
+      "id": "c3-2",
+      "scores": [
+        0.981,
+        0.982
+      ],
+      "picked": 1
+    },
+    {
+      "id": "c3-3",
+      "scores": [
+        0.98,
+        0.984
+      ],
+      "picked": 1
+    },
+    {
+      "id": "c3-4",
+      "scores": [
+        0.987,
+        0.985
+      ],
+      "picked": 0
+    },
+    {
+      "id": "c3-5",
+      "scores": [
+        0.977,
+        0.977
+      ],
+      "picked": 1
+    },
+    {
+      "id": "c3-6",
+      "scores": [
+        0.986,
+        0.982
+      ],
+      "picked": 0
+    },
+    {
+      "id": "c3-7",
+      "scores": [
+        0.955,
+        0.967
+      ],
+      "picked": 1
+    },
+    {
+      "id": "c3-8",
+      "scores": [
+        0.969,
+        0.979
+      ],
+      "picked": 1
+    },
+    {
+      "id": "c3-9",
+      "scores": [
+        0.989,
+        0.985
+      ],
+      "picked": 0
+    },
+    {
+      "id": "c3-10",
+      "scores": [
+        0.985,
+        0.988
+      ],
+      "picked": 1
+    },
+    {
+      "id": "c3-11",
+      "scores": [
+        0.986,
+        0.981
+      ],
+      "picked": 0
+    },
+    {
+      "id": "c3-12",
+      "scores": [
+        0.988,
+        0.983
+      ],
+      "picked": 0
+    },
+    {
+      "id": "c3-13",
+      "scores": [
+        0.985,
+        0.987
+      ],
+      "picked": 1
+    },
+    {
+      "id": "c3-14",
+      "scores": [
+        0.985,
+        0.985
+      ],
+      "picked": 0
+    },
+    {
+      "id": "c3-15",
+      "scores": [
+        0.985,
+        0.981
+      ],
+      "picked": 0
+    },
+    {
+      "id": "c3-16",
+      "scores": [
+        0.983,
+        0.98
+      ],
+      "picked": 0
+    },
+    {
+      "id": "c3-17",
+      "scores": [
+        0.983,
+        0.985
+      ],
+      "picked": 1
+    },
+    {
+      "id": "c3-18",
+      "scores": [
+        0.983,
+        0.981
+      ],
+      "picked": 0
+    },
+    {
+      "id": "c3-19",
+      "scores": [
+        0.987,
+        0.988
+      ],
+      "picked": 1
+    },
+    {
+      "id": "c3-20",
+      "scores": [
+        0.988,
+        0.985
+      ],
+      "picked": 0
+    },
+    {
+      "id": "c3-21",
+      "scores": [
+        0.989,
+        0.984
+      ],
+      "picked": 0
+    },
+    {
+      "id": "c3-23",
+      "scores": [
+        0.986,
+        0.987
+      ],
+      "picked": 1
+    },
+    {
+      "id": "c3-24",
+      "scores": [
+        0.981,
+        0.979
+      ],
+      "picked": 0
+    },
+    {
+      "id": "c3-25",
+      "scores": [
+        0.986,
+        0.985
+      ],
+      "picked": 0
+    },
+    {
+      "id": "c3-26",
+      "scores": [
+        0.982,
+        0.985
+      ],
+      "picked": 1,
+      "retake_seed": 650002,
+      "retake_voice": 0.986,
+      "retake_why": "original take misread words (Whisper check)"
+    },
+    {
+      "id": "c4-1",
+      "scores": [
+        0.985,
+        0.987
+      ],
+      "picked": 1
+    },
+    {
+      "id": "c4-2",
+      "scores": [
+        0.98,
+        0.986
+      ],
+      "picked": 1
+    },
+    {
+      "id": "c4-3",
+      "scores": [
+        0.986,
+        0.985
+      ],
+      "picked": 0
+    },
+    {
+      "id": "c4-4",
+      "scores": [
+        0.987,
+        0.984
+      ],
+      "picked": 0
+    },
+    {
+      "id": "c4-5",
+      "scores": [
+        0.985,
+        0.988
+      ],
+      "picked": 1
+    },
+    {
+      "id": "c4-6",
+      "scores": [
+        0.987,
+        0.987
+      ],
+      "picked": 0
+    },
+    {
+      "id": "c4-7",
+      "scores": [
+        0.988,
+        0.988
+      ],
+      "picked": 1
+    },
+    {
+      "id": "c4-12",
+      "scores": [
+        0.985,
+        0.986
+      ],
+      "picked": 1
+    },
+    {
+      "id": "c4-13",
+      "scores": [
+        0.985,
+        0.985
+      ],
+      "picked": 0
+    },
+    {
+      "id": "c4-15",
+      "scores": [
+        0.985,
+        0.987
+      ],
+      "picked": 1
+    },
+    {
+      "id": "c4-16",
+      "scores": [
+        0.985,
+        0.986
+      ],
+      "picked": 1
+    },
+    {
+      "id": "c4-17",
+      "scores": [
+        0.986,
+        0.987
+      ],
+      "picked": 1
+    },
+    {
+      "id": "c4-18",
+      "scores": [
+        0.985,
+        0.987
+      ],
+      "picked": 1
+    },
+    {
+      "id": "c4-19",
+      "scores": [
+        0.982,
+        0.984
+      ],
+      "picked": 1
+    },
+    {
+      "id": "c4-20",
+      "scores": [
+        0.986,
+        0.987
+      ],
+      "picked": 1
+    },
+    {
+      "id": "c4-21",
+      "scores": [
+        0.986,
+        0.984
+      ],
+      "picked": 0
+    },
+    {
+      "id": "c4-22",
+      "scores": [
+        0.98,
+        0.974
+      ],
+      "picked": 0
+    },
+    {
+      "id": "c5-1",
+      "scores": [
+        0.987,
+        0.982
+      ],
+      "picked": 0
+    },
+    {
+      "id": "c5-2",
+      "scores": [
+        0.986,
+        0.986
+      ],
+      "picked": 0
+    },
+    {
+      "id": "c5-3",
+      "scores": [
+        0.988,
+        0.99
+      ],
+      "picked": 1
+    },
+    {
+      "id": "c5-4",
+      "scores": [
+        0.986,
+        0.985
+      ],
+      "picked": 0
+    },
+    {
+      "id": "c5-5",
+      "scores": [
+        0.983,
+        0.985
+      ],
+      "picked": 1,
+      "retake_seed": 870006,
+      "retake_voice": 0.984,
+      "retake_why": "original take misread words (Whisper check)"
+    },
+    {
+      "id": "c5-6",
+      "scores": [
+        0.987,
+        0.988
+      ],
+      "picked": 1
+    },
+    {
+      "id": "c5-7",
+      "scores": [
+        0.988,
+        0.986
+      ],
+      "picked": 0
+    },
+    {
+      "id": "c5-8",
+      "scores": [
+        0.986,
+        0.986
+      ],
+      "picked": 0
+    },
+    {
+      "id": "c5-9",
+      "scores": [
+        0.982,
+        0.984
+      ],
+      "picked": 1
+    },
+    {
+      "id": "c5-11",
+      "scores": [
+        0.983,
+        0.987
+      ],
+      "picked": 1
+    },
+    {
+      "id": "c5-12",
+      "scores": [
+        0.987,
+        0.984
+      ],
+      "picked": 0
+    },
+    {
+      "id": "c5-12b",
+      "scores": [
+        0.984,
+        0.986
+      ],
+      "picked": 1
+    },
+    {
+      "id": "c5-13",
+      "scores": [
+        0.986,
+        0.984
+      ],
+      "picked": 0
+    },
+    {
+      "id": "c5-14",
+      "scores": [
+        0.987,
+        0.987
+      ],
+      "picked": 1
+    },
+    {
+      "id": "c5-15",
+      "scores": [
+        0.987,
+        0.984
+      ],
+      "picked": 0
+    },
+    {
+      "id": "c5-17",
+      "scores": [
+        0.986,
+        0.987
+      ],
+      "picked": 1
+    },
+    {
+      "id": "c6-1",
+      "scores": [
+        0.986,
+        0.985
+      ],
+      "picked": 0
+    },
+    {
+      "id": "c6-2",
+      "scores": [
+        0.983,
+        0.984
+      ],
+      "picked": 1
+    },
+    {
+      "id": "c6-3",
+      "scores": [
+        0.987,
+        0.983
+      ],
+      "picked": 0,
+      "retake_seed": 1010005,
+      "retake_voice": 0.985,
+      "retake_why": "original take misread words (Whisper check)"
+    },
+    {
+      "id": "c6-4",
+      "scores": [
+        0.985,
+        0.985
+      ],
+      "picked": 0
+    },
+    {
+      "id": "c6-7",
+      "scores": [
+        0.986,
+        0.986
+      ],
+      "picked": 0
+    },
+    {
+      "id": "c6-8",
+      "scores": [
+        0.986,
+        0.984
+      ],
+      "picked": 0
+    },
+    {
+      "id": "c6-9",
+      "scores": [
+        0.987,
+        0.985
+      ],
+      "picked": 0
+    },
+    {
+      "id": "c6-12",
+      "scores": [
+        0.974,
+        0.973
+      ],
+      "picked": 0
+    },
+    {
+      "id": "c6-13",
+      "scores": [
+        0.985,
+        0.987
+      ],
+      "picked": 1
+    },
+    {
+      "id": "c6-13b",
+      "scores": [
+        0.987,
+        0.987
+      ],
+      "picked": 1
+    },
+    {
+      "id": "c6-14",
+      "scores": [
+        0.986,
+        0.985
+      ],
+      "picked": 0
+    },
+    {
+      "id": "c6-15",
+      "scores": [
+        0.982,
+        0.983
+      ],
+      "picked": 1
+    },
+    {
+      "id": "c6-15b",
+      "scores": [
+        0.986,
+        0.987
+      ],
+      "picked": 1
+    },
+    {
+      "id": "c6-16",
+      "scores": [
+        0.986,
+        0.988
+      ],
+      "picked": 1
+    },
+    {
+      "id": "c6-17",
+      "scores": [
+        0.977,
+        0.983
+      ],
+      "picked": 1
+    },
+    {
+      "id": "c6-18",
+      "scores": [
+        0.98,
+        0.985
+      ],
+      "picked": 1
+    },
+    {
+      "id": "c6-19",
+      "scores": [
+        0.985,
+        0.986
+      ],
+      "picked": 1
+    },
+    {
+      "id": "c6-20",
+      "scores": [
+        0.985,
+        0.983
+      ],
+      "picked": 0
+    },
+    {
+      "id": "c6-21",
+      "scores": [
+        0.985,
+        0.983
+      ],
+      "picked": 0
+    },
+    {
+      "id": "r-1",
+      "scores": [
+        0.974,
+        0.979
+      ],
+      "picked": 1
+    },
+    {
+      "id": "r-2",
+      "scores": [
+        0.982,
+        0.984
+      ],
+      "picked": 1
+    },
+    {
+      "id": "r-3",
+      "scores": [
+        0.987,
+        0.987
+      ],
+      "picked": 0
+    },
+    {
+      "id": "r-4",
+      "scores": [
+        0.982,
+        0.983
+      ],
+      "picked": 1
+    },
+    {
+      "id": "r-5",
+      "scores": [
+        0.981,
+        0.982
+      ],
+      "picked": 1
+    },
+    {
+      "id": "p-1",
+      "scores": [
+        0.98,
+        0.982
+      ],
+      "picked": 1
+    },
+    {
+      "id": "p-2",
+      "scores": [
+        0.987,
+        0.988
+      ],
+      "picked": 1
+    },
+    {
+      "id": "p-3",
+      "scores": [
+        0.981,
+        0.988
+      ],
+      "picked": 1
+    },
+    {
+      "id": "p-4",
+      "scores": [
+        0.985,
+        0.986
+      ],
+      "picked": 1
+    },
+    {
+      "id": "p-5",
+      "scores": [
+        0.982,
+        0.985
+      ],
+      "picked": 1
+    },
+    {
+      "id": "p-5b",
+      "scores": [
+        0.989,
+        0.984
+      ],
+      "picked": 0
+    },
+    {
+      "id": "p-5c",
+      "scores": [
+        0.984,
+        0.984
+      ],
+      "picked": 0
+    },
+    {
+      "id": "p-6",
+      "scores": [
+        0.985,
+        0.985
+      ],
+      "picked": 1
+    }
+  ]
+}

@@ -1,0 +1,2049 @@
+{
+  "title": "The Logic Behind Cryptocurrency, Explained Like You're 10",
+  "format": "long-form",
+  "version": "3.1",
+  "status": "approved for production",
+  "approval": {
+    "status": "approved",
+    "by": "owner",
+    "date": "2026-12-04",
+    "note": "v3 creatively approved; v3.1 adds four factual corrections only (Yap framed as analogy, stablecoin reserves, buying/selling pressure, mining fees)."
+  },
+  "narrator": "The Funny Neighborhood Friend (see content-rules.md)",
+  "targetLength": "8-10 min",
+  "estimate": {
+    "words": 1502,
+    "voiceSeconds": 469,
+    "lines": 130,
+    "beats": 13,
+    "sightGags": 16,
+    "chapterCards": 7,
+    "totalSeconds": 594,
+    "method": "words/3.2 (host voice, measured) + 0.6 s/line + 0.7 s/beat + 1.5 s/gag + 2 s/chapter card"
+  },
+  "tone": "The Funny Neighborhood Friend: witty, warm, entertaining first and educational along the way. Educational, not investment advice: neither promotes nor discourages owning crypto. Evergreen: no current prices or news.",
+  "notes": "Narration only. Per-line 'visual' fields are left out on purpose and get added at the visuals stage. 'gag' notes a sight gag the line sets up. Side characters (you, shoemaker, sam, mia) are voiced by the host.",
+  "cast": [
+    "sam",
+    "mia",
+    "shoemaker",
+    "you"
+  ],
+  "chapters": [
+    {
+      "id": "hook",
+      "title": null,
+      "question": "How can something you can't touch be worth thousands of dollars?"
+    },
+    {
+      "id": "ch1",
+      "title": "Money Is a Memory",
+      "question": "Why does money exist at all?"
+    },
+    {
+      "id": "ch2",
+      "title": "Who Needs a Bank?",
+      "question": "Why did someone invent money without banks?"
+    },
+    {
+      "id": "ch3",
+      "title": "The Notebook Everyone Keeps",
+      "question": "How do strangers keep one honest notebook?"
+    },
+    {
+      "id": "ch4",
+      "title": "The Great Guessing Game",
+      "question": "Who writes the next page, and why only 21 million?"
+    },
+    {
+      "id": "ch5",
+      "title": "Why Is It Worth Anything?",
+      "question": "Why does it have value, and why does the price jump around?"
+    },
+    {
+      "id": "ch6",
+      "title": "Beyond Bitcoin, and the Fine Print",
+      "question": "What about other coins, and what can go wrong?"
+    },
+    {
+      "id": "recap",
+      "title": "The Logic in 3 Lines",
+      "question": null
+    },
+    {
+      "id": "payoff",
+      "title": null,
+      "question": null
+    }
+  ],
+  "runningGags": [
+    {
+      "gag": "Sam, the classmate with invisible money and big plans",
+      "planted": "h-1",
+      "payoffs": [
+        "h-9",
+        "c2-17",
+        "c3-5",
+        "c3-17",
+        "c4-12",
+        "c5-12b",
+        "c6-13",
+        "c6-17",
+        "p-5c"
+      ]
+    },
+    {
+      "gag": "The stone at the bottom of the sea",
+      "planted": "h-8",
+      "payoffs": [
+        "c1-17",
+        "c5-2",
+        "c6-14",
+        "p-1",
+        "p-5b"
+      ]
+    },
+    {
+      "gag": "The barber who loves apples (barter)",
+      "planted": "c1-6",
+      "payoffs": [
+        "r-5"
+      ]
+    },
+    {
+      "gag": "Whoever keeps the notebook (who do you trust?)",
+      "planted": "c2-8",
+      "payoffs": [
+        "c6-9"
+      ]
+    },
+    {
+      "gag": "Sam's price check at breakfast, lunch and dinner",
+      "planted": "c5-12b",
+      "payoffs": [
+        "c6-17"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "barter-problem",
+      "claim": "Without money, trade needs a coincidence of wants; money solves this by being something everyone accepts.",
+      "sources": [
+        {
+          "publisher": "International Monetary Fund (Finance & Development)",
+          "title": "Money: At the Center of Transactions (Oner & Asmundson, 2018)",
+          "url": "https://www.imf.org/en/Publications/fandd/issues/Series/Back-to-Basics/Money",
+          "type": "official",
+          "accessed": "2026-12-04",
+          "finding": "Without money, commerce needs 'a direct coincidence of wants' (a mechanic must find a farmer who needs repairs). Money removes this inefficiency."
+        }
+      ]
+    },
+    {
+      "id": "early-money",
+      "claim": "Societies have used things like shells, peppercorns and metals as money.",
+      "sources": [
+        {
+          "publisher": "International Monetary Fund (Finance & Development)",
+          "title": "Money: At the Center of Transactions (Oner & Asmundson, 2018)",
+          "url": "https://www.imf.org/en/Publications/fandd/issues/Series/Back-to-Basics/Money",
+          "type": "official",
+          "accessed": "2026-12-04",
+          "finding": "Lists cowry shells, barley, peppercorns, precious metals and even mobile phone minutes as forms of money used."
+        }
+      ]
+    },
+    {
+      "id": "money-is-agreement",
+      "claim": "Modern money has value because people collectively agree it does.",
+      "sources": [
+        {
+          "publisher": "International Monetary Fund (Finance & Development)",
+          "title": "Money: At the Center of Transactions (Oner & Asmundson, 2018)",
+          "url": "https://www.imf.org/en/Publications/fandd/issues/Series/Back-to-Basics/Money",
+          "type": "official",
+          "accessed": "2026-12-04",
+          "finding": "Fiat money is 'materially worthless but has value because people collectively agree to ascribe value to it.'"
+        }
+      ]
+    },
+    {
+      "id": "gold-scarce",
+      "claim": "Precious metals worked well as money partly because they are durable and in limited supply.",
+      "sources": [
+        {
+          "publisher": "International Monetary Fund (Finance & Development)",
+          "title": "Money: At the Center of Transactions (Oner & Asmundson, 2018)",
+          "url": "https://www.imf.org/en/Publications/fandd/issues/Series/Back-to-Basics/Money",
+          "type": "official",
+          "accessed": "2026-12-04",
+          "finding": "Precious metals proved superior because they were durable, divisible, portable, and had limited supply and high replacement cost."
+        }
+      ],
+      "notes": "Script jokes that gold is 'partly' valuable for being shiny, then lands on rare and lasting, which is what the source says."
+    },
+    {
+      "id": "yap-stones",
+      "claim": "On Yap, stone money (fei) ranged from about a foot to twelve feet across, was quarried about 400 miles away in the Palau islands, and large stones stayed put when traded; ownership was simply acknowledged.",
+      "sources": [
+        {
+          "publisher": "J.B. Lippincott Co. (via Internet Archive)",
+          "title": "The Island of Stone Money: Uap of the Carolines (W.H. Furness, 1910)",
+          "url": "https://archive.org/details/cu31924023500543",
+          "type": "primary-study",
+          "accessed": "2026-12-04",
+          "finding": "pp. 92-97: fei are stone wheels 'ranging in diameter from a foot to twelve feet', quarried in Babelthuap (Palau), 'four hundred miles to the southward'. After a sale, the new owner accepts 'the bare acknowledgment of ownership' and the stone stays on the former owner's land. Furness ties their value to the labour of fetching and shaping them."
+        }
+      ],
+      "notes": "Furness wrote in 1910, so the script tells it in the past tense ('a hundred years ago'). 'Taller than your ceiling': 12 ft beats a typical 8-9 ft room. No real islander is quoted or named. v3.1: Yap is an analogy only. No source says Bitcoin was inspired by Yap's stones, so the script says Bitcoin 'shares' scarcity with them and is 'that same idea again', never that it borrowed or rebuilt it."
+    },
+    {
+      "id": "yap-sunken-stone",
+      "claim": "A Yap family's wealth was an enormous stone that had sunk to the sea floor generations earlier; nobody, not even the family, had seen it, and everyone still accepted it as theirs.",
+      "sources": [
+        {
+          "publisher": "J.B. Lippincott Co. (via Internet Archive)",
+          "title": "The Island of Stone Money: Uap of the Carolines (W.H. Furness, 1910)",
+          "url": "https://archive.org/details/cu31924023500543",
+          "type": "primary-study",
+          "accessed": "2026-12-04",
+          "finding": "pp. 96-98: a family 'whose wealth was unquestioned' owned an enormous fei no one, not even the family, had ever laid eyes on; for two or three generations it had been lying 'at the bottom of the sea' after a storm forced the crew to cut it adrift; its purchasing power was treated as still valid."
+        }
+      ]
+    },
+    {
+      "id": "cash-3pct",
+      "claim": "In the UK, banknotes and coins make up only about 3% of money; most is bank deposits.",
+      "sources": [
+        {
+          "publisher": "Bank of England",
+          "title": "How is money created?",
+          "url": "https://www.bankofengland.co.uk/explainers/how-is-money-created",
+          "type": "official",
+          "accessed": "2026-12-04",
+          "finding": "Banknotes and coins make up 3%; bank deposits 79%; reserves 18%. Paying from a bank account by debit card counts as money even though it is not cash."
+        }
+      ],
+      "notes": "UK figure only; the script says 'In the UK, for example'."
+    },
+    {
+      "id": "genesis-block",
+      "claim": "Around 2008-09, big banks needed government rescues; in the UK, the headline Satoshi embedded in Bitcoin's first block (3 Jan 2009) reads 'Chancellor on brink of second bailout for banks'.",
+      "sources": [
+        {
+          "publisher": "Bitcoin Wiki",
+          "title": "Genesis block",
+          "url": "https://en.bitcoin.it/wiki/Genesis_block",
+          "type": "reference",
+          "accessed": "2026-12-04",
+          "finding": "Created 3 January 2009; coinbase text 'The Times 03/Jan/2009 Chancellor on brink of second bailout for banks'. Says the message likely served both as a timestamp and as a comment on financial instability."
+        }
+      ],
+      "notes": "Supports the 2008 bank-trouble line, kept to 'some governments had to rescue them'. The genesis-block headline itself was cut from v3 to lower chapter 2's density."
+    },
+    {
+      "id": "whitepaper",
+      "claim": "In 2008, someone using the name Satoshi Nakamoto published a nine-page paper describing peer-to-peer electronic cash sent directly between people without a financial institution, based on cryptographic proof instead of trust.",
+      "sources": [
+        {
+          "publisher": "Satoshi Nakamoto",
+          "title": "Bitcoin: A Peer-to-Peer Electronic Cash System (white paper)",
+          "url": "https://bitcoin.org/bitcoin.pdf",
+          "type": "primary-study",
+          "accessed": "2026-12-04",
+          "finding": "Abstract: online payments 'sent directly from one party to another without going through a financial institution.' Intro calls for a system 'based on cryptographic proof instead of trust'. The PDF is 9 pages."
+        },
+        {
+          "publisher": "Wikipedia",
+          "title": "Satoshi Nakamoto",
+          "url": "https://en.wikipedia.org/wiki/Satoshi_Nakamoto",
+          "type": "reference",
+          "accessed": "2026-12-04",
+          "finding": "Nakamoto published the white paper on 31 October 2008 on the cryptography mailing list at metzdowd.com."
+        }
+      ]
+    },
+    {
+      "id": "satoshi-unknown",
+      "claim": "Satoshi Nakamoto's true identity is not known.",
+      "sources": [
+        {
+          "publisher": "Wikipedia",
+          "title": "Satoshi Nakamoto",
+          "url": "https://en.wikipedia.org/wiki/Satoshi_Nakamoto",
+          "type": "reference",
+          "accessed": "2026-12-04",
+          "finding": "'Nakamoto's true identity is unknown.' Various people have been suggested."
+        }
+      ],
+      "notes": "Only a reference source opened (BBC/NYT pages blocked for fetching). Wording kept to 'nobody knows for sure'. The script avoids 'he' or 'she' for Satoshi."
+    },
+    {
+      "id": "double-spending",
+      "claim": "The core problem Bitcoin solves is double-spending without a trusted third party.",
+      "sources": [
+        {
+          "publisher": "Satoshi Nakamoto",
+          "title": "Bitcoin: A Peer-to-Peer Electronic Cash System (white paper)",
+          "url": "https://bitcoin.org/bitcoin.pdf",
+          "type": "primary-study",
+          "accessed": "2026-12-04",
+          "finding": "'the main benefits are lost if a trusted third party is still required to prevent double-spending. We propose a solution to the double-spending problem using a peer-to-peer network.'"
+        }
+      ]
+    },
+    {
+      "id": "trust-weakness",
+      "claim": "Satoshi argued that payments relying on trusted financial institutions suffer from the weaknesses of the trust-based model.",
+      "sources": [
+        {
+          "publisher": "Satoshi Nakamoto",
+          "title": "Bitcoin: A Peer-to-Peer Electronic Cash System (white paper)",
+          "url": "https://bitcoin.org/bitcoin.pdf",
+          "type": "primary-study",
+          "accessed": "2026-12-04",
+          "finding": "Intro: internet commerce relies on financial institutions as trusted third parties and 'suffers from the inherent weaknesses of the trust based model'."
+        }
+      ]
+    },
+    {
+      "id": "no-owner",
+      "claim": "Nobody owns the Bitcoin network; computers around the world each keep and check the shared record.",
+      "sources": [
+        {
+          "publisher": "Bitcoin.org",
+          "title": "Frequently Asked Questions",
+          "url": "https://bitcoin.org/en/faq",
+          "type": "reference",
+          "accessed": "2026-12-04",
+          "finding": "'Nobody owns the Bitcoin network much like no one owns the technology behind email.' Controlled by Bitcoin users around the world."
+        },
+        {
+          "publisher": "Bitcoin.org",
+          "title": "How does Bitcoin work?",
+          "url": "https://bitcoin.org/en/how-it-works",
+          "type": "reference",
+          "accessed": "2026-12-04",
+          "finding": "'The blockchain is a shared public ledger that the entire Bitcoin network relies on.'"
+        }
+      ]
+    },
+    {
+      "id": "nodes-validate",
+      "claim": "Each node checks transactions against the rules itself: a block is accepted only if all its transactions are valid and not already spent; coins move only with the owner's digital signature.",
+      "sources": [
+        {
+          "publisher": "Satoshi Nakamoto",
+          "title": "Bitcoin: A Peer-to-Peer Electronic Cash System (white paper)",
+          "url": "https://bitcoin.org/bitcoin.pdf",
+          "type": "primary-study",
+          "accessed": "2026-12-04",
+          "finding": "Section 5: 'Nodes accept the block only if all transactions in it are valid and not already spent.' Section 2: coins are transferred by the owner digitally signing them to the next owner."
+        },
+        {
+          "publisher": "Bitcoin.org",
+          "title": "How does Bitcoin work?",
+          "url": "https://bitcoin.org/en/how-it-works",
+          "type": "reference",
+          "accessed": "2026-12-04",
+          "finding": "The ledger 'lets the network verify that the sender is authorized to spend those coins.'"
+        }
+      ],
+      "notes": "Accuracy patch since v1: no majority vote. Every node rejects an invalid entry on its own by checking the rules; the script says 'Nobody has to argue. Every kid just checks the rules.'"
+    },
+    {
+      "id": "blocks-linked",
+      "claim": "Each block stores the hash (a fingerprint) of the previous block, so changing an old transaction means changing that block and every block after it.",
+      "sources": [
+        {
+          "publisher": "Bitcoin.org Developer Documentation",
+          "title": "Block Chain",
+          "url": "https://developer.bitcoin.org/devguide/block_chain.html",
+          "type": "reference",
+          "accessed": "2026-12-04",
+          "finding": "'Each block also stores the hash of the previous block's header, chaining the blocks together. This ensures a transaction cannot be modified without modifying the block that records it and all following blocks.'"
+        }
+      ],
+      "notes": "'Fingerprint' = hash. The script says the fingerprint 'changes', not 'changes completely', to stay within the source."
+    },
+    {
+      "id": "wallet-keys",
+      "claim": "A Bitcoin wallet keeps a private key used to sign transactions; the coins themselves are recorded on the shared ledger, from which wallets calculate balances.",
+      "sources": [
+        {
+          "publisher": "Bitcoin.org",
+          "title": "How does Bitcoin work?",
+          "url": "https://bitcoin.org/en/how-it-works",
+          "type": "reference",
+          "accessed": "2026-12-04",
+          "finding": "'Bitcoin wallets keep a secret piece of data called a private key, which is used to sign transactions.' Confirmed transactions are recorded in the blockchain, 'which lets wallets calculate their spendable balance'."
+        }
+      ]
+    },
+    {
+      "id": "pseudonymous",
+      "claim": "All Bitcoin transactions are public and permanent; addresses aren't named, but once an address is linked to a person, their other transactions can be traced.",
+      "sources": [
+        {
+          "publisher": "Bitcoin.org",
+          "title": "Protect your privacy",
+          "url": "https://bitcoin.org/en/protect-your-privacy",
+          "type": "reference",
+          "accessed": "2026-12-04",
+          "finding": "'All Bitcoin transactions are public, traceable, and permanently stored in the Bitcoin network.' Addresses become identifiable when people reveal personal information; advises a new address for each payment."
+        },
+        {
+          "publisher": "Satoshi Nakamoto",
+          "title": "Bitcoin: A Peer-to-Peer Electronic Cash System (white paper)",
+          "url": "https://bitcoin.org/bitcoin.pdf",
+          "type": "primary-study",
+          "accessed": "2026-12-04",
+          "finding": "Section 10: privacy relies on keeping public keys anonymous; 'if the owner of a key is revealed, linking could reveal other transactions that belonged to the same owner.'"
+        }
+      ],
+      "notes": "Accuracy patch vs v1: v1 said only 'codes, not names'. Now: private-ish, not invisible (pseudonymous, not anonymous)."
+    },
+    {
+      "id": "proof-of-work-guessing",
+      "claim": "Mining means repeatedly trying values until the block's hash falls below a target; there is no shortcut.",
+      "sources": [
+        {
+          "publisher": "Bitcoin.org Developer Documentation",
+          "title": "Block Chain",
+          "url": "https://developer.bitcoin.org/devguide/block_chain.html",
+          "type": "reference",
+          "accessed": "2026-12-04",
+          "finding": "Each block header must hash to a value below a target threshold; finding one takes, on average, a large amount of repeated hashing."
+        }
+      ],
+      "notes": "'Find one special number' simplifies 'find a value that makes the block's fingerprint come out small enough'. Many numbers can win; the script says 'a winning number' to avoid implying there is only one."
+    },
+    {
+      "id": "mining-reward",
+      "claim": "The miner who adds a block receives new coins plus the transaction fees in it; Satoshi compared this to gold miners spending resources, here CPU time and electricity.",
+      "sources": [
+        {
+          "publisher": "Satoshi Nakamoto",
+          "title": "Bitcoin: A Peer-to-Peer Electronic Cash System (white paper)",
+          "url": "https://bitcoin.org/bitcoin.pdf",
+          "type": "primary-study",
+          "accessed": "2026-12-04",
+          "finding": "Section 6: new coins per block are 'analogous to gold miners expending resources to add gold to circulation. In our case, it is CPU time and electricity that is expended.' The incentive 'can also be funded with transaction fees'."
+        }
+      ],
+      "notes": "v3.1 names both parts of the reward: new bitcoins plus the fees in the block (white paper section 6). 'The new bitcoins started at 50 a page' refers to the new-coin part only."
+    },
+    {
+      "id": "ten-minutes",
+      "claim": "Bitcoin targets roughly one new block every 10 minutes, and difficulty adjusts automatically.",
+      "sources": [
+        {
+          "publisher": "Bitcoin Wiki",
+          "title": "Controlled supply",
+          "url": "https://en.bitcoin.it/wiki/Controlled_supply",
+          "type": "reference",
+          "accessed": "2026-12-04",
+          "finding": "The system targets roughly 10-minute block intervals through difficulty adjustments."
+        },
+        {
+          "publisher": "Bitcoin.org Developer Documentation",
+          "title": "Block Chain",
+          "url": "https://developer.bitcoin.org/devguide/block_chain.html",
+          "type": "reference",
+          "accessed": "2026-12-04",
+          "finding": "Every 2,016 blocks (ideally two weeks) the network recalculates the target difficulty."
+        }
+      ]
+    },
+    {
+      "id": "attack-limits",
+      "claim": "Rewriting history needs more computing power than all honest nodes; even then an attacker cannot create coins from nothing or take money that was never theirs, only try to reverse their own recent payments, and would likely earn more by playing by the rules.",
+      "sources": [
+        {
+          "publisher": "Satoshi Nakamoto",
+          "title": "Bitcoin: A Peer-to-Peer Electronic Cash System (white paper)",
+          "url": "https://bitcoin.org/bitcoin.pdf",
+          "type": "primary-study",
+          "accessed": "2026-12-04",
+          "finding": "Section 11: even a successful attacker cannot make 'arbitrary changes, such as creating value out of thin air or taking money that never belonged to the attacker'; 'An attacker can only try to change one of his own transactions to take back money he recently spent.' Section 6: 'He ought to find it more profitable to play by the rules.'"
+        },
+        {
+          "publisher": "Bitcoin.org Developer Documentation",
+          "title": "Block Chain",
+          "url": "https://developer.bitcoin.org/devguide/block_chain.html",
+          "type": "reference",
+          "accessed": "2026-12-04",
+          "finding": "Propagating a modified block requires (on average) as much hashing power as the whole network spent since that block was created."
+        }
+      ],
+      "notes": "v3 keeps 'to pull that off reliably' (with less power an attacker can get lucky briefly, with odds that fall fast) and 'try to undo his own recent payment'."
+    },
+    {
+      "id": "supply-cap-halving",
+      "claim": "Only about 21 million bitcoins will ever exist; the block reward started at 50 BTC and halves every 210,000 blocks (about four years); the last bitcoin is expected around 2140.",
+      "sources": [
+        {
+          "publisher": "Bitcoin Wiki",
+          "title": "Controlled supply",
+          "url": "https://en.bitcoin.it/wiki/Controlled_supply",
+          "type": "reference",
+          "accessed": "2026-12-04",
+          "finding": "Total limited to 'slightly less than 21 million'; reward halves every 210,000 blocks (approximately four years), starting at 50 BTC; 'the last Bitcoin will be mined on May 7th, 2140' under current conditions (estimate)."
+        },
+        {
+          "publisher": "Bitcoin.org",
+          "title": "Frequently Asked Questions",
+          "url": "https://bitcoin.org/en/faq",
+          "type": "reference",
+          "accessed": "2026-12-04",
+          "finding": "'Only 21 million bitcoins will ever be created.' New issuance is automatically halved over time."
+        }
+      ],
+      "notes": "Source says 'slightly less than 21 million', so the script says 'never more than 21 million'. 2140 is an estimate ('should arrive around')."
+    },
+    {
+      "id": "volatile-small-market",
+      "claim": "Bitcoin's price is volatile partly because its market is relatively small, so modest amounts of money can move it.",
+      "sources": [
+        {
+          "publisher": "Bitcoin.org",
+          "title": "Frequently Asked Questions",
+          "url": "https://bitcoin.org/en/faq",
+          "type": "reference",
+          "accessed": "2026-12-04",
+          "finding": "'Because Bitcoin is still a relatively small market compared to what it could be, it doesn't take significant amounts of money to move the market price up or down, and thus the price of a bitcoin is still very volatile.'"
+        }
+      ],
+      "notes": "v3.1 explains swings as buying and selling pressure ('buyers rush in, or sellers rush out'), with the small-market point from the source."
+    },
+    {
+      "id": "pizza",
+      "claim": "In May 2010 Laszlo Hanyecz offered 10,000 bitcoins for two large pizzas and on 22 May 2010 reported the trade done, from Jacksonville, Florida. Forum members later noted the coins were worth about $600 (Aug 2010) and about $2,600 (Nov 2010).",
+      "sources": [
+        {
+          "publisher": "Bitcoin Forum (bitcointalk.org)",
+          "title": "Pizza for bitcoins? (thread started by laszlo)",
+          "url": "https://bitcointalk.org/index.php?topic=137.0",
+          "type": "primary-study",
+          "accessed": "2026-12-04",
+          "finding": "18 May 2010: 'I'll pay 10,000 bitcoins for a couple of pizzas.. like maybe 2 large ones'. 22 May 2010: 'I just want to report that I successfully traded 10,000 bitcoins for pizza.' Jacksonville, FL 32224. Later replies value the coins at ~$600 (Aug 2010) and ~$2,600 (Nov 2010)."
+        }
+      ],
+      "notes": "'Bitcoins were worth almost nothing' is inferred from 10,000 coins buying two pizzas. 'I hope they were good pizzas' is the narrator's joke, not a claim."
+    },
+    {
+      "id": "pizza-later-value",
+      "claim": "Years later, 10,000 bitcoins were worth many millions of dollars.",
+      "sources": [
+        {
+          "publisher": "Wikipedia",
+          "title": "Satoshi Nakamoto",
+          "url": "https://en.wikipedia.org/wiki/Satoshi_Nakamoto",
+          "type": "reference",
+          "accessed": "2026-12-04",
+          "finding": "Gives a bitcoin price of more than $123,000 each as of 14 July 2025 (so 10,000 BTC was over $1 billion then)."
+        }
+      ],
+      "notes": "Kept evergreen: 'many millions', no current price."
+    },
+    {
+      "id": "thousands-of-coins",
+      "claim": "There are thousands of cryptocurrencies.",
+      "sources": [
+        {
+          "publisher": "CoinGecko",
+          "title": "About CoinGecko",
+          "url": "https://www.coingecko.com/en/about",
+          "type": "publisher",
+          "accessed": "2026-12-04",
+          "finding": "Tracks 'over 21,000+ different cryptoassets' across 1,000+ exchanges."
+        }
+      ]
+    },
+    {
+      "id": "ethereum",
+      "claim": "Ethereum launched in July 2015; it runs smart contracts (programs) and whole applications; it describes Bitcoin as 'like digital gold' with basic scripting.",
+      "sources": [
+        {
+          "publisher": "ethereum.org",
+          "title": "What is Ethereum?",
+          "url": "https://ethereum.org/en/what-is-ethereum/",
+          "type": "official",
+          "accessed": "2026-12-04",
+          "finding": "Ethereum 'officially launched in July 2015'; enables smart contracts and full applications; 'Bitcoin is like digital gold' with fixed supply and basic scripting."
+        }
+      ],
+      "notes": "Accuracy patch vs v1: Bitcoin can run simple scripts too, so the script says Bitcoin 'can do a few simple tricks' and Ethereum 'went bigger'."
+    },
+    {
+      "id": "ethereum-merge",
+      "claim": "Ethereum switched from proof-of-work mining to proof-of-stake on 15 September 2022, cutting its energy use by an estimated 99.95%.",
+      "sources": [
+        {
+          "publisher": "ethereum.org",
+          "title": "The Merge",
+          "url": "https://ethereum.org/en/roadmap/merge/",
+          "type": "official",
+          "accessed": "2026-12-04",
+          "finding": "'The Merge was executed on September 15, 2022.' Ethereum moved from proof-of-work to proof-of-stake; 'Ethereum's energy consumption dropped by an estimated 99.95%'."
+        }
+      ]
+    },
+    {
+      "id": "stablecoins",
+      "claim": "Stablecoins are designed to keep a stable value against the US dollar; many promise redemption at par and say they are backed by reserve assets held by the issuer.",
+      "sources": [
+        {
+          "publisher": "U.S. Department of the Treasury",
+          "title": "President's Working Group on Financial Markets Releases Report and Recommendations on Stablecoins (1 Nov 2021)",
+          "url": "https://home.treasury.gov/news/press-releases/jy0454",
+          "type": "official",
+          "accessed": "2026-12-04",
+          "finding": "'Stablecoins are a type of digital asset generally designed to maintain a stable value relative to the U.S. dollar.'"
+        },
+        {
+          "publisher": "U.S. Department of the Treasury",
+          "title": "Report on Stablecoins (President's Working Group, FDIC, OCC; Nov 2021)",
+          "url": "https://home.treasury.gov/system/files/136/StableCoinReport_Nov1_508.pdf",
+          "type": "official",
+          "accessed": "2026-12-04",
+          "finding": "p. 7: stablecoins are minted for fiat currency an issuer receives; 'many stablecoins offer a promise or expectation that the coin can be redeemed at par upon request' and are 'often advertised as being supported or backed by' reserve assets."
+        }
+      ],
+      "notes": "v3.1: backing described as reserves ('cash plus other investments'), not only cash dollars. The Treasury report says reserve assets vary, from bank deposits and Treasury bills to riskier commercial paper and bonds, with no standard. 'Most' / 'many', not 'all'."
+    },
+    {
+      "id": "lost-keys",
+      "claim": "Bitcoins whose keys are lost can never be spent again, though they stay recorded.",
+      "sources": [
+        {
+          "publisher": "Bitcoin.org",
+          "title": "Frequently Asked Questions",
+          "url": "https://bitcoin.org/en/faq",
+          "type": "reference",
+          "accessed": "2026-12-04",
+          "finding": "Lost bitcoins (e.g. forgotten keys) remain permanently inaccessible."
+        },
+        {
+          "publisher": "Bitcoin Wiki",
+          "title": "Controlled supply",
+          "url": "https://en.bitcoin.it/wiki/Controlled_supply",
+          "type": "reference",
+          "accessed": "2026-12-04",
+          "finding": "Spendable supply is lower than the maximum because of lost coins."
+        }
+      ],
+      "notes": "v3 keeps the condition: 'With no backup copy, those coins are stuck for good.'"
+    },
+    {
+      "id": "irreversible",
+      "claim": "Bitcoin transactions cannot be reversed once confirmed.",
+      "sources": [
+        {
+          "publisher": "Bitcoin.org",
+          "title": "Frequently Asked Questions",
+          "url": "https://bitcoin.org/en/faq",
+          "type": "reference",
+          "accessed": "2026-12-04",
+          "finding": "'Bitcoin transactions are irreversible: once confirmed, they can only be refunded by the person receiving the funds.'"
+        }
+      ],
+      "notes": "v3 keeps the condition 'once a payment's confirmed' and the source's refund exception."
+    },
+    {
+      "id": "hacks",
+      "claim": "There have been high-profile crypto losses from hacking and from accidental loss of access.",
+      "sources": [
+        {
+          "publisher": "International Monetary Fund (Finance & Development)",
+          "title": "Regulating Crypto (Narain & Moretti, Sept 2022)",
+          "url": "https://www.imf.org/en/Publications/fandd/issues/2022/09/Regulating-crypto-Narain-Moretti",
+          "type": "official",
+          "accessed": "2026-12-04",
+          "finding": "Mentions 'high-profile losses from hacking or accidental loss of control, access, or records'."
+        }
+      ]
+    },
+    {
+      "id": "energy",
+      "claim": "The US EIA estimated Bitcoin mining used about 0.2% to 0.9% of global electricity in 2023, about the same as Greece or Australia.",
+      "sources": [
+        {
+          "publisher": "U.S. Energy Information Administration",
+          "title": "Tracking electricity consumption from U.S. cryptocurrency mining operations (1 Feb 2024)",
+          "url": "https://www.eia.gov/todayinenergy/detail.php?id=61364",
+          "type": "official",
+          "accessed": "2026-12-04",
+          "finding": "Bitcoin mining in 2023 at 'about 0.2% to 0.9% of global demand for electricity', 'about the same as total electricity consumption in Greece or Australia, respectively'."
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": "h-1",
+      "chapter": "hook",
+      "scene": "class",
+      "speaker": "sam",
+      "delivery": "bursting with pride",
+      "text": "Guess what. I'm rich. I own bitcoin."
+    },
+    {
+      "id": "h-2",
+      "chapter": "hook",
+      "scene": "class",
+      "speaker": "mia",
+      "delivery": "not even looking up",
+      "text": "Cool. Show me."
+    },
+    {
+      "id": "h-3",
+      "chapter": "hook",
+      "scene": "class",
+      "speaker": "sam",
+      "delivery": "beat, then a lot less sure",
+      "text": "I can't. It's... on the internet.",
+      "gag": "Sam proudly holds up an empty hand"
+    },
+    {
+      "id": "h-4",
+      "chapter": "hook",
+      "scene": "class",
+      "speaker": "host",
+      "delivery": "amused, to camera",
+      "text": "And honestly? Mia has a point."
+    },
+    {
+      "id": "h-5",
+      "chapter": "hook",
+      "scene": "question",
+      "speaker": "host",
+      "delivery": "genuinely curious",
+      "text": "How can something you can't even touch be worth thousands of dollars?"
+    },
+    {
+      "id": "h-6",
+      "chapter": "hook",
+      "scene": "stone",
+      "speaker": "host",
+      "delivery": "storyteller, leaning in",
+      "text": "Funny thing is, people have done this before. Over a hundred years ago, on a tiny island.",
+      "claims": [
+        "yap-sunken-stone"
+      ]
+    },
+    {
+      "id": "h-7",
+      "chapter": "hook",
+      "scene": "stone",
+      "speaker": "host",
+      "delivery": "leaning in",
+      "text": "One family there was rich because of a giant stone coin. Nobody alive had ever seen it.",
+      "claims": [
+        "yap-sunken-stone"
+      ]
+    },
+    {
+      "id": "h-8",
+      "chapter": "hook",
+      "scene": "stone",
+      "speaker": "host",
+      "delivery": "beat before it, deadpan",
+      "text": "It was at the bottom of the sea.",
+      "claims": [
+        "yap-sunken-stone"
+      ],
+      "gag": "camera pans down, down, down to a stone on the sea floor"
+    },
+    {
+      "id": "h-9",
+      "chapter": "hook",
+      "scene": "stone",
+      "speaker": "host",
+      "delivery": "amused",
+      "text": "And everyone agreed it still counted. So Sam's in good company.",
+      "claims": [
+        "yap-sunken-stone"
+      ]
+    },
+    {
+      "id": "c1-1",
+      "chapter": "ch1",
+      "scene": "barter",
+      "speaker": "host",
+      "delivery": "casual",
+      "text": "To get Sam's invisible money, let's go back to before money."
+    },
+    {
+      "id": "c1-2",
+      "chapter": "ch1",
+      "scene": "barter",
+      "speaker": "host",
+      "delivery": "setting the scene",
+      "text": "Picture a world with no money. You've got apples. You need shoes.",
+      "claims": [
+        "barter-problem"
+      ]
+    },
+    {
+      "id": "c1-3",
+      "chapter": "ch1",
+      "scene": "barter",
+      "speaker": "you",
+      "delivery": "hopeful customer voice",
+      "text": "Hi! One pair of shoes, please. I'll pay in apples.",
+      "claims": [
+        "barter-problem"
+      ]
+    },
+    {
+      "id": "c1-4",
+      "chapter": "ch1",
+      "scene": "barter",
+      "speaker": "shoemaker",
+      "delivery": "flat, unimpressed",
+      "text": "I don't need apples. I need a haircut.",
+      "claims": [
+        "barter-problem"
+      ]
+    },
+    {
+      "id": "c1-6",
+      "chapter": "ch1",
+      "scene": "barter",
+      "speaker": "host",
+      "delivery": "deadpan",
+      "text": "So now you're hunting for a barber who's really into apples.",
+      "claims": [
+        "barter-problem"
+      ],
+      "gag": "you, holding apples, staring down a long line of barbers"
+    },
+    {
+      "id": "c1-7",
+      "chapter": "ch1",
+      "scene": "barter",
+      "speaker": "host",
+      "delivery": "explaining, warm",
+      "text": "That's barter, and it wears everybody out fast.",
+      "claims": [
+        "barter-problem"
+      ]
+    },
+    {
+      "id": "c1-8",
+      "chapter": "ch1",
+      "scene": "barter",
+      "speaker": "host",
+      "delivery": "list rhythm, twist on the third",
+      "text": "So people picked one thing everyone would take. Shells. Peppercorns. Shiny metal.",
+      "claims": [
+        "early-money"
+      ]
+    },
+    {
+      "id": "c1-9",
+      "chapter": "ch1",
+      "scene": "barter",
+      "speaker": "host",
+      "delivery": "a mini-reveal",
+      "text": "The shells weren't special. What mattered was that everybody agreed to take them.",
+      "claims": [
+        "money-is-agreement"
+      ]
+    },
+    {
+      "id": "c1-10",
+      "chapter": "ch1",
+      "scene": "yap",
+      "speaker": "host",
+      "delivery": "storyteller",
+      "text": "Now, about that island. It's called Yap, and it's out in the Pacific."
+    },
+    {
+      "id": "c1-12",
+      "chapter": "ch1",
+      "scene": "yap",
+      "speaker": "host",
+      "delivery": "impressed",
+      "text": "Some stones were up to twelve feet wide. That's taller than your ceiling.",
+      "claims": [
+        "yap-stones"
+      ],
+      "gag": "stone wheel bonks the ceiling of a living room"
+    },
+    {
+      "id": "c1-13",
+      "chapter": "ch1",
+      "scene": "yap",
+      "speaker": "host",
+      "delivery": "impressed",
+      "text": "Carved on islands hundreds of miles away, so getting one home was an adventure.",
+      "claims": [
+        "yap-stones"
+      ]
+    },
+    {
+      "id": "c1-14",
+      "chapter": "ch1",
+      "scene": "yap",
+      "speaker": "host",
+      "delivery": "wry",
+      "text": "Which is a big part of why they were precious.",
+      "claims": [
+        "yap-stones"
+      ]
+    },
+    {
+      "id": "c1-15",
+      "chapter": "ch1",
+      "scene": "yap",
+      "speaker": "host",
+      "delivery": "building",
+      "text": "The big ones were too heavy to move. So when one was sold...",
+      "claims": [
+        "yap-stones"
+      ]
+    },
+    {
+      "id": "c1-16",
+      "chapter": "ch1",
+      "scene": "yap",
+      "speaker": "host",
+      "delivery": "payoff of the build",
+      "text": "...it just stayed put. No receipt. No paperwork. The whole island just remembered.",
+      "claims": [
+        "yap-stones"
+      ]
+    },
+    {
+      "id": "c1-17",
+      "chapter": "ch1",
+      "scene": "yap",
+      "speaker": "host",
+      "delivery": "callback, fond",
+      "text": "Including the one at the bottom of the sea. Still counted. Still a fortune.",
+      "claims": [
+        "yap-sunken-stone"
+      ]
+    },
+    {
+      "id": "c1-18",
+      "chapter": "ch1",
+      "scene": "yap",
+      "speaker": "host",
+      "delivery": "clear, the takeaway",
+      "text": "So money doesn't have to be something you hold. It can be something everyone remembers.",
+      "claims": [
+        "money-is-agreement"
+      ]
+    },
+    {
+      "id": "c2-1",
+      "chapter": "ch2",
+      "scene": "bank",
+      "speaker": "host",
+      "delivery": "casual, to the viewer",
+      "text": "Sounds like an island thing, right? So where's your money right now?"
+    },
+    {
+      "id": "c2-2",
+      "chapter": "ch2",
+      "scene": "bank",
+      "speaker": "host",
+      "delivery": "gently teasing",
+      "text": "If you said 'in my wallet'... I have news."
+    },
+    {
+      "id": "c2-3",
+      "chapter": "ch2",
+      "scene": "bank",
+      "speaker": "host",
+      "delivery": "matter-of-fact",
+      "text": "In the UK, for example, notes and coins are only about 3% of all money.",
+      "claims": [
+        "cash-3pct"
+      ]
+    },
+    {
+      "id": "c2-4",
+      "chapter": "ch2",
+      "scene": "bank",
+      "speaker": "host",
+      "delivery": "beat, deadpan",
+      "text": "The rest? Numbers. In bank computers. That's it.",
+      "claims": [
+        "cash-3pct"
+      ],
+      "gag": "a giant vault door swings open: inside, one laptop"
+    },
+    {
+      "id": "c2-6",
+      "chapter": "ch2",
+      "scene": "bank",
+      "speaker": "host",
+      "delivery": "callback",
+      "text": "So your bank is basically a giant notebook of who owns what."
+    },
+    {
+      "id": "c2-8",
+      "chapter": "ch2",
+      "scene": "bank",
+      "speaker": "host",
+      "delivery": "beat before 'as long as'",
+      "text": "And that works fine... as long as you trust whoever keeps the notebook.",
+      "claims": [
+        "trust-weakness"
+      ]
+    },
+    {
+      "id": "c2-10",
+      "chapter": "ch2",
+      "scene": "crisis",
+      "speaker": "host",
+      "delivery": "serious, not scary",
+      "text": "In 2008, big banks got into serious trouble. Some governments had to rescue them.",
+      "claims": [
+        "genesis-block"
+      ]
+    },
+    {
+      "id": "c2-11",
+      "chapter": "ch2",
+      "scene": "satoshi",
+      "speaker": "host",
+      "delivery": "intrigued",
+      "text": "That same year, someone called Satoshi Nakamoto posted a nine-page paper online.",
+      "claims": [
+        "whitepaper"
+      ]
+    },
+    {
+      "id": "c2-12",
+      "chapter": "ch2",
+      "scene": "satoshi",
+      "speaker": "host",
+      "delivery": "playful mystery, beat before 'Still.'",
+      "text": "And who's Satoshi? Nobody knows for sure. Still.",
+      "claims": [
+        "satoshi-unknown"
+      ],
+      "gag": "a silhouette with a question mark, shrugging"
+    },
+    {
+      "id": "c2-13",
+      "chapter": "ch2",
+      "scene": "satoshi",
+      "speaker": "host",
+      "delivery": "clear",
+      "text": "The idea: money you send straight to anyone online, with no bank in the middle.",
+      "claims": [
+        "whitepaper"
+      ]
+    },
+    {
+      "id": "c2-15",
+      "chapter": "ch2",
+      "scene": "copy",
+      "speaker": "host",
+      "delivery": "setting up a problem",
+      "text": "Which runs straight into a problem. Digital stuff can be copied.",
+      "claims": [
+        "double-spending"
+      ]
+    },
+    {
+      "id": "c2-17",
+      "chapter": "ch2",
+      "scene": "copy",
+      "speaker": "host",
+      "delivery": "building, amused",
+      "text": "Sam would love that. Buy candy. Copy the coin. Buy more candy.",
+      "claims": [
+        "double-spending"
+      ]
+    },
+    {
+      "id": "c2-18",
+      "chapter": "ch2",
+      "scene": "copy",
+      "speaker": "host",
+      "delivery": "punchline lands lightly",
+      "text": "That's called double spending, and it's why digital money is tricky.",
+      "claims": [
+        "double-spending"
+      ]
+    },
+    {
+      "id": "c2-19",
+      "chapter": "ch2",
+      "scene": "copy",
+      "speaker": "host",
+      "delivery": "puzzle to the viewer",
+      "text": "Banks stop that by checking their notebook. No bank? Then who checks?",
+      "claims": [
+        "double-spending"
+      ]
+    },
+    {
+      "id": "c2-20",
+      "chapter": "ch2",
+      "scene": "copy",
+      "speaker": "host",
+      "delivery": "beat, then the reveal",
+      "text": "Satoshi's answer: everybody.",
+      "claims": [
+        "no-owner"
+      ]
+    },
+    {
+      "id": "c3-1",
+      "chapter": "ch3",
+      "scene": "class",
+      "speaker": "host",
+      "delivery": "curious, a puzzle",
+      "text": "Everybody? Okay, but how do strangers keep one honest notebook?"
+    },
+    {
+      "id": "c3-2",
+      "chapter": "ch3",
+      "scene": "class",
+      "speaker": "host",
+      "delivery": "playful",
+      "text": "Let's try it in Sam's class. They have a snack fund."
+    },
+    {
+      "id": "c3-3",
+      "chapter": "ch3",
+      "scene": "class",
+      "speaker": "host",
+      "delivery": "explaining",
+      "text": "No treasurer. Every kid keeps their own copy of the money notebook.",
+      "claims": [
+        "no-owner"
+      ]
+    },
+    {
+      "id": "c3-4",
+      "chapter": "ch3",
+      "scene": "class",
+      "speaker": "host",
+      "delivery": "narrating",
+      "text": "Mia pays Sam two coins. She says it out loud. Everyone writes it down."
+    },
+    {
+      "id": "c3-5",
+      "chapter": "ch3",
+      "scene": "class",
+      "speaker": "host",
+      "delivery": "ominous, comic",
+      "text": "Simple. Until Sam has an idea."
+    },
+    {
+      "id": "c3-6",
+      "chapter": "ch3",
+      "scene": "class",
+      "speaker": "sam",
+      "delivery": "smug",
+      "text": "I'm writing down that I have a hundred coins."
+    },
+    {
+      "id": "c3-7",
+      "chapter": "ch3",
+      "scene": "class",
+      "speaker": "mia",
+      "delivery": "suspicious",
+      "text": "From who?"
+    },
+    {
+      "id": "c3-8",
+      "chapter": "ch3",
+      "scene": "class",
+      "speaker": "sam",
+      "delivery": "beat, then far too confident",
+      "text": "From... the universe.",
+      "gag": "Sam gestures grandly at the ceiling"
+    },
+    {
+      "id": "c3-9",
+      "chapter": "ch3",
+      "scene": "class",
+      "speaker": "host",
+      "delivery": "amused, then clear",
+      "text": "Nobody has to argue. Every kid just checks the rules.",
+      "claims": [
+        "nodes-validate"
+      ]
+    },
+    {
+      "id": "c3-10",
+      "chapter": "ch3",
+      "scene": "class",
+      "speaker": "host",
+      "delivery": "explaining",
+      "text": "Every coin needs a real history, and every move needs its owner's signature.",
+      "claims": [
+        "nodes-validate"
+      ]
+    },
+    {
+      "id": "c3-11",
+      "chapter": "ch3",
+      "scene": "class",
+      "speaker": "host",
+      "delivery": "satisfied",
+      "text": "Sam's coins came from nowhere. So every single notebook says no.",
+      "claims": [
+        "nodes-validate"
+      ],
+      "gag": "thirty kids stamp REJECTED at once"
+    },
+    {
+      "id": "c3-12",
+      "chapter": "ch3",
+      "scene": "class",
+      "speaker": "host",
+      "delivery": "clear",
+      "text": "No boss, no treasurer, everybody checking everything. That's what decentralized means.",
+      "claims": [
+        "no-owner",
+        "nodes-validate"
+      ]
+    },
+    {
+      "id": "c3-13",
+      "chapter": "ch3",
+      "scene": "chain",
+      "speaker": "host",
+      "delivery": "explaining",
+      "text": "Bitcoin does this with computers worldwide. Each keeps a copy. Each one checks.",
+      "claims": [
+        "no-owner",
+        "nodes-validate"
+      ]
+    },
+    {
+      "id": "c3-14",
+      "chapter": "ch3",
+      "scene": "chain",
+      "speaker": "host",
+      "delivery": "explaining",
+      "text": "Payments get bundled into pages. Bitcoin calls them blocks.",
+      "claims": [
+        "blocks-linked"
+      ]
+    },
+    {
+      "id": "c3-15",
+      "chapter": "ch3",
+      "scene": "chain",
+      "speaker": "host",
+      "delivery": "this is the clever bit",
+      "text": "And each page carries a fingerprint of the page before it.",
+      "claims": [
+        "blocks-linked"
+      ]
+    },
+    {
+      "id": "c3-16",
+      "chapter": "ch3",
+      "scene": "chain",
+      "speaker": "host",
+      "delivery": "explaining",
+      "text": "A short code made from everything on it.",
+      "claims": [
+        "blocks-linked"
+      ]
+    },
+    {
+      "id": "c3-17",
+      "chapter": "ch3",
+      "scene": "chain",
+      "speaker": "host",
+      "delivery": "building",
+      "text": "So if Sam sneaks back and changes one old page, its fingerprint changes.",
+      "claims": [
+        "blocks-linked"
+      ]
+    },
+    {
+      "id": "c3-18",
+      "chapter": "ch3",
+      "scene": "chain",
+      "speaker": "host",
+      "delivery": "building, faster",
+      "text": "Then the next page stops matching. And the next. Busted.",
+      "claims": [
+        "blocks-linked"
+      ]
+    },
+    {
+      "id": "c3-19",
+      "chapter": "ch3",
+      "scene": "chain",
+      "speaker": "host",
+      "delivery": "dry",
+      "text": "That's a blockchain: pages chained together, so nobody can quietly swap one out.",
+      "claims": [
+        "blocks-linked"
+      ]
+    },
+    {
+      "id": "c3-20",
+      "chapter": "ch3",
+      "scene": "keys",
+      "speaker": "host",
+      "delivery": "myth-bust, conspiratorial",
+      "text": "Oh, and crypto wallets? There are no coins in them.",
+      "claims": [
+        "wallet-keys"
+      ]
+    },
+    {
+      "id": "c3-21",
+      "chapter": "ch3",
+      "scene": "keys",
+      "speaker": "host",
+      "delivery": "explaining",
+      "text": "The coins live in the shared notebook. Your wallet holds the key that signs for them.",
+      "claims": [
+        "wallet-keys"
+      ]
+    },
+    {
+      "id": "c3-23",
+      "chapter": "ch3",
+      "scene": "keys",
+      "speaker": "host",
+      "delivery": "light",
+      "text": "And anyone can read the notebook. Every payment, ever. Just codes, no names.",
+      "claims": [
+        "pseudonymous"
+      ]
+    },
+    {
+      "id": "c3-24",
+      "chapter": "ch3",
+      "scene": "keys",
+      "speaker": "host",
+      "delivery": "beat before '...ish'",
+      "text": "So it's private... ish.",
+      "claims": [
+        "pseudonymous"
+      ]
+    },
+    {
+      "id": "c3-25",
+      "chapter": "ch3",
+      "scene": "keys",
+      "speaker": "host",
+      "delivery": "clear",
+      "text": "If someone links a code to you, they can trace its whole history.",
+      "claims": [
+        "pseudonymous"
+      ]
+    },
+    {
+      "id": "c3-26",
+      "chapter": "ch3",
+      "scene": "keys",
+      "speaker": "host",
+      "delivery": "punchline",
+      "text": "Less invisibility cloak. More mask in your own neighborhood.",
+      "claims": [
+        "pseudonymous"
+      ]
+    },
+    {
+      "id": "c4-1",
+      "chapter": "ch4",
+      "scene": "race",
+      "speaker": "host",
+      "delivery": "puzzled",
+      "text": "Okay, but if everybody has a copy, who gets to write the next page?"
+    },
+    {
+      "id": "c4-2",
+      "chapter": "ch4",
+      "scene": "race",
+      "speaker": "host",
+      "delivery": "energetic",
+      "text": "Bitcoin turns it into a race. A ridiculous guessing game.",
+      "claims": [
+        "proof-of-work-guessing"
+      ]
+    },
+    {
+      "id": "c4-3",
+      "chapter": "ch4",
+      "scene": "race",
+      "speaker": "host",
+      "delivery": "explaining",
+      "text": "Computers hunt for a winning number. No shortcut, just guessing.",
+      "claims": [
+        "proof-of-work-guessing"
+      ]
+    },
+    {
+      "id": "c4-4",
+      "chapter": "ch4",
+      "scene": "race",
+      "speaker": "host",
+      "delivery": "rhythm, speeding up",
+      "text": "And guess. And guess. Over and over, absurdly fast.",
+      "claims": [
+        "proof-of-work-guessing"
+      ],
+      "gag": "a computer sweating, fan screaming"
+    },
+    {
+      "id": "c4-5",
+      "chapter": "ch4",
+      "scene": "race",
+      "speaker": "host",
+      "delivery": "excited",
+      "text": "Whoever finds one first adds the page, and earns new bitcoins plus sending fees.",
+      "claims": [
+        "mining-reward"
+      ]
+    },
+    {
+      "id": "c4-6",
+      "chapter": "ch4",
+      "scene": "race",
+      "speaker": "host",
+      "delivery": "wry",
+      "text": "That's mining. Satoshi compared it to digging for gold, except the shovel is electricity.",
+      "claims": [
+        "mining-reward"
+      ]
+    },
+    {
+      "id": "c4-7",
+      "chapter": "ch4",
+      "scene": "race",
+      "speaker": "host",
+      "delivery": "steady",
+      "text": "A new page lands about every ten minutes. If miners speed up, the puzzle gets harder.",
+      "claims": [
+        "ten-minutes"
+      ]
+    },
+    {
+      "id": "c4-12",
+      "chapter": "ch4",
+      "scene": "cheat",
+      "speaker": "host",
+      "delivery": "mock-dramatic",
+      "text": "Naturally, Sam has a new plan. Go back and rewrite an old page.",
+      "claims": [
+        "attack-limits"
+      ],
+      "gag": "Sam in sunglasses, holding an eraser"
+    },
+    {
+      "id": "c4-13",
+      "chapter": "ch4",
+      "scene": "cheat",
+      "speaker": "host",
+      "delivery": "explaining",
+      "text": "He'd have to redo the guessing for that page, and every page after. Faster than everyone.",
+      "claims": [
+        "attack-limits",
+        "blocks-linked"
+      ]
+    },
+    {
+      "id": "c4-15",
+      "chapter": "ch4",
+      "scene": "cheat",
+      "speaker": "host",
+      "delivery": "firm",
+      "text": "To pull that off reliably, he'd need more computer power than all the honest miners combined.",
+      "claims": [
+        "attack-limits"
+      ]
+    },
+    {
+      "id": "c4-16",
+      "chapter": "ch4",
+      "scene": "cheat",
+      "speaker": "host",
+      "delivery": "clear",
+      "text": "And even then, he couldn't take your coins. At most, he could try to undo his own recent payment.",
+      "claims": [
+        "attack-limits"
+      ]
+    },
+    {
+      "id": "c4-17",
+      "chapter": "ch4",
+      "scene": "cheat",
+      "speaker": "host",
+      "delivery": "dry, to Sam",
+      "text": "Sam, buddy. With that much power, playing fair would probably pay you more.",
+      "claims": [
+        "attack-limits"
+      ]
+    },
+    {
+      "id": "c4-18",
+      "chapter": "ch4",
+      "scene": "supply",
+      "speaker": "host",
+      "delivery": "callback",
+      "text": "Being hard to get is something Bitcoin shares with Yap's stones.",
+      "claims": [
+        "yap-stones"
+      ]
+    },
+    {
+      "id": "c4-19",
+      "chapter": "ch4",
+      "scene": "supply",
+      "speaker": "host",
+      "delivery": "firm, a key fact",
+      "text": "The rules say there will never be more than 21 million bitcoins.",
+      "claims": [
+        "supply-cap-halving"
+      ]
+    },
+    {
+      "id": "c4-20",
+      "chapter": "ch4",
+      "scene": "supply",
+      "speaker": "host",
+      "delivery": "explaining",
+      "text": "The new bitcoins started at 50 a page. About every four years, it's cut in half.",
+      "claims": [
+        "supply-cap-halving"
+      ]
+    },
+    {
+      "id": "c4-21",
+      "chapter": "ch4",
+      "scene": "supply",
+      "speaker": "host",
+      "delivery": "steady",
+      "text": "It's called the halving. The last bitcoin should arrive around the year 2140.",
+      "claims": [
+        "supply-cap-halving"
+      ]
+    },
+    {
+      "id": "c4-22",
+      "chapter": "ch4",
+      "scene": "supply",
+      "speaker": "host",
+      "delivery": "beat, deadpan",
+      "text": "So. Not a problem for this week."
+    },
+    {
+      "id": "c5-1",
+      "chapter": "ch5",
+      "scene": "value",
+      "speaker": "host",
+      "delivery": "the viewer's skeptical question",
+      "text": "So now you know how it works. But why would anyone pay real money for it?"
+    },
+    {
+      "id": "c5-2",
+      "chapter": "ch5",
+      "scene": "value",
+      "speaker": "host",
+      "delivery": "callback",
+      "text": "Same reason the underwater stone worked. People agree it's valuable.",
+      "claims": [
+        "money-is-agreement",
+        "yap-sunken-stone"
+      ]
+    },
+    {
+      "id": "c5-3",
+      "chapter": "ch5",
+      "scene": "value",
+      "speaker": "host",
+      "delivery": "list rhythm",
+      "text": "And they've got reasons. Nobody can just decide to print more. It's very hard to fake.",
+      "claims": [
+        "supply-cap-halving",
+        "attack-limits"
+      ]
+    },
+    {
+      "id": "c5-4",
+      "chapter": "ch5",
+      "scene": "value",
+      "speaker": "host",
+      "delivery": "list rhythm",
+      "text": "And it crosses the world, no bank required.",
+      "claims": [
+        "whitepaper",
+        "ten-minutes"
+      ]
+    },
+    {
+      "id": "c5-5",
+      "chapter": "ch5",
+      "scene": "value",
+      "speaker": "host",
+      "delivery": "misdirection",
+      "text": "It's a bit like gold. Gold isn't valuable because it's shiny.",
+      "claims": [
+        "gold-scarce"
+      ]
+    },
+    {
+      "id": "c5-6",
+      "chapter": "ch5",
+      "scene": "value",
+      "speaker": "host",
+      "delivery": "beat, conceding",
+      "text": "Okay, partly because it's shiny. But also because it's rare, and it lasts.",
+      "claims": [
+        "gold-scarce"
+      ],
+      "gag": "a gold bar winks"
+    },
+    {
+      "id": "c5-7",
+      "chapter": "ch5",
+      "scene": "pizza",
+      "speaker": "host",
+      "delivery": "storyteller",
+      "text": "But it didn't start out valuable. In 2010, bitcoins were worth almost nothing.",
+      "claims": [
+        "pizza"
+      ]
+    },
+    {
+      "id": "c5-8",
+      "chapter": "ch5",
+      "scene": "pizza",
+      "speaker": "host",
+      "delivery": "storyteller",
+      "text": "A man in Florida posted an offer. 10,000 bitcoins for two large pizzas.",
+      "claims": [
+        "pizza"
+      ]
+    },
+    {
+      "id": "c5-9",
+      "chapter": "ch5",
+      "scene": "pizza",
+      "speaker": "host",
+      "delivery": "cheerful",
+      "text": "Someone took the deal. Everyone was happy.",
+      "claims": [
+        "pizza"
+      ]
+    },
+    {
+      "id": "c5-11",
+      "chapter": "ch5",
+      "scene": "pizza",
+      "speaker": "host",
+      "delivery": "beat after 'many millions', then sympathetic",
+      "text": "Years later? Many millions. For two pizzas. I really hope they were good pizzas.",
+      "claims": [
+        "pizza-later-value"
+      ],
+      "gag": "two pizza boxes on a pedestal behind velvet rope"
+    },
+    {
+      "id": "c5-12",
+      "chapter": "ch5",
+      "scene": "price",
+      "speaker": "host",
+      "delivery": "curious",
+      "text": "And that brings us to Sam's favorite hobby: checking the price."
+    },
+    {
+      "id": "c5-12b",
+      "chapter": "ch5",
+      "scene": "price",
+      "speaker": "host",
+      "delivery": "rhythm, each one a little sadder",
+      "text": "At breakfast, Sam's rich. By lunch, a bit less rich. By dinner, he's not talking about it.",
+      "claims": [
+        "volatile-small-market"
+      ],
+      "gag": "Sam's face, three panels: grin, wobble, silence"
+    },
+    {
+      "id": "c5-13",
+      "chapter": "ch5",
+      "scene": "price",
+      "speaker": "host",
+      "delivery": "playful",
+      "text": "A price is just what buyers and sellers agree on. Picture a lemonade stand."
+    },
+    {
+      "id": "c5-14",
+      "chapter": "ch5",
+      "scene": "price",
+      "speaker": "host",
+      "delivery": "rhythm, sunny then gloomy",
+      "text": "Hottest day of the year? Everyone wants lemonade. Price goes up. It rains? Price goes down.",
+      "gag": "a rain cloud parks itself over the lemonade stand"
+    },
+    {
+      "id": "c5-15",
+      "chapter": "ch5",
+      "scene": "price",
+      "speaker": "host",
+      "delivery": "explaining",
+      "text": "Bitcoin's supply follows fixed rules. So the price moves when buyers rush in, or sellers rush out.",
+      "claims": [
+        "supply-cap-halving"
+      ]
+    },
+    {
+      "id": "c5-17",
+      "chapter": "ch5",
+      "scene": "price",
+      "speaker": "host",
+      "delivery": "explaining",
+      "text": "Plus, next to the world's big money markets, it's still small. Easy to push around.",
+      "claims": [
+        "volatile-small-market"
+      ]
+    },
+    {
+      "id": "c6-1",
+      "chapter": "ch6",
+      "scene": "zoo",
+      "speaker": "host",
+      "delivery": "bright, then disbelieving",
+      "text": "And Bitcoin's not alone anymore. There are thousands of other cryptocurrencies.",
+      "claims": [
+        "thousands-of-coins"
+      ]
+    },
+    {
+      "id": "c6-2",
+      "chapter": "ch6",
+      "scene": "zoo",
+      "speaker": "host",
+      "delivery": "explaining",
+      "text": "Bitcoin's often called digital gold. It's mostly for holding and sending.",
+      "claims": [
+        "ethereum"
+      ]
+    },
+    {
+      "id": "c6-3",
+      "chapter": "ch6",
+      "scene": "zoo",
+      "speaker": "host",
+      "delivery": "explaining",
+      "text": "Ethereum, launched in 2015, went bigger. Its notebook can run little programs.",
+      "claims": [
+        "ethereum"
+      ]
+    },
+    {
+      "id": "c6-4",
+      "chapter": "ch6",
+      "scene": "zoo",
+      "speaker": "host",
+      "delivery": "playful",
+      "text": "They're called smart contracts. Think vending machine. Coins in, snack out.",
+      "claims": [
+        "ethereum"
+      ]
+    },
+    {
+      "id": "c6-7",
+      "chapter": "ch6",
+      "scene": "zoo",
+      "speaker": "host",
+      "delivery": "explaining",
+      "text": "Then there are stablecoins. Most are designed to stay worth about one US dollar.",
+      "claims": [
+        "stablecoins"
+      ]
+    },
+    {
+      "id": "c6-8",
+      "chapter": "ch6",
+      "scene": "zoo",
+      "speaker": "host",
+      "delivery": "explaining",
+      "text": "Many come from a company that promises you can swap each coin back for a dollar.",
+      "claims": [
+        "stablecoins"
+      ]
+    },
+    {
+      "id": "c6-9",
+      "chapter": "ch6",
+      "scene": "zoo",
+      "speaker": "host",
+      "delivery": "callback, beat before 'yep'",
+      "text": "So it only works if its reserves, cash plus other investments, cover that. Hello again, notebook keeper.",
+      "claims": [
+        "stablecoins"
+      ]
+    },
+    {
+      "id": "c6-12",
+      "chapter": "ch6",
+      "scene": "risks",
+      "speaker": "host",
+      "delivery": "honest, a little serious",
+      "text": "Now, the fine print."
+    },
+    {
+      "id": "c6-13",
+      "chapter": "ch6",
+      "scene": "risks",
+      "speaker": "host",
+      "delivery": "calm, clear",
+      "text": "One. There's no 'forgot password' button. Sam wrote his key on a sticky note. Then lost the sticky note.",
+      "claims": [
+        "lost-keys"
+      ],
+      "gag": "Sam turning his backpack inside out"
+    },
+    {
+      "id": "c6-13b",
+      "chapter": "ch6",
+      "scene": "risks",
+      "speaker": "host",
+      "delivery": "calm, clear",
+      "text": "With no backup copy, those coins are stuck for good.",
+      "claims": [
+        "lost-keys"
+      ]
+    },
+    {
+      "id": "c6-14",
+      "chapter": "ch6",
+      "scene": "risks",
+      "speaker": "host",
+      "delivery": "callback, gentle",
+      "text": "It's the sea stone again. Except this time, nobody can ever trade it.",
+      "claims": [
+        "lost-keys"
+      ]
+    },
+    {
+      "id": "c6-15",
+      "chapter": "ch6",
+      "scene": "risks",
+      "speaker": "host",
+      "delivery": "calm, clear",
+      "text": "Two. Once a payment's confirmed, there's no undo button.",
+      "claims": [
+        "irreversible"
+      ]
+    },
+    {
+      "id": "c6-15b",
+      "chapter": "ch6",
+      "scene": "risks",
+      "speaker": "host",
+      "delivery": "dry",
+      "text": "Only the person who got the coins can send them back. Scammers, oddly, don't.",
+      "claims": [
+        "irreversible"
+      ]
+    },
+    {
+      "id": "c6-16",
+      "chapter": "ch6",
+      "scene": "risks",
+      "speaker": "host",
+      "delivery": "calm, clear",
+      "text": "Three. The blockchain is very hard to cheat. Some apps and websites around it got hacked.",
+      "claims": [
+        "hacks",
+        "attack-limits"
+      ]
+    },
+    {
+      "id": "c6-17",
+      "chapter": "ch6",
+      "scene": "risks",
+      "speaker": "host",
+      "delivery": "callback",
+      "text": "Four. The price swings. Ask Sam at dinnertime.",
+      "claims": [
+        "volatile-small-market"
+      ]
+    },
+    {
+      "id": "c6-18",
+      "chapter": "ch6",
+      "scene": "risks",
+      "speaker": "host",
+      "delivery": "calm, factual",
+      "text": "Five. Bitcoin mining uses a lot of electricity.",
+      "claims": [
+        "energy"
+      ]
+    },
+    {
+      "id": "c6-19",
+      "chapter": "ch6",
+      "scene": "risks",
+      "speaker": "host",
+      "delivery": "factual",
+      "text": "One US estimate put its 2023 use near Greece's. Maybe Australia's.",
+      "claims": [
+        "energy"
+      ]
+    },
+    {
+      "id": "c6-20",
+      "chapter": "ch6",
+      "scene": "risks",
+      "speaker": "host",
+      "delivery": "fair",
+      "text": "Not every coin mines, though. Ethereum quit in 2022, cutting its energy use an estimated 99.95%.",
+      "claims": [
+        "ethereum-merge"
+      ]
+    },
+    {
+      "id": "c6-21",
+      "chapter": "ch6",
+      "scene": "risks",
+      "speaker": "host",
+      "delivery": "friendly, neutral",
+      "text": "Good or bad? Not my job today. And this isn't buying advice, either way."
+    },
+    {
+      "id": "r-1",
+      "chapter": "recap",
+      "scene": "recap",
+      "speaker": "host",
+      "delivery": "brisk",
+      "text": "So, the whole thing in three lines."
+    },
+    {
+      "id": "r-2",
+      "chapter": "recap",
+      "scene": "recap",
+      "speaker": "host",
+      "delivery": "clear",
+      "text": "One. Money is a shared memory. Shells, stones or bank computers.",
+      "claims": [
+        "money-is-agreement"
+      ]
+    },
+    {
+      "id": "r-3",
+      "chapter": "recap",
+      "scene": "recap",
+      "speaker": "host",
+      "delivery": "clear",
+      "text": "Two. Bitcoin keeps that memory in a notebook everyone checks, locked by math and hard work.",
+      "claims": [
+        "no-owner",
+        "nodes-validate",
+        "blocks-linked",
+        "attack-limits"
+      ]
+    },
+    {
+      "id": "r-4",
+      "chapter": "recap",
+      "scene": "recap",
+      "speaker": "host",
+      "delivery": "clear",
+      "text": "Three. Its value comes from limited supply and people's trust. And trust can rise or fall.",
+      "claims": [
+        "supply-cap-halving",
+        "money-is-agreement"
+      ]
+    },
+    {
+      "id": "r-5",
+      "chapter": "recap",
+      "scene": "recap",
+      "speaker": "host",
+      "delivery": "callback, dry",
+      "text": "No apple-loving barber required."
+    },
+    {
+      "id": "p-1",
+      "chapter": "payoff",
+      "scene": "stone",
+      "speaker": "host",
+      "delivery": "quiet, callback",
+      "text": "And that stone at the bottom of the sea?",
+      "claims": [
+        "yap-sunken-stone"
+      ]
+    },
+    {
+      "id": "p-2",
+      "chapter": "payoff",
+      "scene": "stone",
+      "speaker": "host",
+      "delivery": "warm",
+      "text": "Nobody could touch it. Still a fortune, because everyone remembered.",
+      "claims": [
+        "yap-sunken-stone"
+      ]
+    },
+    {
+      "id": "p-3",
+      "chapter": "payoff",
+      "scene": "stone",
+      "speaker": "host",
+      "delivery": "the click moment",
+      "text": "Bitcoin is that same idea again. This time, computers remember."
+    },
+    {
+      "id": "p-4",
+      "chapter": "payoff",
+      "scene": "stone",
+      "speaker": "host",
+      "delivery": "slow, satisfying",
+      "text": "A coin you can't touch, kept in a memory that's very hard to erase.",
+      "claims": [
+        "blocks-linked"
+      ]
+    },
+    {
+      "id": "p-5",
+      "chapter": "payoff",
+      "scene": "stone",
+      "speaker": "host",
+      "delivery": "thoughtful, open",
+      "text": "Is it worth thousands? Only as long as people keep agreeing that it is.",
+      "claims": [
+        "money-is-agreement"
+      ]
+    },
+    {
+      "id": "p-5b",
+      "chapter": "payoff",
+      "scene": "signoff",
+      "speaker": "mia",
+      "delivery": "flat, thinking it over",
+      "text": "So your money is basically an underwater rock."
+    },
+    {
+      "id": "p-5c",
+      "chapter": "payoff",
+      "scene": "signoff",
+      "speaker": "sam",
+      "delivery": "beat, then dignified",
+      "text": "...A very well-organized underwater rock.",
+      "gag": "Sam straightens his collar"
+    },
+    {
+      "id": "p-6",
+      "chapter": "payoff",
+      "scene": "signoff",
+      "speaker": "host",
+      "delivery": "friendly sign-off",
+      "text": "That's the logic behind it. See you, neighbor."
+    }
+  ]
+}

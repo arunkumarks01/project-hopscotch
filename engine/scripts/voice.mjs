@@ -12,7 +12,7 @@ const t = parseTarget(process.argv[2]);
 const script = JSON.parse(readFileSync(t.script, 'utf8'));
 mkdirSync(t.voice, {recursive: true});
 const linesPath = join(t.voice, 'lines.json');
-writeFileSync(linesPath, JSON.stringify({lines: script.lines.map(({id, speaker, delivery, text}) => ({id, speaker, delivery, text}))}, null, 2));
+writeFileSync(linesPath, JSON.stringify({lines: script.lines.map(({id, speaker, delivery, text, say}) => ({id, speaker, delivery, text, ...(say ? {say} : {})}))}, null, 2));
 
 const r = spawnSync(join(VOICE_DIR, '.venv', 'bin', 'python'), [join(VOICE_DIR, 'synth.py'), linesPath, '--channel', t.channel, '--out', t.voice], {cwd: VOICE_DIR, stdio: 'inherit'});
 process.exit(r.status ?? 1);

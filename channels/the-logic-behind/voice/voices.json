@@ -1,0 +1,48 @@
+{
+  "_note": "The Logic Behind's voice cast. Each speaker is locked to its own reference clip, so a character sounds the same in every video. HOST is unchanged from host_voice.json: same reference clip and text, and takes are still scored against the approved anchor.npy. Sam and Mia are reusable channel-level profiles. 'picked' = owner-approved by ear; no 'picked' = provisional (audition).",
+  "mode": "speakers",
+  "defaultSpeaker": "host",
+  "embed_model": "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-8bit",
+  "language": "English",
+  "candidates": 2,
+  "speakers": {
+    "host": {
+      "audio": "host_ref.wav",
+      "text": "Ever notice that the milk is always at the very back of the store?",
+      "anchor": "anchor.npy",
+      "picked": "locked host voice (owner, see host_voice.json)"
+    },
+    "sam": {
+      "audio": "refs/sam.wav",
+      "text": "Okay, okay, listen. I have a plan, and honestly, it's the best plan anyone in this class has ever had.",
+      "design": "designs.json sam[a]",
+      "candidate": "candidates/cryptocurrency/sam_a.wav",
+      "voice_match": 0.978,
+      "picked": "sam_a (owner, 2026-12-04, hook audition)"
+    },
+    "mia": {
+      "audio": "refs/mia.wav",
+      "text": "Sure, Sam. That's a great plan. I'm sure nothing could possibly go wrong with it.",
+      "design": "designs.json mia[g]",
+      "candidate": "candidates/cryptocurrency/mia_g.wav",
+      "voice_match": 0.968,
+      "picked": "mia_g (owner, 2026-12-04, Mia round 2)"
+    },
+    "shoemaker": {
+      "audio": "refs/shoemaker.wav",
+      "text": "Look, I fix shoes all day. If you want a pair, bring me something I can actually use.",
+      "design": "designs.json shoemaker[a]",
+      "candidate": "candidates/cryptocurrency/shoemaker_a.wav",
+      "voice_match": 0.975,
+      "picked": "shoemaker_a (owner, 2026-12-04, hook audition)"
+    },
+    "you": {
+      "audio": "refs/you.wav",
+      "text": "Oh. Okay. So I just need to find somebody who wants apples. That can't be too hard, right?",
+      "design": "designs.json you[c]",
+      "candidate": "candidates/cryptocurrency/you_c.wav",
+      "voice_match": 0.978,
+      "picked": "you_c (owner, 2026-12-04, hook audition)"
+    }
+  }
+}

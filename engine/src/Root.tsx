@@ -5,6 +5,11 @@ import {HostVariants} from './compositions/HostVariants';
 import {OUTFIT_SWAP_FRAMES, OutfitSwap} from './compositions/OutfitSwap';
 import {BallPhysicsDemo, BallQualityTest, ExpressionSheet} from './compositions/BallShowcase';
 import {PropSheet} from './compositions/PropSheet';
+import {LOOKDEV} from './lookdev/registry';
+import {Opening, OPENING_FRAMES} from './episodes/cryptocurrency/Opening';
+import {Chapter1, CH1_FRAMES} from './episodes/cryptocurrency/Chapter1';
+import {Chapter2, CH2_FRAMES} from './episodes/cryptocurrency/Chapter2';
+import {Chapter3, CH3_FRAMES} from './episodes/cryptocurrency/Chapter3';
 import {Thumbnail, ThumbnailProps} from './compositions/Thumbnail';
 import {VideoSpec, VideoSpecSchema} from './spec/schema';
 import {calculateSpecMetadata, SpecVideo} from './spec/SpecVideo';
@@ -45,6 +50,17 @@ export const RemotionRoot: React.FC = () => (
         } satisfies ThumbnailProps
       }
     />
+    <Folder name="TLB-Cryptocurrency">
+      <Composition id="TLB-Crypto-Opening" component={Opening} durationInFrames={OPENING_FRAMES} fps={30} width={1920} height={1080} />
+      <Composition id="TLB-Crypto-Ch1" component={Chapter1} durationInFrames={CH1_FRAMES} fps={30} width={1920} height={1080} />
+      <Composition id="TLB-Crypto-Ch2" component={Chapter2} durationInFrames={CH2_FRAMES} fps={30} width={1920} height={1080} />
+      <Composition id="TLB-Crypto-Ch3" component={Chapter3} durationInFrames={CH3_FRAMES} fps={30} width={1920} height={1080} />
+    </Folder>
+    <Folder name="LookDev">
+      {LOOKDEV.map(({id, component, frames}) => (
+        <Composition key={id} id={id} component={component} durationInFrames={frames ?? 1} {...HD} />
+      ))}
+    </Folder>
     <Folder name="Dev">
       <Composition id="PropSheet" component={PropSheet} durationInFrames={1} {...HD} />
       <Composition id="ExpressionSheet" component={ExpressionSheet} durationInFrames={1} {...HD} />

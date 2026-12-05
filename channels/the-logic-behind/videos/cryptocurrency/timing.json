@@ -1,0 +1,48 @@
+{
+  "_note": "Comic timing for this video, read by voice/timeline.py. Values are EXTRA silence in ms on top of the channel's base gaps (channels/the-logic-behind/voice/timing.json). inline_pauses make the silence after a word at least `ms` long (the gap already in the audio counts toward it; a natural gap is never shortened). Edit and re-run the timeline: no voice regeneration needed. Narration text lives in script.json and is not changed here.",
+  "lines": {
+    "h-2": {
+      "pause_before_ms": 250,
+      "_why": "Mia doesn't even look up"
+    },
+    "h-3": {
+      "inline_pauses": [
+        {
+          "after_word": "It's",
+          "ms": 500
+        }
+      ],
+      "_why": "the '...' beat: Sam realises he can't show it"
+    },
+    "h-4": {
+      "pause_before_ms": 450,
+      "_why": "let Sam's line land before the narrator steps in"
+    },
+    "h-5": {
+      "pause_after_ms": 500,
+      "_why": "the big question hangs for a moment"
+    },
+    "h-8": {
+      "pause_before_ms": 700,
+      "pause_after_ms": 500,
+      "_why": "beat before the reveal; room for the camera to sink to the sea floor"
+    },
+    "h-9": {
+      "inline_pauses": [
+        {
+          "after_word": "counted",
+          "ms": 550
+        }
+      ],
+      "_why": "button: 'So Sam's in good company' lands after a beat"
+    },
+    "c1-4": {
+      "pause_before_ms": 200,
+      "_why": "the shoemaker barely lets you finish"
+    },
+    "c1-6": {
+      "pause_before_ms": 400,
+      "_why": "deadpan: let the haircut line sink in"
+    }
+  }
+}

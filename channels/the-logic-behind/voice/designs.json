@@ -1,0 +1,61 @@
+{
+  "_note": "Voice designs per character for candidates.py (tags a, b, c... in list order). The Logic Behind's recurring cast: Sam and Mia are about ten, classmates. Natural General American English, never a caricature. The HOST is not designed here: it stays locked to host_ref.wav. Append new designs at the end so existing tags keep their meaning.",
+  "speakers": {
+    "sam": [
+      {
+        "description": "A ten-year-old American boy, energetic and overconfident, with a mischievous grin in his voice. Quick, bouncy, show-off delivery. Clear General American English."
+      },
+      {
+        "description": "An eleven-year-old American boy, bright and cocky, a little raspy, talks fast like he is always up to something and very proud of it. Neutral American accent."
+      },
+      {
+        "description": "A young American boy around ten, loud and excitable, sure he is the smartest kid in class, playful and a bit sneaky. Standard American English."
+      }
+    ],
+    "mia": [
+      {
+        "description": "A ten-year-old American girl, calm and clever, dry and lightly sarcastic, unhurried and low-key. Clear General American English."
+      },
+      {
+        "description": "An eleven-year-old American girl, smart and unimpressed, deadpan with a hint of a smile, measured and precise. Neutral American accent."
+      },
+      {
+        "description": "A young American girl around ten, cool and composed, quietly sarcastic, speaks slowly like she already knows the answer. Standard American English."
+      },
+      {
+        "description": "A twelve-year-old American girl who sounds mature for her age: a low, calm, composed voice, dry wit, unhurried and confident. Never squeaky. Clear General American English."
+      },
+      {
+        "description": "A thirteen-year-old American girl, grounded and articulate, with a warm alto voice, quietly sarcastic, a measured pace like a thoughtful older sister. General American English."
+      },
+      {
+        "description": "A teenage American girl around fourteen, cool and collected, lower-pitched, deadpan and clever, speaks evenly and never sounds childish. General American English."
+      },
+      {
+        "description": "A young American woman in her early twenties, calm, intelligent and naturally sarcastic, a smooth alto voice, relaxed and dry. General American English."
+      }
+    ],
+    "shoemaker": [
+      {
+        "description": "A middle-aged American man, a busy shoemaker, matter-of-fact and slightly impatient, short clipped delivery, gruff but not unkind. General American English."
+      },
+      {
+        "description": "A woman in her fifties, a no-nonsense American shopkeeper, flat, brisk and slightly impatient, plain and practical. General American English."
+      },
+      {
+        "description": "An older American man, a dry, practical shoemaker who sounds like he has heard it all before, a little impatient, steady and plain. General American English."
+      }
+    ],
+    "you": [
+      {
+        "description": "A friendly, hopeful American adult in their twenties, polite and upbeat, a little naive. Clear General American English."
+      },
+      {
+        "description": "A cheerful young American woman, eager and polite, smiling as she speaks. General American English."
+      },
+      {
+        "description": "A friendly American man in his thirties, polite and hopeful, a little naive, relaxed mid-low voice. Clear General American English."
+      }
+    ]
+  }
+}

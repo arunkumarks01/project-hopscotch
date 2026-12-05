@@ -4,7 +4,7 @@
 // body, negative = swinging across the body. `fore` is relative to `upper`.
 // armL = the arm on the viewer's left, armR = the arm on the viewer's right.
 
-export type Hand = 'fist' | 'open' | 'point';
+export type Hand = 'fist' | 'open' | 'point' | 'palm'; // palm = flat open hand, fingers spread (presenting)
 export type ArmPose = {upper: number; fore: number; hand: Hand};
 
 export type Pose = {

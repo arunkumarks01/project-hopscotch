@@ -1,0 +1,18 @@
+{
+  "_note": "Channel-level comic timing and loudness defaults, read by voice/timeline.py. All pauses are measured speech-to-speech: the silence the TTS already left at the start/end of a clip is measured and subtracted, so pauses never double. Change these (or a video's timing.json) and re-run the timeline; the voice audio is not regenerated.",
+  "silence": {"threshold_db": -45, "min_keep_ms": 0},
+  "gaps_ms": {
+    "same_speaker": 220,
+    "speaker_change": 180,
+    "dialogue_exchange": 120,
+    "into_host_after_dialogue": 350,
+    "scene_change": 450,
+    "chapter_change": 900,
+    "hook_to_chapter": 900
+  },
+  "beat_ms": 450,
+  "big_beat_ms": 800,
+  "loudness": {"target_lufs": -16.0, "max_gain_db": 10.0, "true_peak_ceiling_db": -1.5},
+  "lead_in_ms": 300,
+  "tail_ms": 700
+}

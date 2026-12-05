@@ -1,0 +1,114 @@
+{
+  "sam_a": {
+    "speaker": "sam",
+    "text": "Guess what. I'm rich. I own bitcoin.",
+    "description": "A ten-year-old American boy, energetic and overconfident, with a mischievous grin in his voice. Quick, bouncy, show-off delivery. Clear General American English.",
+    "language": "English",
+    "seconds": 2.7
+  },
+  "sam_b": {
+    "speaker": "sam",
+    "text": "Guess what. I'm rich. I own bitcoin.",
+    "description": "An eleven-year-old American boy, bright and cocky, a little raspy, talks fast like he is always up to something and very proud of it. Neutral American accent.",
+    "language": "English",
+    "seconds": 2.5
+  },
+  "sam_c": {
+    "speaker": "sam",
+    "text": "Guess what. I'm rich. I own bitcoin.",
+    "description": "A young American boy around ten, loud and excitable, sure he is the smartest kid in class, playful and a bit sneaky. Standard American English.",
+    "language": "English",
+    "seconds": 2.6
+  },
+  "mia_a": {
+    "speaker": "mia",
+    "text": "Cool. Show me.",
+    "description": "A ten-year-old American girl, calm and clever, dry and lightly sarcastic, unhurried and low-key. Clear General American English.",
+    "language": "English",
+    "seconds": 1.6
+  },
+  "mia_b": {
+    "speaker": "mia",
+    "text": "Cool. Show me.",
+    "description": "An eleven-year-old American girl, smart and unimpressed, deadpan with a hint of a smile, measured and precise. Neutral American accent.",
+    "language": "English",
+    "seconds": 1.9
+  },
+  "mia_c": {
+    "speaker": "mia",
+    "text": "Cool. Show me.",
+    "description": "A young American girl around ten, cool and composed, quietly sarcastic, speaks slowly like she already knows the answer. Standard American English.",
+    "language": "English",
+    "seconds": 1.5
+  },
+  "shoemaker_a": {
+    "speaker": "shoemaker",
+    "text": "I don't need apples. I need a haircut.",
+    "description": "A middle-aged American man, a busy shoemaker, matter-of-fact and slightly impatient, short clipped delivery, gruff but not unkind. General American English.",
+    "language": "English",
+    "seconds": 2.6
+  },
+  "shoemaker_b": {
+    "speaker": "shoemaker",
+    "text": "I don't need apples. I need a haircut.",
+    "description": "A woman in her fifties, a no-nonsense American shopkeeper, flat, brisk and slightly impatient, plain and practical. General American English.",
+    "language": "English",
+    "seconds": 2.2
+  },
+  "shoemaker_c": {
+    "speaker": "shoemaker",
+    "text": "I don't need apples. I need a haircut.",
+    "description": "An older American man, a dry, practical shoemaker who sounds like he has heard it all before, a little impatient, steady and plain. General American English.",
+    "language": "English",
+    "seconds": 2.6
+  },
+  "you_a": {
+    "speaker": "you",
+    "text": "Hi! One pair of shoes, please. I'll pay in apples.",
+    "description": "A friendly, hopeful American adult in their twenties, polite and upbeat, a little naive. Clear General American English.",
+    "language": "English",
+    "seconds": 4.0
+  },
+  "you_b": {
+    "speaker": "you",
+    "text": "Hi! One pair of shoes, please. I'll pay in apples.",
+    "description": "A cheerful young American woman, eager and polite, smiling as she speaks. General American English.",
+    "language": "English",
+    "seconds": 4.0
+  },
+  "you_c": {
+    "speaker": "you",
+    "text": "Hi! One pair of shoes, please. I'll pay in apples.",
+    "description": "A friendly American man in his thirties, polite and hopeful, a little naive, relaxed mid-low voice. Clear General American English.",
+    "language": "English",
+    "seconds": 3.6
+  },
+  "mia_d": {
+    "speaker": "mia",
+    "text": "Cool. Show me.",
+    "description": "A twelve-year-old American girl who sounds mature for her age: a low, calm, composed voice, dry wit, unhurried and confident. Never squeaky. Clear General American English.",
+    "language": "English",
+    "seconds": 1.7
+  },
+  "mia_e": {
+    "speaker": "mia",
+    "text": "Cool. Show me.",
+    "description": "A thirteen-year-old American girl, grounded and articulate, with a warm alto voice, quietly sarcastic, a measured pace like a thoughtful older sister. General American English.",
+    "language": "English",
+    "seconds": 1.8
+  },
+  "mia_f": {
+    "speaker": "mia",
+    "text": "Cool. Show me.",
+    "description": "A teenage American girl around fourteen, cool and collected, lower-pitched, deadpan and clever, speaks evenly and never sounds childish. General American English.",
+    "language": "English",
+    "seconds": 1.6
+  },
+  "mia_g": {
+    "speaker": "mia",
+    "text": "Cool. Show me.",
+    "description": "A young American woman in her early twenties, calm, intelligent and naturally sarcastic, a smooth alto voice, relaxed and dry. General American English.",
+    "language": "English",
+    "seconds": 1.7
+  }
+}

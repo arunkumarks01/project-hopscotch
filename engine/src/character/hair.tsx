@@ -1,6 +1,6 @@
 import React from 'react';
 
-export type HairStyle = 'bald' | 'short' | 'sidePart' | 'curly' | 'long' | 'bun' | 'spiky';
+export type HairStyle = 'bald' | 'short' | 'sidePart' | 'curly' | 'long' | 'bun' | 'spiky' | 'mop';
 
 type Geo = {cx: number; cy: number; rx: number; ry: number};
 type Layers = {back?: React.ReactNode; front?: React.ReactNode};
@@ -25,9 +25,35 @@ const domePath = ({cx, cy, rx, ry}: Geo, extra: number, part: 'side' | 'center' 
 
 const mirrorAbout = (cx: number) => `translate(${2 * cx} 0) scale(-1 1)`;
 
-export const hairLayers = (style: HairStyle, g: Geo, color: string): Layers => {
+/** `pop` (mop only): 1 = full overgrown mop; small values squash it flat (e.g. under a cap) so it can spring up. */
+export const hairLayers = (style: HairStyle, g: Geo, color: string, pop = 1): Layers => {
   const {cx, cy, rx, ry} = g;
   switch (style) {
+    case 'mop': {
+      // An overgrown, uncombed mop: big lumpy tufts all round the top, a few strands flicking out.
+      const k = Math.max(0.05, pop);
+      const tufts: [number, number, number][] = [];
+      for (let a = 172; a <= 368; a += 15) {
+        const grow = (18 + ((a * 7) % 23)) * k;
+        tufts.push([cx + (rx + 6 * k + grow * 0.6) * Math.cos(rad(a)), cy - ry * 0.12 + (ry + 6 * k + grow) * Math.sin(rad(a)), (12 + 18 * k) + ((a * 3) % 11) * k]);
+      }
+      for (let a = 205; a <= 335; a += 26) tufts.push([cx + rx * 0.55 * Math.cos(rad(a)), cy - ry * 0.15 + (ry * 0.8 + 30 * k) * Math.sin(rad(a)), 14 + 20 * k]);
+      const flick = (a: number, len: number) => {
+        const x0 = cx + (rx + 10) * Math.cos(rad(a)), y0 = cy - ry * 0.1 + (ry + 20 * k) * Math.sin(rad(a));
+        const x1 = cx + (rx + 10 + len * k) * Math.cos(rad(a + 8)), y1 = cy - ry * 0.1 + (ry + 20 * k + len * k) * Math.sin(rad(a + 8));
+        return `M ${x0 - 9} ${y0} Q ${(x0 + x1) / 2} ${(y0 + y1) / 2 - 18} ${x1} ${y1} Q ${(x0 + x1) / 2 + 4} ${(y0 + y1) / 2 - 4} ${x0 + 9} ${y0} Z`;
+      };
+      return {
+        back: <ellipse cx={cx} cy={cy - ry * 0.05} rx={rx + 22 * k} ry={ry * (0.35 + 0.4 * k)} fill={color} />,
+        front: (
+          <g fill={color}>
+            <path d={domePath(g, 10)} />
+            {tufts.map(([x, y, r], i) => <circle key={i} cx={x} cy={y} r={r} />)}
+            {k > 0.5 && <path d={[flick(200, 70), flick(250, 60), flick(300, 80), flick(338, 55)].join(' ')} />}
+          </g>
+        ),
+      };
+    }
     case 'bald':
       return {
         front: (

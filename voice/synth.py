@@ -6,6 +6,10 @@
 For every line: generate N takes with the locked host description + the line's delivery
 note, score each take by cosine similarity to the anchor voice, keep the closest.
 Seeds are fixed per (line, take) so the same script always produces the same audio.
+Word check (on by default): every take is transcribed and compared with the script; a take that misreads
+(a wrong, missing or extra word, e.g. "is invaluable" for "isn't valuable") is rejected, and extra seeds are
+tried until one says it right (--max-retakes). Lines no take got right are listed as CHECK BY EAR.
+Pinned takes: <out>/takes.json lists owner-approved seeds per line; those lines are always made from that seed.
 Then faster-whisper transcribes the chosen take to get per-word timings, aligned back
 to the script text. Voice identity (description, reference clip, anchor) lives with the CHANNEL:
 channels/<id>/voice/host_voice.json. Output: <out>/<id>.wav and <out>/timings.json
@@ -59,6 +63,41 @@ def words_of(text):
     return re.findall(r"[A-Za-z0-9']+", text)
 
 
+ONES = "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split()
+TENS = "_ _ twenty thirty forty fifty sixty seventy eighty ninety".split()
+
+
+def num_words(n):
+    if n < 20:
+        return [ONES[n]]
+    if n < 100:
+        return [TENS[n // 10]] + ([ONES[n % 10]] if n % 10 else [])
+    if n < 1000:
+        return [ONES[n // 100], "hundred"] + (num_words(n % 100) if n % 100 else [])
+    if n < 1_000_000:
+        return num_words(n // 1000) + ["thousand"] + (num_words(n % 1000) if n % 1000 else [])
+    return [str(n)]
+
+
+def spoken_words(text):
+    """Words as spoken, to compare a take with its script: lower case, numbers spelled out, quotes and symbols dropped."""
+    t = re.sub(r"(?<=\d),(?=\d{3})", "", text.lower().replace("’", "'").replace("%", " percent"))
+    out = []
+    for w in re.findall(r"[a-z0-9']+", t):
+        w = w.strip("'")
+        if w:
+            out += num_words(int(w)) if w.isdigit() else [w]
+    return out
+
+
+def word_errors(script_text, heard_text):
+    """What a take got wrong, as 'script -> heard' pieces. Spacing alone ("notebook keeper" / "notebookkeeper", "US" / "U.S.") is not an error."""
+    a, b = spoken_words(script_text), spoken_words(heard_text)
+    return [f"{' '.join(a[i1:i2]) or '-'} -> {' '.join(b[j1:j2]) or '-'}"
+            for tag, i1, i2, j1, j2 in difflib.SequenceMatcher(None, a, b, autojunk=False).get_opcodes()
+            if tag != "equal" and "".join(a[i1:i2]) != "".join(b[j1:j2])]
+
+
 def word_timings(path, text, whisper):
     """Whisper word times, mapped onto the script's own words (script is the truth)."""
     segs, _ = whisper.transcribe(str(path), word_timestamps=True, language="en", beam_size=5)
@@ -100,6 +139,9 @@ def main():
     ap.add_argument("--out", required=True, help="output directory (the video's voice folder)")
     ap.add_argument("--anchor", action="store_true", help="(re)build anchor.npy from anchor/*.wav and exit")
     ap.add_argument("--no-timings", action="store_true")
+    ap.add_argument("--only", nargs="*", help="line ids to (re)generate; other lines and their timings are kept")
+    ap.add_argument("--no-word-check", action="store_true", help="pick takes on voice alone (skip the Whisper check that each take says the script's words)")
+    ap.add_argument("--max-retakes", type=int, default=8, help="extra takes to try when no take says the words right (default 8)")
     args = ap.parse_args()
 
     load_channel(args.channel)
@@ -108,6 +150,9 @@ def main():
     if speakers:
         refs = {}
         for sid, r in CFG["speakers"].items():
+            if r.get("anchor"):  # e.g. a channel host keeps scoring takes against its approved anchor.npy
+                refs[sid] = np.load(VOICE_HOME / r["anchor"])
+                continue
             audio = sf.read(VOICE_HOME / r["audio"], dtype="float32")[0]
             refs[sid] = embed(audio)
         print(f"MULTI-SPEAKER: {', '.join(refs)} (each locked to its own reference clip)", flush=True)
@@ -128,30 +173,75 @@ def main():
         print(f"LOCKED voice from {VOICE_HOME / CFG['lock']['audio']} (delivery notes are not used in this mode)", flush=True)
     report, chosen_embs, first_embs = [], [], []
     timings = {}
-    for li, line in enumerate(spec["lines"]):
-        sp = line.get("speaker")
+    # Pinned takes: <out>/takes.json {"lines": {"<id>": {"seed": 870006, "why": "..."}}} - takes the owner approved
+    # (e.g. a re-take that fixed a misread). A pinned line is generated from exactly that seed, so a full re-run
+    # reproduces the approved audio instead of falling back to the default seeds.
+    pins_path = out / "takes.json"
+    pins = json.loads(pins_path.read_text())["lines"] if pins_path.exists() else {}
+    whisper = None
+    if not args.no_word_check:
+        from faster_whisper import WhisperModel
+
+        whisper = WhisperModel("small.en", compute_type="int8")
+        print(f"WORD CHECK on: every take is transcribed; takes that misread the script are rejected (up to {args.max_retakes} extra takes)", flush=True)
+    unverified = []
+    spec["lines"] = [l for l in spec["lines"] if words_of(l["text"])]  # silent beats ("...") get no audio
+    seed_of = {l["id"]: i for i, l in enumerate(spec["lines"])}  # seeds stay tied to the line, also with --only
+    if args.only:
+        spec["lines"] = [l for l in spec["lines"] if l["id"] in args.only]
+    for line in spec["lines"]:
+        li = seed_of[line["id"]]
+        sp = line.get("speaker") or CFG.get("defaultSpeaker")  # lines without a speaker belong to the host
         if speakers:
             ref = CFG["speakers"][sp]
             ref_audio, ref_text, line_anchor = str(VOICE_HOME / ref["audio"]), ref["text"], refs[sp]
         else:
             ref_audio, ref_text, line_anchor = (str(VOICE_HOME / CFG["lock"]["audio"]), CFG["lock"]["text"], anchor) if locked else (None, None, anchor)
+        say = line.get("say", line["text"])  # optional spoken spelling (pronunciation fix); captions keep "text"
         instruct = f"{CFG.get('description', '')} Delivery: {line['delivery']}."
-        takes = []
-        for k in range(n):
-            mx.random.seed(10_000 * (li + 1) + k)
+        def take(seed):
+            mx.random.seed(seed)
             if locked:
-                r = list(base.generate(text=line["text"], ref_audio=ref_audio, ref_text=ref_text))[0]
+                lang = (CFG["speakers"][sp].get("language", "auto") if speakers else "auto").lower()  # e.g. Russia: English text, Russian setting
+                r = list(base.generate(text=say, ref_audio=ref_audio, ref_text=ref_text, lang_code=lang))[0]
             else:
-                r = list(vd.generate_voice_design(text=line["text"], language=CFG["language"], instruct=instruct))[0]
+                r = list(vd.generate_voice_design(text=say, language=CFG["language"], instruct=instruct))[0]
             audio = np.array(r.audio, dtype=np.float32)
             e = embed(audio)
-            takes.append((float(line_anchor @ e), audio, e))
-        best = max(range(n), key=lambda k: takes[k][0])
-        sf.write(out / f"{line['id']}.wav", takes[best][1], SR)
-        chosen_embs.append(takes[best][2])
-        first_embs.append(takes[0][2])
-        report.append({"id": line["id"], "scores": [round(t[0], 3) for t in takes], "picked": best})
-        print(f"{line['id']:6s} scores {[round(t[0], 3) for t in takes]} -> take {best}", flush=True)
+            t = {"seed": seed, "score": float(line_anchor @ e), "audio": audio, "emb": e, "errors": []}
+            if whisper:
+                tmp = out / f".{line['id']}.check.wav"
+                sf.write(tmp, audio, SR)
+                heard = " ".join(s.text for s in whisper.transcribe(str(tmp), language="en", beam_size=5)[0])
+                tmp.unlink()
+                t["errors"] = word_errors(say, heard)
+            return t
+
+        pin = pins.get(line["id"])
+        takes = [take(pin["seed"])] if pin else [take(10_000 * (li + 1) + k) for k in range(n)]
+        k = n
+        while whisper and not pin and all(t["errors"] for t in takes) and k < n + args.max_retakes:
+            takes.append(take(10_000 * (li + 1) + k))  # nobody said it right yet: try another seed
+            k += 1
+        ok = [t for t in takes if not t["errors"]]
+        chosen = max(ok, key=lambda t: t["score"]) if ok else min(takes, key=lambda t: (len(t["errors"]), -t["score"]))
+        best = takes.index(chosen)
+        sf.write(out / f"{line['id']}.wav", chosen["audio"], SR)
+        chosen_embs.append(chosen["emb"])
+        first_embs.append(takes[0]["emb"])
+        rep = {"id": line["id"], "scores": [round(t["score"], 3) for t in takes], "picked": best, "seed": chosen["seed"]}
+        if whisper:
+            rep["misread_takes"] = sum(bool(t["errors"]) for t in takes)
+        if chosen["errors"]:
+            rep["word_errors"] = chosen["errors"]
+            if not pin:
+                unverified.append(line["id"])
+        if pin:
+            rep["pinned"] = pin.get("why", True)
+        report.append(rep)
+        note = f"  PINNED seed {pin['seed']}" if pin else ""
+        note += f"  WORDS {'; '.join(chosen['errors'])}" if chosen["errors"] else ""
+        print(f"{line['id']:6s} scores {rep['scores']} -> take {best}{note}", flush=True)
 
     def mean_pair(es):
         return float(np.mean([a @ b for i, a in enumerate(es) for b in es[i + 1 :]]))
@@ -161,15 +251,29 @@ def main():
     if anchor is not None:
         print(f"mean similarity to anchor first take: {np.mean([anchor @ e for e in first_embs]):.3f}   best-of-{n}: {np.mean([anchor @ e for e in chosen_embs]):.3f}", flush=True)
 
+    if unverified:
+        print(f"CHECK BY EAR: no take of {', '.join(unverified)} said the script word for word (best take kept; if it is "
+              f"right and Whisper misheard, pin its seed in {pins_path.name})", flush=True)
     if not args.no_timings:
-        from faster_whisper import WhisperModel
+        if whisper is None:
+            from faster_whisper import WhisperModel
 
-        whisper = WhisperModel("small.en", compute_type="int8")
+            whisper = WhisperModel("small.en", compute_type="int8")
         for line in spec["lines"]:
             p = out / f"{line['id']}.wav"
             dur = sf.info(p).duration
-            timings[line["id"]] = {"duration": round(dur, 3), "text": line["text"], "words": word_timings(p, line["text"], whisper)}
-        (out / "timings.json").write_text(json.dumps({"lines": timings, "report": report}, indent=2))
+            timings[line["id"]] = {"duration": round(dur, 3), "text": line["text"], "words": word_timings(p, line.get("say", line["text"]), whisper)}
+            if "say" in line:  # report the caption's own words, matched one to one with the spoken ones
+                cap = words_of(line["text"])
+                if len(cap) == len(timings[line["id"]]["words"]):
+                    for w, c in zip(timings[line["id"]]["words"], cap):
+                        w["word"] = c
+        tp = out / "timings.json"
+        if args.only and tp.exists():
+            old = json.loads(tp.read_text())
+            timings = {**old["lines"], **timings}
+            report = [r for r in old.get("report", []) if r["id"] not in args.only] + report
+        tp.write_text(json.dumps({"lines": timings, "report": report}, indent=2))
         print("timings ->", out / "timings.json", flush=True)
     print("DONE", flush=True)
 
