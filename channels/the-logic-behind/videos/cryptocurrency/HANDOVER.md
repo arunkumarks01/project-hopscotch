@@ -62,6 +62,34 @@ Check them with `git log --stat -3`. The Flex Wars side of them is work in progr
   - **Epidemic Sound files** (`engine/public/audio-lib/epidemic/`): licensed, gitignored, never redistribute. On a
     new machine they have to be fetched again; `SOURCES.md` in that folder lists them.
 
+## Setting up on a new machine (fresh clone)
+
+What a clone has: all code, scripts, fonts, flags, props, the approved narration (`voice/episode.wav`),
+word timings, storyboards and reviews.
+
+What it does **not** have, and what to do:
+1. **Dependencies:** `cd engine && npm install`. Then, before any render: `node scripts/use-channel.mjs the-logic-behind`.
+2. **Narration for the renders.** The chapters play `engine/public/audio/tlb-crypto/episode.wav`, and
+   `engine/public/audio/` is gitignored, so copy it in once:
+   ```bash
+   mkdir -p engine/public/audio/tlb-crypto
+   cp channels/the-logic-behind/videos/cryptocurrency/voice/episode.wav engine/public/audio/tlb-crypto/episode.wav
+   ```
+3. **Epidemic Sound files** (music, effects, ambience): licensed, not in git. The sound passes
+   (`Chapter1Sound.tsx` to `Chapter3Sound.tsx`) need them in `engine/public/audio-lib/epidemic/`
+   (`music/`, `sfx/`, `amb/`). They have to be fetched again from the owner's Epidemic subscription;
+   `SOURCES.md` in that folder (once it exists) lists the exact titles. Without them, a render fails on the
+   missing files; picture-only checks still work with the voice alone.
+4. **Voice tools (only for making NEW narration, not for rendering):** Apple Silicon only.
+   `python -m venv voice/.venv && voice/.venv/bin/pip install mlx-audio faster-whisper soundfile numpy`.
+   The Qwen3-TTS model weights download from Hugging Face on first use. Approved narration is already in git,
+   so none of this is needed to render chapters 1 to 3.
+5. **Not in git:** the reference images (`reference-images/`) and all renders (`out/`). Re-render with the
+   commands in each `CHn-REVIEW.md`.
+
+Not yet tested on a clean machine: this list comes from reading the code and the ignore rules, so the first
+fresh clone may turn up one more missing piece.
+
 ## Gotchas learned
 
 - Run `node scripts/use-channel.mjs the-logic-behind` before any render.
